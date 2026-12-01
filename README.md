@@ -1,9 +1,134 @@
-# FamTrace Releases
+<p align="center">
+  <img src="docs/logo.svg" alt="FamTrace" width="96">
+</p>
 
-Installers and update metadata for FamTrace, a local genealogy application.
+<h1 align="center">FamTrace</h1>
 
-This repository holds release artifacts only. The FamTrace application
-checks `latest.json` from the newest release to offer updates.
+<p align="center">
+  Ahnenforschung auf dem eigenen Rechner – schnell, offline und nach GEDCOM-Standard.<br>
+  <em>Genealogy on your own computer – fast, offline and built on GEDCOM.</em>
+</p>
 
-Download the newest installer from the
-[Releases](https://github.com/Jeansy91/famtrace-releases/releases/latest) page.
+<p align="center">
+  <a href="https://github.com/Jeansy91/famtrace/releases/latest"><b>⬇ Download für Windows</b></a>
+  ·
+  <a href="#english">English</a>
+</p>
+
+![FamTrace: Personenansicht mit Lebenslauf](docs/screenshots/person-hell.png)
+
+> [!WARNING]
+> **Beta-Version.** FamTrace befindet sich noch in der Entwicklung, und Fehler sind zu erwarten. Lege vor dem Import und vor größeren Änderungen eine Sicherung deiner Daten an, zum Beispiel eine GEDCOM-Datei aus deinem bisherigen Programm.
+
+## Was ist FamTrace?
+
+FamTrace verwaltet Personen, Familien, Ereignisse, Orte, Quellen und Medien in
+einer einzigen Projektdatei auf deinem Rechner. Kein Konto, keine Cloud, kein
+Abo: deine Daten gehören dir und bleiben bei dir. FamTrace ist auf große
+Bestände ausgelegt und bleibt auch mit Hunderttausenden Personen flüssig.
+
+## Funktionen
+
+**Erfassen und ansehen**
+- Personen, Familien, Ereignisse, Merkmale, Quellen, Orte und Medien (auch Weblinks mit Vorschau)
+- Lebenslauf als Zeitstrahl, Familienansicht, Ahnentafel, Stammbaum und Fächer
+- Julianische, hebräische und französische Revolutionsdaten; Datumseingabe auch als „um 1650“, „vor 1700“, „zwischen 1820 und 1825“
+- Register für Namen, Orte und Rollen; Orte mit Koordinaten aus dem GOV und Kartenansicht
+- Eigene Felder und eigene Ereignisarten
+
+![Stammbaum](docs/screenshots/stammbaum.png)
+
+**GEDCOM ohne Datenverlust**
+- Import von GEDCOM 5.5.1 und 7.0 – auch aus Legacy, RootsMagic, Family Tree Maker, MyHeritage, Ancestry, Gramps, webtrees und Ahnenblatt
+- Import-Assistent in vier Schritten: Datei, Prüfen, Abgleichen, Übernehmen. Fehler in der Datei (unlesbare Daten, kaputte Umlaute, fehlende Verweise) werden vor dem Import gezeigt und lassen sich korrigieren
+- Aktualisierte Dateien erneut importieren und jede Änderung vorher prüfen
+- Export für ein gewähltes Zielprogramm, inklusive der programmspezifischen Felder
+
+![Import-Assistent: Abgleich mit vorhandenen Daten](docs/screenshots/import-abgleich.png)
+
+**Datenqualität**
+- Berichte zu unmöglichen Daten, Widersprüchen in Familien und Kreisbeziehungen
+- Dubletten finden (Kölner Phonetik, Beider-Morse) und Personen zusammenführen – mit Rücknahme
+- „Bereinigen“: Suchen und Ersetzen sowie Schreibweisen vereinheitlichen über das ganze Projekt, jeder Lauf rücknehmbar
+
+![Berichte](docs/screenshots/berichte.png)
+
+**Komfort**
+- Deutsche und englische Oberfläche
+- Helles und dunkles Design, drei Akzentfarben
+- Updates direkt in der App: FamTrace sucht höchstens einmal am Tag und installiert erst nach deiner Bestätigung
+
+![Dunkles Design](docs/screenshots/person-dunkel.png)
+
+## Download und Installation
+
+1. Unter [Releases](https://github.com/Jeansy91/famtrace/releases/latest) die Datei `FamTrace_<Version>_x64-setup.exe` herunterladen.
+2. Ausführen. Die Installation braucht keine Administratorrechte.
+3. Windows SmartScreen kann beim ersten Start warnen („Der Computer wurde durch Windows geschützt“), weil der Installer noch nicht code-signiert ist: **Weitere Informationen → Trotzdem ausführen**.
+
+Spätere Versionen bietet FamTrace selbst an (Einstellungen › Updates).
+
+![Startbildschirm](docs/screenshots/start.png)
+
+### Systemvoraussetzungen
+
+- Windows 10 oder 11, 64 Bit
+- Microsoft Edge WebView2 (bei Windows 11 vorinstalliert; fehlt sie, lädt der Installer sie nach)
+- Für GOV-Ortssuche, Karten, Link-Vorschauen und Update-Prüfung: Internetverbindung. Alles andere läuft offline.
+
+## Lizenz
+
+| | Frei | Lizenz |
+|---|---|---|
+| Projekte bis 250 Personen | ✔ voll nutzbar | ✔ |
+| Größere Projekte importieren, ansehen, durchsuchen, Berichte, Export | ✔ | ✔ |
+| Größere Projekte bearbeiten | – (schreibgeschützt) | ✔ |
+| Updates | ✔ | 1 Jahr ab Kauf, die Version bleibt dauerhaft nutzbar |
+
+- Einmalkauf, kein Abo, keine Online-Aktivierung, keine Gerätegrenze für die eigenen Rechner.
+- Deine Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen immer, auch ohne Lizenz.
+- Der Schlüssel (`FT1-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
+
+Lizenz erwerben: _folgt_
+
+## Feedback
+
+Kontaktweg für Fehlerberichte und Wünsche: _folgt_
+
+---
+
+<a id="english"></a>
+
+## English
+
+> [!WARNING]
+> **Beta software.** FamTrace is still in development and you should expect bugs. Keep a backup of your data, such as a GEDCOM export from your current program, before importing or making larger changes.
+
+FamTrace is a local genealogy application for Windows. People, families,
+events, places, sources and media live in a single project file on your own
+computer – no account, no cloud, no subscription. It handles large trees
+with hundreds of thousands of people.
+
+**Highlights**
+- Life story timeline, family view, pedigree, family tree and fan chart
+- GEDCOM 5.5.1 and 7.0 import from Legacy, RootsMagic, Family Tree Maker, MyHeritage, Ancestry, Gramps, webtrees and more; a four-step import wizard that checks the file and lets you review every change before it is applied
+- Export tailored to the target program
+- Data quality reports, duplicate detection with undoable merges, project-wide search & replace
+- Julian, Hebrew and French Republican calendars
+- German and English UI, light and dark theme, in-app updates (checked at most once a day, installed only after you confirm)
+
+**Install:** download `FamTrace_<version>_x64-setup.exe` from
+[Releases](https://github.com/Jeansy91/famtrace/releases/latest) and
+run it (no admin rights needed). Windows SmartScreen may warn because the
+installer is not code-signed yet: *More info → Run anyway*.
+Requires Windows 10/11 (64-bit) and Microsoft Edge WebView2 (installed
+automatically if missing).
+
+**License:** free for projects up to 250 people. Larger projects can be
+imported, viewed, searched, reported on and exported for free; editing them
+needs a license. A license is a one-time purchase with one year of updates,
+works offline on all your own computers, and never locks your data.
+
+---
+
+<sub>Dieses Repository enthält nur Installer und Update-Daten. / This repository only contains installers and update metadata.</sub>

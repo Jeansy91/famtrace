@@ -1,8 +1,8 @@
 <p align="center">
-  <img src="docs/logo.svg" alt="FamTrace" width="96">
+  <img src="docs/logo.svg" alt="Famtrace" width="96">
 </p>
 
-<h1 align="center">FamTrace</h1>
+<h1 align="center">Famtrace</h1>
 
 <p align="center">
   Ahnenforschung auf dem eigenen Rechner – schnell, offline und nach GEDCOM-Standard.<br>
@@ -15,16 +15,16 @@
   <a href="#english">English</a>
 </p>
 
-![FamTrace: Personenansicht mit Lebenslauf](docs/screenshots/person-hell.png)
+![Famtrace: Personenansicht mit Lebenslauf](docs/screenshots/person-hell.png)
 
 > [!WARNING]
-> **Beta-Version.** FamTrace befindet sich noch in der Entwicklung, und Fehler sind zu erwarten. Lege vor dem Import und vor größeren Änderungen eine Sicherung deiner Daten an, zum Beispiel eine GEDCOM-Datei aus deinem bisherigen Programm.
+> **Beta-Version.** Famtrace befindet sich noch in der Entwicklung, und Fehler sind zu erwarten. Lege vor dem Import und vor größeren Änderungen eine Sicherung deiner Daten an, zum Beispiel eine GEDCOM-Datei aus deinem bisherigen Programm.
 
-## Was ist FamTrace?
+## Was ist Famtrace?
 
-FamTrace verwaltet Personen, Familien, Ereignisse, Orte, Quellen und Medien in
+Famtrace verwaltet Personen, Familien, Ereignisse, Orte, Quellen und Medien in
 einer einzigen Projektdatei auf deinem Rechner. Kein Konto, keine Cloud, kein
-Abo: deine Daten gehören dir und bleiben bei dir. FamTrace ist auf große
+Abo: deine Daten gehören dir und bleiben bei dir. Famtrace ist auf große
 Bestände ausgelegt und bleibt auch mit Hunderttausenden Personen flüssig.
 
 ## Funktionen
@@ -56,17 +56,17 @@ Bestände ausgelegt und bleibt auch mit Hunderttausenden Personen flüssig.
 **Komfort**
 - Deutsche und englische Oberfläche
 - Helles und dunkles Design, drei Akzentfarben
-- Updates direkt in der App: FamTrace sucht höchstens einmal am Tag und installiert erst nach deiner Bestätigung
+- Updates direkt in der App: Famtrace sucht höchstens einmal am Tag und installiert erst nach deiner Bestätigung
 
 ![Dunkles Design](docs/screenshots/person-dunkel.png)
 
 ## Download und Installation
 
-1. Unter [Releases](https://github.com/Jeansy91/famtrace/releases/latest) die Datei `FamTrace_<Version>_x64-setup.exe` herunterladen.
+1. Unter [Releases](https://github.com/Jeansy91/famtrace/releases/latest) die Datei `Famtrace_<Version>_x64-setup.exe` herunterladen.
 2. Ausführen. Die Installation braucht keine Administratorrechte.
 3. Windows SmartScreen kann beim ersten Start warnen („Der Computer wurde durch Windows geschützt“), weil der Installer noch nicht code-signiert ist: **Weitere Informationen → Trotzdem ausführen**.
 
-Spätere Versionen bietet FamTrace selbst an (Einstellungen › Updates).
+Spätere Versionen bietet Famtrace selbst an (Einstellungen › Updates).
 
 ![Startbildschirm](docs/screenshots/start.png)
 
@@ -102,9 +102,9 @@ Kontaktweg für Fehlerberichte und Wünsche: _folgt_
 ## English
 
 > [!WARNING]
-> **Beta software.** FamTrace is still in development and you should expect bugs. Keep a backup of your data, such as a GEDCOM export from your current program, before importing or making larger changes.
+> **Beta software.** Famtrace is still in development and you should expect bugs. Keep a backup of your data, such as a GEDCOM export from your current program, before importing or making larger changes.
 
-FamTrace is a local genealogy application for Windows. People, families,
+Famtrace is a local genealogy application for Windows. People, families,
 events, places, sources and media live in a single project file on your own
 computer – no account, no cloud, no subscription. It handles large trees
 with hundreds of thousands of people.
@@ -117,7 +117,7 @@ with hundreds of thousands of people.
 - Julian, Hebrew and French Republican calendars
 - German and English UI, light and dark theme, in-app updates (checked at most once a day, installed only after you confirm)
 
-**Install:** download `FamTrace_<version>_x64-setup.exe` from
+**Install:** download `Famtrace_<version>_x64-setup.exe` from
 [Releases](https://github.com/Jeansy91/famtrace/releases/latest) and
 run it (no admin rights needed). Windows SmartScreen may warn because the
 installer is not code-signed yet: *More info → Run anyway*.

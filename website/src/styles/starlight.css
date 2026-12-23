@@ -1,0 +1,71 @@
+/* Farben und Schriften der App auf die Starlight-Variablen abgebildet. */
+:root {
+	--sl-font: 'Famtrace Marks', 'IBM Plex Sans Variable';
+	--ft-display: 'Famtrace Marks', 'Newsreader Variable', serif;
+	/* 36rem entsprechen etwa 70 Zeichen Fließtext. */
+	--sl-content-width: 36rem;
+}
+
+/* Dunkel (Starlight-Standard) */
+:root,
+::backdrop {
+	--sl-color-white: #f6f4ea;
+	--sl-color-gray-1: #eae8dd;
+	--sl-color-gray-2: #cbc9bd;
+	--sl-color-gray-3: #9b9f91;
+	--sl-color-gray-4: #5d6457;
+	--sl-color-gray-5: #373d35;
+	--sl-color-gray-6: #1f231e;
+	--sl-color-black: #191c18;
+	--sl-color-accent-low: #2a3d32;
+	--sl-color-accent: #4f8a6c;
+	--sl-color-accent-high: #a8cdb8;
+	--sl-color-hairline: #2d322b;
+	--sl-color-hairline-shade: #2d322b;
+}
+
+:root[data-theme='light'],
+[data-theme='light'] ::backdrop {
+	--sl-color-white: #171a15;
+	--sl-color-gray-1: #20241e;
+	--sl-color-gray-2: #373c34;
+	--sl-color-gray-3: #5c6158;
+	--sl-color-gray-4: #888c82;
+	--sl-color-gray-5: #c9c4b6;
+	--sl-color-gray-6: #efece3;
+	--sl-color-gray-7: #f6f4ed;
+	--sl-color-black: #fcfbf6;
+	--sl-color-accent-low: #e2ece5;
+	--sl-color-accent: #2f6b4f;
+	--sl-color-accent-high: #275c43;
+	--sl-color-bg-nav: #efece3;
+	--sl-color-bg-sidebar: #f6f4ed;
+	--sl-color-hairline-light: #ddd8cb;
+	--sl-color-hairline: #ddd8cb;
+	--sl-color-hairline-shade: #ddd8cb;
+}
+
+h1,
+.sl-markdown-content :is(h2, h3, h4),
+.site-title {
+	font-family: var(--ft-display);
+	font-weight: 600;
+}
+
+.site-title {
+	color: var(--sl-color-white);
+}
+
+.sl-markdown-content img {
+	border: 1px solid var(--sl-color-hairline-light);
+	border-radius: 7px;
+}
+
+.site-title {
+	gap: 0.625rem;
+}
+
+/* „System“ passt mit IBM Plex nicht in die Standardbreite. */
+starlight-theme-select select {
+	width: 7.5em;
+}

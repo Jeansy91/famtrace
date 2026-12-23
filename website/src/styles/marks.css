@@ -1,0 +1,8 @@
+/* Geburts-, Begräbnis- und Ehezeichen wie in der App (DejaVu-Teilmenge,
+   Lizenz neben der Schriftdatei). */
+@font-face {
+	font-family: 'Famtrace Marks';
+	src: url('../assets/fonts/famtrace-marks.woff2') format('woff2');
+	unicode-range: U+2217, U+25A1, U+26AD-26AF;
+	font-display: swap;
+}

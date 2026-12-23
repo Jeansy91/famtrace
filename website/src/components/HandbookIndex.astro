@@ -1,0 +1,146 @@
+---
+import { getCollection } from 'astro:content';
+import { chapters } from '../data/handbook';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const pages = new Set((await getCollection('docs', ({ data }) => !data.draft)).map((e) => e.id));
+---
+
+<div class="hb not-content">
+	<button type="button" class="hb-search" aria-keyshortcuts="Control+K" aria-haspopup="dialog">
+		<svg viewBox="0 0 24 24" width="22" height="22" aria-hidden="true">
+			<circle cx="10.5" cy="10.5" r="6.5" fill="none" stroke="currentColor" stroke-width="2" />
+			<path d="m15.5 15.5 5 5" stroke="currentColor" stroke-width="2" stroke-linecap="round" />
+		</svg>
+		<span>Handbuch durchsuchen</span>
+		<span class="hb-keys" aria-hidden="true"><kbd class="hb-mod">Strg</kbd><kbd>K</kbd></span>
+	</button>
+
+	<div class="hb-chapters" data-pagefind-ignore>
+		{
+			chapters.map((chapter) => (
+				<section>
+					<h2>{chapter.title}</h2>
+					<ul>
+						{chapter.topics.map((topic) => {
+							const id = `handbuch/${chapter.dir}/${topic.slug}`;
+							return (
+								<li>
+									{pages.has(id) ? (
+										<a href={`${base}${id}/`}>{topic.title}</a>
+									) : (
+										<span class="hb-planned">
+											{topic.title} <small>folgt</small>
+										</span>
+									)}
+								</li>
+							);
+						})}
+					</ul>
+				</section>
+			))
+		}
+	</div>
+</div>
+
+<script>
+	const button = document.querySelector<HTMLButtonElement>('.hb-search');
+	button?.addEventListener('click', (event) => {
+		// Sonst wertet die Suche denselben Klick als "außerhalb" und schließt sofort.
+		event.stopPropagation();
+		document.querySelector<HTMLButtonElement>('button[data-open-modal]')?.click();
+	});
+	if (/(Mac|iPhone|iPod|iPad)/i.test(navigator.platform)) {
+		const mod = button?.querySelector('.hb-mod');
+		if (mod) mod.textContent = '⌘';
+		button?.setAttribute('aria-keyshortcuts', 'Meta+K');
+	}
+</script>
+
+<style>
+	:global(:root:has(.hb)) {
+		--sl-content-width: 50rem;
+	}
+	:global(.sl-markdown-content > p) {
+		max-width: 36rem;
+	}
+
+	.hb-search {
+		display: flex;
+		align-items: center;
+		gap: 0.875rem;
+		width: 100%;
+		margin-top: 1.5rem;
+		padding: 1.125rem 1.25rem;
+		font: inherit;
+		font-size: var(--sl-text-lg);
+		text-align: start;
+		color: var(--sl-color-gray-3);
+		background: var(--sl-color-black);
+		border: 2px solid var(--sl-color-accent);
+		border-radius: 9px;
+		cursor: pointer;
+	}
+	.hb-search:hover {
+		color: var(--sl-color-white);
+		background: var(--sl-color-gray-6);
+	}
+	.hb-search svg {
+		flex: none;
+	}
+	.hb-keys {
+		display: flex;
+		gap: 0.25rem;
+		margin-inline-start: auto;
+	}
+	.hb-keys kbd {
+		min-width: 1.75rem;
+		padding: 0.1rem 0.4rem;
+		font-family: inherit;
+		font-size: var(--sl-text-xs);
+		text-align: center;
+		border: 1px solid var(--sl-color-gray-5);
+		border-radius: 5px;
+	}
+
+	.hb-chapters {
+		columns: 2 17rem;
+		column-gap: 3rem;
+		margin-top: 3rem;
+	}
+	section {
+		break-inside: avoid;
+		margin-bottom: 2.25rem;
+	}
+	h2 {
+		margin: 0 0 0.5rem;
+		padding-bottom: 0.4rem;
+		font-family: var(--ft-display);
+		font-size: var(--sl-text-2xl);
+		font-weight: 600;
+		line-height: 1.2;
+		color: var(--sl-color-white);
+		border-bottom: 1px solid var(--sl-color-hairline-light);
+	}
+	ul {
+		margin: 0;
+		padding: 0;
+		list-style: none;
+	}
+	li {
+		padding-block: 0.2rem;
+		line-height: 1.45;
+	}
+	a {
+		color: var(--sl-color-text-accent);
+		text-underline-offset: 0.2em;
+	}
+	.hb-planned {
+		color: var(--sl-color-gray-3);
+	}
+	small {
+		margin-inline-start: 0.35rem;
+		font-size: var(--sl-text-2xs);
+		font-style: italic;
+	}
+</style>

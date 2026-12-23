@@ -1,0 +1,404 @@
+---
+import '@fontsource-variable/newsreader/wght.css';
+import '@fontsource-variable/ibm-plex-sans/wght.css';
+import '../styles/marks.css';
+import '../styles/home.css';
+import { Image } from 'astro:assets';
+import AncestorFan from '../components/AncestorFan.astro';
+import logo from '../assets/logo.svg';
+import book from '../assets/shots/buch-vorschau.png';
+import fan from '../assets/shots/faecher.png';
+import importCheck from '../assets/shots/import-pruefen.png';
+import personDark from '../assets/shots/person-dunkel.png';
+import person from '../assets/shots/person.png';
+import checks from '../assets/shots/pruefungen.png';
+import start from '../assets/shots/start.png';
+import tree from '../assets/shots/stammbaum.png';
+
+const base = import.meta.env.BASE_URL.replace(/\/?$/, '/');
+const manual = `${base}handbuch/`;
+const download = 'https://github.com/Jeansy91/famtrace/releases/latest';
+const releases = 'https://github.com/Jeansy91/famtrace/releases';
+
+const title = 'Famtrace: Ahnenforschung auf dem eigenen Rechner';
+const description =
+	'Famtrace ist ein Ahnenforschungsprogramm für Windows. Personen, Familien, Quellen und Orte in einer Projektdatei auf deinem Rechner, ohne Konto und ohne Cloud.';
+
+const widths = [480, 800, 1200, 1440];
+const programs = [
+	'Legacy',
+	'RootsMagic',
+	'Family Tree Maker',
+	'MyHeritage',
+	'Ancestry',
+	'Gramps',
+	'webtrees',
+	'Ahnenblatt',
+];
+---
+
+<!doctype html>
+<html lang="de">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width, initial-scale=1" />
+		<title>{title}</title>
+		<meta name="description" content={description} />
+		<link rel="canonical" href={new URL(base, Astro.site)} />
+		<link rel="icon" href={`${base}favicon.svg`} type="image/svg+xml" />
+		<script is:inline>
+			// Gleiche Theme-Wahl wie im Handbuch (Starlight).
+			(() => {
+				const system = window.matchMedia('(prefers-color-scheme: dark)');
+				const apply = () => {
+					let stored;
+					try {
+						stored = localStorage.getItem('starlight-theme');
+					} catch {}
+					document.documentElement.dataset.theme = stored || (system.matches ? 'dark' : 'light');
+				};
+				apply();
+				system.addEventListener('change', apply);
+				window.addEventListener('storage', apply);
+				window.addEventListener('pageshow', apply);
+			})();
+		</script>
+	</head>
+	<body>
+		<a class="skip" href="#inhalt">Zum Inhalt springen</a>
+
+		<div class="hero">
+			<div class="hero-back">
+				<div class="hero-fan"><AncestorFan /></div>
+			</div>
+
+			<header class="top wrap">
+				<a class="brand" href={base}>
+					<img src={logo.src} alt="" width="34" height="34" />
+					<span>Famtrace</span>
+				</a>
+				<nav aria-label="Hauptnavigation">
+					<a href="#funktionen">Funktionen</a>
+					<a href={manual}>Handbuch</a>
+					<a href="#download">Download</a>
+				</nav>
+			</header>
+
+			<div class="intro wrap">
+				<h1>Ahnenforschung auf dem eigenen Rechner</h1>
+				<p>
+					Personen, Familien, Quellen und Orte in einer Projektdatei auf deinem Rechner, ohne Konto
+					und ohne Cloud. Mit Import und Export nach GEDCOM 5.5.1 und 7.0.
+				</p>
+				<div class="actions">
+					<a class="button primary" href={download}>Für Windows herunterladen</a>
+					<a class="button ghost" href={manual}>Handbuch lesen</a>
+				</div>
+				<p class="note">Beta-Version für Windows 10 und 11</p>
+			</div>
+
+			<div class="hero-shot wrap">
+				<Image
+					src={person}
+					widths={widths}
+					sizes="(min-width: 1240px) 1180px, 94vw"
+					alt="Personenansicht in Famtrace mit Lebenslauf und Familie"
+					class="shot on-light"
+					loading="lazy"
+				/>
+				<Image
+					src={personDark}
+					widths={widths}
+					sizes="(min-width: 1240px) 1180px, 94vw"
+					alt="Personenansicht in Famtrace mit Lebenslauf und Familie"
+					class="shot on-dark"
+					loading="lazy"
+				/>
+			</div>
+		</div>
+
+		<main id="inhalt">
+			<section class="life wrap" id="funktionen">
+				<div>
+					<h2>Ein Leben auf einer Seite</h2>
+					<p class="lead">
+						Was du über einen Menschen weißt, steht beisammen. Du siehst, was belegt ist und wo noch
+						etwas fehlt.
+					</p>
+				</div>
+				<dl>
+					<div>
+						<dt>Lebenslauf</dt>
+						<dd>
+							Ereignisse und datierte Merkmale wie Beruf oder Titel auf einem Zeitstrahl, auch
+							Heiraten mit dem Partner.
+						</dd>
+					</div>
+					<div>
+						<dt>Familie</dt>
+						<dd>
+							Eltern, Partner und Kinder direkt auf der Personenseite, mehrere Ehen nummeriert.
+						</dd>
+					</div>
+					<div>
+						<dt>Quellen</dt>
+						<dd>
+							Alle Quellenzitate der Person, nach Quelle gruppiert. Scans, Fotos und Weblinks
+							hängen an Person oder Ereignis.
+						</dd>
+					</div>
+				</dl>
+			</section>
+
+			<section class="band trees">
+				<div class="wrap">
+					<div class="trees-head">
+						<h2>Stammbaum und Fächer</h2>
+						<p>
+							Ahnentafel, Nachkommen und Sanduhr zeigen bis zu 250 Generationen. Der Fächer reicht
+							bis 20 Generationen. Beim Herauszoomen wechselt die Anzeige von Details über Nachnamen
+							zu Farbblöcken, eine Mini-Karte zeigt, wo du gerade bist.
+						</p>
+					</div>
+					<div class="trees-shots">
+						<Image
+							src={tree}
+							widths={widths}
+							sizes="(min-width: 900px) 940px, 94vw"
+							alt="Stammbaumansicht in Famtrace"
+							class="shot tree-shot"
+						/>
+						<Image
+							src={fan}
+							widths={widths}
+							sizes="(min-width: 900px) 540px, 80vw"
+							alt="Fächeransicht in Famtrace"
+							class="shot fan-shot"
+						/>
+					</div>
+				</div>
+			</section>
+
+			<section class="gedcom wrap">
+				<div class="gedcom-head">
+					<h2>GEDCOM prüfen, dann übernehmen</h2>
+					<p class="lead">
+						Der Import-Assistent zeigt Fehler in der Datei, etwa unlesbare Daten, kaputte Umlaute
+						oder fehlende Verweise, bevor etwas übernommen wird. Du kannst sie dort korrigieren.
+					</p>
+				</div>
+				<ol class="steps" aria-label="Schritte des Import-Assistenten">
+					<li>Datei</li>
+					<li>Prüfen</li>
+					<li>Zuordnen</li>
+					<li>Abgleichen</li>
+					<li>Übernehmen</li>
+				</ol>
+				<div class="gedcom-body">
+					<div>
+						<p>
+							Kommt später eine neuere Fassung der Datei, importierst du sie erneut. Hast du dieselbe
+							Angabe inzwischen selbst geändert, entscheidest du, welcher Wert gilt. Beim
+							Export wählst du das Zielprogramm, auch dessen eigene Felder werden geschrieben.
+						</p>
+						<h3>Import unter anderem aus</h3>
+						<ul class="programs">
+							{programs.map((name) => <li>{name}</li>)}
+						</ul>
+						<p><a href={`${manual}gedcom/import/`}>So importierst du eine Datei</a></p>
+					</div>
+					<Image
+						src={importCheck}
+						widths={widths}
+						sizes="(min-width: 900px) 760px, 94vw"
+						alt="Schritt Prüfen im Import-Assistenten von Famtrace"
+						class="shot"
+					/>
+				</div>
+			</section>
+
+			<section class="band quality">
+				<div class="split wrap">
+					<Image
+						src={checks}
+						widths={widths}
+						sizes="(min-width: 900px) 760px, 94vw"
+						alt="Seite Prüfungen in Famtrace mit Befunden"
+						class="shot"
+					/>
+					<div>
+						<h2>Fehler und Dubletten finden</h2>
+						<p>
+							Famtrace prüft nach jedem Import und jeder Änderung auf unmögliche Daten,
+							Widersprüche in Familien und Kreisbeziehungen.
+						</p>
+						<p>
+							Mögliche Dubletten erkennt es auch bei abweichender Schreibweise, mit Kölner Phonetik
+							und Beider-Morse. Du vergleichst beide Personen nebeneinander und kannst jede
+							Zusammenführung zurücknehmen.
+						</p>
+						<p>
+							Unter „Bereinigen“ suchst und ersetzt du im ganzen Projekt. Jeder Lauf lässt sich
+							ebenfalls zurücknehmen.
+						</p>
+					</div>
+				</div>
+			</section>
+
+			<section class="books">
+				<div class="split wrap">
+					<div>
+						<h2>Vom Projekt zum Buch</h2>
+						<p>Aus deinen Daten entstehen gesetzte Seiten als PDF.</p>
+						<dl class="book-list">
+							<dt>Familienblatt</dt>
+							<dd>Ein Ehepaar mit Eltern, Kindern und Quellen auf einen Blick.</dd>
+							<dt>Vorfahrenbuch</dt>
+							<dd>Die Vorfahren einer Person nach Generationen mit Kekulé-Nummern.</dd>
+							<dt>Nachfahrenbuch</dt>
+							<dd>Die Nachfahren einer Person, fortlaufend nummeriert.</dd>
+							<dt>Ortsfamilienbuch</dt>
+							<dd>Die Familien eines oder mehrerer Orte mit Verweisen und Registern.</dd>
+						</dl>
+						<p>
+							Vorfahren-, Nachfahren- und Ortsfamilienbuch gibt es auch als Word-Datei. Regeln zum
+							Datenschutz schützen lebende Personen.
+						</p>
+					</div>
+					<Image
+						src={book}
+						widths={widths}
+						sizes="(min-width: 900px) 640px, 94vw"
+						alt="Vorschau eines Buches in Famtrace"
+						class="shot book-shot"
+					/>
+				</div>
+			</section>
+
+			<section class="band data">
+				<div class="wrap">
+					<h2>Deine Daten bleiben bei dir</h2>
+					<div class="data-grid">
+						<div>
+							<p class="lead">
+								Famtrace arbeitet offline. Deine Einträge liegen in einer Projektdatei auf deinem
+								Rechner, und der GEDCOM-Export ist immer möglich, auch ohne Lizenz.
+							</p>
+							<p>
+								Internet braucht Famtrace nur für die Ortssuche im GOV (Geschichtliches
+								Orts-Verzeichnis), für Karten, Link-Vorschauen und die Update-Prüfung. Nach Updates
+								sucht es höchstens einmal am Tag und installiert erst nach deiner Bestätigung.
+							</p>
+							<p>
+								Mediendateien aus einem GEDCOM-Import werden verknüpft, nicht kopiert. Denk bei
+								deiner Sicherung auch an sie.
+							</p>
+						</div>
+						<Image
+							src={start}
+							widths={widths}
+							sizes="(min-width: 900px) 640px, 94vw"
+							alt="Startbildschirm von Famtrace"
+							class="shot"
+						/>
+					</div>
+				</div>
+			</section>
+
+			<section class="license wrap" id="lizenz">
+				<h2>Frei und mit Lizenz</h2>
+				<table>
+					<thead>
+						<tr>
+							<td></td>
+							<th scope="col">Frei</th>
+							<th scope="col">Mit Lizenz</th>
+						</tr>
+					</thead>
+					<tbody>
+						<tr>
+							<th scope="row">Projekte bis 250 Personen</th>
+							<td>voll nutzbar</td>
+							<td>ja</td>
+						</tr>
+						<tr>
+							<th scope="row">
+								Größere Projekte importieren, ansehen, durchsuchen, Berichte, Export
+							</th>
+							<td>ja</td>
+							<td>ja</td>
+						</tr>
+						<tr>
+							<th scope="row">Größere Projekte bearbeiten</th>
+							<td>nein (schreibgeschützt)</td>
+							<td>ja</td>
+						</tr>
+						<tr>
+							<th scope="row">Updates</th>
+							<td>ja</td>
+							<td>1 Jahr ab Kauf, die Version bleibt dauerhaft nutzbar</td>
+						</tr>
+					</tbody>
+				</table>
+				<p>
+					Die Lizenz ist ein Einmalkauf ohne Abo, ohne Online-Aktivierung und ohne Gerätegrenze für
+					deine eigenen Rechner. Deine Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen
+					immer. Den Schlüssel trägst du unter Einstellungen › Lizenz ein.
+				</p>
+			</section>
+
+			<section class="download" id="download">
+				<div class="wrap download-grid">
+					<div>
+						<h2>Famtrace herunterladen</h2>
+						<p>
+							Lade unter Releases die Datei <code>Famtrace_&lt;Version&gt;_x64-setup.exe</code>
+							herunter und führe sie aus. Die Installation braucht keine Administratorrechte.
+						</p>
+						<a class="button primary" href={download}>Für Windows herunterladen</a>
+						<p class="note">
+							Famtrace ist eine Beta-Version, Fehler sind zu erwarten. Sichere deine Daten vor dem
+							Import und vor größeren Änderungen, zum Beispiel als GEDCOM-Datei aus deinem
+							bisherigen Programm.
+						</p>
+					</div>
+					<div>
+						<h3>Systemvoraussetzungen</h3>
+						<ul>
+							<li>Windows 10 oder 11, 64 Bit</li>
+							<li>
+								Microsoft Edge WebView2. Bei Windows 11 ist es vorinstalliert, sonst lädt der
+								Installer es nach.
+							</li>
+						</ul>
+						<h3>Hinweis zu SmartScreen</h3>
+						<p>
+							Windows kann beim ersten Start melden „Der Computer wurde durch Windows geschützt“,
+							weil der Installer noch nicht code-signiert ist. Wähle dann „Weitere Informationen“
+							und „Trotzdem ausführen“.
+						</p>
+					</div>
+				</div>
+			</section>
+		</main>
+
+		<footer class="wrap">
+			<span class="brand">
+				<img src={logo.src} alt="" width="26" height="26" />
+				<span>Famtrace</span>
+			</span>
+			<nav aria-label="Fußzeile">
+				<a href={manual}>Handbuch</a>
+				<a href={download}>Download</a>
+				<a href={releases}>Änderungen</a>
+				{
+					/*
+					Impressum und Datenschutz: vor der Veröffentlichung ergänzen und hier verlinken.
+					<a href={`${base}impressum/`}>Impressum</a>
+					<a href={`${base}datenschutz/`}>Datenschutz</a>
+					*/
+				}
+			</nav>
+		</footer>
+	</body>
+</html>

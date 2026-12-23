@@ -1,0 +1,61 @@
+---
+/** Halbkreisförmiger Ahnenfächer: Ring g hat 2^g Plätze, eine Linie ist hervorgehoben. */
+const RINGS = 5;
+const CORE = 110;
+const WIDTH = 150;
+const R = CORE + RINGS * WIDTH;
+/** Gewählte Abzweigung je Generation (0 = linke Hälfte, 1 = rechte). */
+const LINE = [1, 0, 1, 1, 0];
+
+const point = (r: number, t: number) =>
+	`${(-r * Math.cos(t * Math.PI)).toFixed(1)} ${(-r * Math.sin(t * Math.PI)).toFixed(1)}`;
+
+const segments: { d: string; cls: string }[] = [];
+let traced = 0;
+for (let ring = 0; ring < RINGS; ring++) {
+	const count = 2 ** (ring + 1);
+	const inner = CORE + ring * WIDTH;
+	const outer = inner + WIDTH;
+	traced = traced * 2 + LINE[ring];
+	for (let i = 0; i < count; i++) {
+		const [from, to] = [i / count, (i + 1) / count];
+		segments.push({
+			d: `M${point(outer, from)}A${outer} ${outer} 0 0 1 ${point(outer, to)}L${point(inner, to)}A${inner} ${inner} 0 0 0 ${point(inner, from)}Z`,
+			cls: i === traced ? 'line' : `tone${(i + ring) % 3}`,
+		});
+	}
+}
+---
+
+<svg viewBox={`${-R} ${-R} ${2 * R} ${R}`} aria-hidden="true" focusable="false">
+	{segments.map((s) => <path d={s.d} class={s.cls} />)}
+	<path d={`M${-CORE} 0A${CORE} ${CORE} 0 0 1 ${CORE} 0Z`} class="line" />
+</svg>
+
+<style>
+	svg {
+		display: block;
+		width: 100%;
+		height: auto;
+	}
+	path {
+		stroke: var(--hero-bg);
+		stroke-width: 9;
+		stroke-linejoin: round;
+	}
+	.tone0 {
+		fill: #a8cdb8;
+		fill-opacity: 0.13;
+	}
+	.tone1 {
+		fill: #7fb598;
+		fill-opacity: 0.09;
+	}
+	.tone2 {
+		fill: #a8cdb8;
+		fill-opacity: 0.05;
+	}
+	.line {
+		fill: light-dark(#d08a6c, #c07a5d);
+	}
+</style>

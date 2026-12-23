@@ -85,7 +85,7 @@ Nach dem Import kann ein **Feldvergleich** folgen. Er zeigt, wo sich Datei und P
 
 ![Schritt Abgleichen: Feldvergleich mit dem aktuellen Wert, dem Wert aus der Datei und der Wahl Aktuell, Neu oder Beide](../../../../assets/shots/import-abgleich.png)
 
-Erkennt Famtrace die Datei als neuere Fassung eines früheren Imports, steht das schon im Schritt **Datei**. Dann übernimmt Famtrace Änderungen aus der Datei selbst, wenn du die Angabe seit dem letzten Import nicht bearbeitet hast. Der Vergleich zeigt nur Angaben, die du und die Datei unterschiedlich geändert habt.
+Erkennt Famtrace die Datei als neuere Fassung eines früheren Imports, steht das schon im Schritt **Datei**. Dann übernimmt Famtrace Änderungen aus der Datei selbst, wenn du die Angabe seit dem letzten Import nicht bearbeitet hast. Gibt es nichts zu entscheiden, geschieht das sofort. Sonst zeigt der Vergleich die Fälle, die du klären musst. Mehr dazu unter [Datei erneut importieren](/famtrace/handbuch/gedcom/erneut-importieren/).
 
 ## Schritt 5: Übernehmen
 
@@ -98,7 +98,7 @@ Jetzt werden die Daten in das Projekt geschrieben. Du siehst den Fortschritt. Mi
 - Famtrace prüft die Daten automatisch. Die Befunde findest du in der Seitenleiste unter **Prüfungen**.
 - Mit **Zu den Personen** siehst du deine Daten an.
 
-War der Import ein Fehler, öffne **GEDCOM-Import**. Unter **Letzter Import** kannst du ihn mit **Zurücknehmen** rückgängig machen.
+War der Import ein Fehler, öffne **GEDCOM-Import**. Unter **Letzter Import** kannst du ihn mit **Zurücknehmen** rückgängig machen. In einem schreibgeschützten Projekt fehlt dieser Knopf.
 
 :::caution[Zurücknehmen]
 Dabei gehen auch alle Änderungen verloren, die du seit dem Import gemacht hast.

@@ -1,6 +1,6 @@
 ---
 title: Installation
-description: So lädst du Famtrace herunter, installierst es und legst dein erstes Projekt an.
+description: So laden Sie Famtrace herunter, installieren es und legen Ihr erstes Projekt an.
 sidebar:
   order: 1
 ---
@@ -13,72 +13,72 @@ sidebar:
 
 ## Famtrace herunterladen
 
-1. Öffne im Internetbrowser die Seite [github.com/famtrace/famtrace/releases/latest](https://github.com/famtrace/famtrace/releases/latest).
-2. Lade die Datei herunter, deren Name mit `Famtrace_` beginnt und auf `_x64-setup.exe` endet. Dazwischen steht die Versionsnummer.
+1. Öffnen Sie im Internetbrowser die Seite [github.com/famtrace/famtrace/releases/latest](https://github.com/famtrace/famtrace/releases/latest).
+2. Laden Sie die Datei herunter, deren Name mit `Famtrace_` beginnt und auf `_x64-setup.exe` endet. Dazwischen steht die Versionsnummer.
 
 ## Famtrace installieren
 
-1. Starte die heruntergeladene Datei mit einem Doppelklick.
-2. Erscheint die Meldung „Der Computer wurde durch Windows geschützt“, klicke auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
-3. Folge den Schritten des Installationsprogramms. Du brauchst dafür keine Administratorrechte.
+1. Starten Sie die heruntergeladene Datei mit einem Doppelklick.
+2. Erscheint die Meldung „Der Computer wurde durch Windows geschützt“, klicken Sie auf **Weitere Informationen** und dann auf **Trotzdem ausführen**.
+3. Folgen Sie den Schritten des Installationsprogramms. Sie brauchen dafür keine Administratorrechte.
 
 :::note[Warum warnt Windows?]
-Die Meldung kommt vom Windows-Schutz SmartScreen. Er warnt, weil das Installationsprogramm noch keine digitale Signatur hat. Lade die Datei deshalb nur von der oben genannten Seite herunter.
+Die Meldung kommt vom Windows-Schutz SmartScreen. Er warnt, weil das Installationsprogramm noch keine digitale Signatur hat. Laden Sie die Datei deshalb nur von der oben genannten Seite herunter.
 :::
 
 :::caution[Beta-Version]
-Famtrace ist noch in der Entwicklung, und Fehler sind zu erwarten. Sichere deine Daten, bevor du sie importierst oder viel änderst. Das kann zum Beispiel eine GEDCOM-Datei aus deinem bisherigen Programm sein. GEDCOM ist das übliche Austauschformat für Stammbaumdaten.
+Famtrace ist noch in der Entwicklung, und Fehler sind zu erwarten. Sichern Sie Ihre Daten, bevor Sie Daten importieren oder viel ändern. Das kann zum Beispiel eine GEDCOM-Datei aus Ihrem bisherigen Programm sein. GEDCOM ist das übliche Austauschformat für Stammbaumdaten.
 :::
 
 ## Der erste Start: Wie lege ich ein Projekt an?
 
-Ein Projekt ist deine Sammlung von Personen, Familien, Ereignissen und Quellen. Auf dem Startbildschirm hast du vier Möglichkeiten:
+Ein Projekt ist Ihre Sammlung von Personen, Familien, Ereignissen und Quellen. Auf dem Startbildschirm haben Sie vier Möglichkeiten:
 
-- **Neues Projekt**: Du beginnst mit einem leeren Projekt.
-- **Projekt öffnen…**: Du öffnest ein vorhandenes Projekt. Projektdateien enden auf `.famtrace`.
-- **GEDCOM-Datei importieren…**: Du legst ein neues Projekt an und übernimmst Daten aus einer GEDCOM-Datei. Die Schritte stehen unter [GEDCOM-Datei importieren](/famtrace/handbuch/gedcom/import/).
-- **Sicherung wiederherstellen…**: Du legst aus einer [Sicherung](/famtrace/handbuch/einstellungen/sicherung/) ein neues Projekt an.
+- **Neues Projekt**: Sie beginnen mit einem leeren Projekt.
+- **Projekt öffnen…**: Sie öffnen ein vorhandenes Projekt. Projektdateien enden auf `.famtrace`.
+- **GEDCOM-Datei importieren…**: Sie legen ein neues Projekt an und übernehmen Daten aus einer GEDCOM-Datei. Die Schritte stehen unter [GEDCOM-Datei importieren](/famtrace/handbuch/gedcom/import/).
+- **Sicherung wiederherstellen…**: Sie legen aus einer [Sicherung](/famtrace/handbuch/einstellungen/sicherung/) ein neues Projekt an.
 
-Für ein neues Projekt gehst du so vor:
+Für ein neues Projekt gehen Sie so vor:
 
-1. Klicke auf **Neues Projekt**.
-2. Wähle im Speicherfenster einen Ort und gib einen Namen ein.
-3. Speichere. Famtrace öffnet das neue Projekt.
+1. Klicken Sie auf **Neues Projekt**.
+2. Wählen Sie im Speicherfenster einen Ort und geben Sie einen Namen ein.
+3. Speichern Sie. Famtrace öffnet das neue Projekt.
 
-Später findest du deine Projekte auf dem Startbildschirm unter **Zuletzt geöffnet**.
+Später finden Sie Ihre Projekte auf dem Startbildschirm unter **Zuletzt geöffnet**.
 
 ## Wo wird mein Projekt gespeichert?
 
-Famtrace legt für jedes neue Projekt einen eigenen Ordner an. Wählst du zum Beispiel den Namen „Familie Weber“, sieht das so aus:
+Famtrace legt für jedes neue Projekt einen eigenen Ordner an. Wählen Sie zum Beispiel den Namen „Familie Weber“, sieht das so aus:
 
 - Ordner `Familie Weber`
-  - Datei `Familie Weber.famtrace`: dein Projekt
+  - Datei `Familie Weber.famtrace`: Ihr Projekt
   - Ordner `imports`: aufbewahrte GEDCOM-Dateien aus Importen
   - Ordner `backups`: Kopien, die Famtrace vor dem Umstellen auf eine neue Version anlegt
   - Ordner `media`: Bilder und Dokumente aus einer wiederhergestellten Sicherung, falls welche nötig waren
 
-Gibt es schon einen Ordner mit diesem Namen, in dem etwas liegt, wähle einen anderen Namen.
+Gibt es schon einen Ordner mit diesem Namen, in dem etwas liegt, wählen Sie einen anderen Namen.
 
 :::tip[Projekt sichern]
-Famtrace sichert dein Projekt anfangs täglich selbst, aber ohne Bilder und Dokumente und in deine Dokumente auf demselben Computer. Wähle am besten einen Ordner auf einem anderen Laufwerk und sichere ab und zu mit Medien. Wie das geht, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
+Famtrace sichert Ihr Projekt anfangs täglich selbst, aber ohne Bilder und Dokumente und in Ihre Dokumente auf demselben Computer. Wählen Sie am besten einen Ordner auf einem anderen Laufwerk und sichern Sie ab und zu mit Medien. Wie das geht, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
 :::
 
-Auf dem Startbildschirm gibt es bei jedem Projekt zwei Befehle. **Nur aus Famtrace entfernen** nimmt das Projekt nur aus der Liste. **Von Festplatte löschen** löscht deine Projektdaten endgültig. Deine [Sicherungen](/famtrace/handbuch/einstellungen/sicherung/) bleiben erhalten.
+Auf dem Startbildschirm gibt es bei jedem Projekt zwei Befehle. **Nur aus Famtrace entfernen** nimmt das Projekt nur aus der Liste. **Von Festplatte löschen** löscht Ihre Projektdaten endgültig. Ihre [Sicherungen](/famtrace/handbuch/einstellungen/sicherung/) bleiben erhalten.
 
 ## Wie bekomme ich Updates?
 
-Famtrace sucht beim Start selbst nach neuen Versionen, höchstens einmal am Tag. Installiert wird nur, wenn du es bestätigst.
+Famtrace sucht beim Start selbst nach neuen Versionen, höchstens einmal am Tag. Installiert wird nur, wenn Sie es bestätigen.
 
-1. Erscheint **Update verfügbar**, kannst du dir die Änderungen ansehen.
-2. Klicke auf **Installieren und neu starten** oder auf **Später**.
+1. Erscheint **Update verfügbar**, können Sie sich die Änderungen ansehen.
+2. Klicken Sie auf **Installieren und neu starten** oder auf **Später**.
 
-Du kannst auch selbst suchen. Öffne **Einstellungen**, dann **Updates**, und klicke auf **Nach Updates suchen**. Dort kannst du auch **Beim Start nach Updates suchen** ausschalten.
+Sie können auch selbst suchen. Öffnen Sie **Einstellungen**, dann **Updates**, und klicken Sie auf **Nach Updates suchen**. Dort können Sie auch **Beim Start nach Updates suchen** ausschalten.
 
 ## Funktioniert Famtrace ohne Internet?
 
-Ja. Deine Daten liegen auf deinem Computer. Du brauchst kein Konto und keine Cloud.
+Ja. Ihre Daten liegen auf Ihrem Computer. Sie brauchen kein Konto und keine Cloud.
 
-Internet brauchst du nur für:
+Internet brauchen Sie nur für:
 
 - das Herunterladen von Famtrace und gegebenenfalls von WebView2,
 - die Suche nach Updates und deren Download,

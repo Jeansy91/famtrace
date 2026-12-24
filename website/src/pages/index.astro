@@ -22,7 +22,7 @@ const releases = 'https://github.com/famtrace/famtrace/releases';
 
 const title = 'Famtrace: Ahnenforschung auf dem eigenen Rechner';
 const description =
-	'Famtrace ist ein Ahnenforschungsprogramm für Windows. Personen, Familien, Quellen und Orte in einer Projektdatei auf deinem Rechner, ohne Konto und ohne Cloud.';
+	'Famtrace ist ein Ahnenforschungsprogramm für Windows. Personen, Familien, Quellen und Orte in einer Projektdatei auf Ihrem Rechner, ohne Konto und ohne Cloud.';
 
 const widths = [480, 800, 1200, 1440];
 const programs = [
@@ -87,7 +87,7 @@ const programs = [
 			<div class="intro wrap">
 				<h1>Ahnenforschung auf dem eigenen Rechner</h1>
 				<p>
-					Personen, Familien, Quellen und Orte in einer Projektdatei auf deinem Rechner, ohne Konto
+					Personen, Familien, Quellen und Orte in einer Projektdatei auf Ihrem Rechner, ohne Konto
 					und ohne Cloud. Mit Import und Export nach GEDCOM 5.5.1 und 7.0.
 				</p>
 				<div class="actions">
@@ -122,8 +122,8 @@ const programs = [
 				<div>
 					<h2>Ein Leben auf einer Seite</h2>
 					<p class="lead">
-						Was du über einen Menschen weißt, steht beisammen. Du siehst, was belegt ist und wo noch
-						etwas fehlt.
+						Was Sie über einen Menschen wissen, steht beisammen. Sie sehen, was belegt ist und wo
+						noch etwas fehlt.
 					</p>
 				</div>
 				<dl>
@@ -157,7 +157,7 @@ const programs = [
 						<p>
 							Ahnentafel, Nachkommen und Sanduhr zeigen bis zu 250 Generationen. Der Fächer reicht
 							bis 20 Generationen. Beim Herauszoomen wechselt die Anzeige von Details über Nachnamen
-							zu Farbblöcken, eine Mini-Karte zeigt, wo du gerade bist.
+							zu Farbblöcken, eine Mini-Karte zeigt, wo Sie gerade sind.
 						</p>
 					</div>
 					<div class="trees-shots">
@@ -184,7 +184,7 @@ const programs = [
 					<h2>GEDCOM prüfen, dann übernehmen</h2>
 					<p class="lead">
 						Der Import-Assistent zeigt Fehler in der Datei, etwa unlesbare Daten, kaputte Umlaute
-						oder fehlende Verweise, bevor etwas übernommen wird. Du kannst sie dort korrigieren.
+						oder fehlende Verweise, bevor etwas übernommen wird. Sie können diese dort korrigieren.
 					</p>
 				</div>
 				<ol class="steps" aria-label="Schritte des Import-Assistenten">
@@ -197,15 +197,15 @@ const programs = [
 				<div class="gedcom-body">
 					<div>
 						<p>
-							Kommt später eine neuere Fassung der Datei, importierst du sie erneut. Hast du dieselbe
-							Angabe inzwischen selbst geändert, entscheidest du, welcher Wert gilt. Beim
-							Export wählst du das Zielprogramm, auch dessen eigene Felder werden geschrieben.
+							Kommt später eine neuere Fassung der Datei, importieren Sie diese erneut. Haben Sie
+							dieselbe Angabe inzwischen selbst geändert, entscheiden Sie, welcher Wert gilt. Beim
+							Export wählen Sie das Zielprogramm, auch dessen eigene Felder werden geschrieben.
 						</p>
 						<h3>Import unter anderem aus</h3>
 						<ul class="programs">
 							{programs.map((name) => <li>{name}</li>)}
 						</ul>
-						<p><a href={`${manual}gedcom/import/`}>So importierst du eine Datei</a></p>
+						<p><a href={`${manual}gedcom/import/`}>So importieren Sie eine Datei</a></p>
 					</div>
 					<Image
 						src={importCheck}
@@ -234,11 +234,11 @@ const programs = [
 						</p>
 						<p>
 							Mögliche Dubletten erkennt es auch bei abweichender Schreibweise, mit Kölner Phonetik
-							und Beider-Morse. Du vergleichst beide Personen nebeneinander und kannst jede
+							und Beider-Morse. Sie vergleichen beide Personen nebeneinander und können jede
 							Zusammenführung zurücknehmen.
 						</p>
 						<p>
-							Unter „Bereinigen“ suchst und ersetzt du im ganzen Projekt. Jeder Lauf lässt sich
+							Unter „Bereinigen“ suchen und ersetzen Sie im ganzen Projekt. Jeder Lauf lässt sich
 							ebenfalls zurücknehmen.
 						</p>
 					</div>
@@ -249,7 +249,7 @@ const programs = [
 				<div class="split wrap">
 					<div>
 						<h2>Vom Projekt zum Buch</h2>
-						<p>Aus deinen Daten entstehen gesetzte Seiten als PDF.</p>
+						<p>Aus Ihren Daten entstehen gesetzte Seiten als PDF.</p>
 						<dl class="book-list">
 							<dt>Familienblatt</dt>
 							<dd>Ein Ehepaar mit Eltern, Kindern und Quellen auf einen Blick.</dd>
@@ -277,21 +277,21 @@ const programs = [
 
 			<section class="band data">
 				<div class="wrap">
-					<h2>Deine Daten bleiben bei dir</h2>
+					<h2>Ihre Daten bleiben bei Ihnen</h2>
 					<div class="data-grid">
 						<div>
 							<p class="lead">
-								Famtrace arbeitet offline. Deine Einträge liegen in einer Projektdatei auf deinem
+								Famtrace arbeitet offline. Ihre Einträge liegen in einer Projektdatei auf Ihrem
 								Rechner, und der GEDCOM-Export ist immer möglich, auch ohne Lizenz.
 							</p>
 							<p>
 								Internet braucht Famtrace nur für die Ortssuche im GOV (Geschichtliches
 								Orts-Verzeichnis), für Karten, Link-Vorschauen und die Update-Prüfung. Nach Updates
-								sucht es höchstens einmal am Tag und installiert erst nach deiner Bestätigung.
+								sucht es höchstens einmal am Tag und installiert erst nach Ihrer Bestätigung.
 							</p>
 							<p>
-								Mediendateien aus einem GEDCOM-Import werden verknüpft, nicht kopiert. Denk bei
-								deiner Sicherung auch an sie.
+								Mediendateien aus einem GEDCOM-Import werden verknüpft, nicht kopiert. Denken Sie
+								bei Ihrer Sicherung auch an sie.
 							</p>
 						</div>
 						<Image
@@ -342,8 +342,8 @@ const programs = [
 				</table>
 				<p>
 					Die Lizenz ist ein Einmalkauf ohne Abo, ohne Online-Aktivierung und ohne Gerätegrenze für
-					deine eigenen Rechner. Deine Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen
-					immer. Den Schlüssel trägst du unter Einstellungen › Lizenz ein.
+					Ihre eigenen Rechner. Ihre Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen
+					immer. Den Schlüssel tragen Sie unter Einstellungen › Lizenz ein.
 				</p>
 			</section>
 
@@ -352,13 +352,13 @@ const programs = [
 					<div>
 						<h2>Famtrace herunterladen</h2>
 						<p>
-							Lade unter Releases die Datei <code>Famtrace_&lt;Version&gt;_x64-setup.exe</code>
-							herunter und führe sie aus. Die Installation braucht keine Administratorrechte.
+							Laden Sie unter Releases die Datei <code>Famtrace_&lt;Version&gt;_x64-setup.exe</code>
+							herunter und starten Sie diese. Die Installation braucht keine Administratorrechte.
 						</p>
 						<a class="button primary" href={download}>Für Windows herunterladen</a>
 						<p class="note">
-							Famtrace ist eine Beta-Version, Fehler sind zu erwarten. Sichere deine Daten vor dem
-							Import und vor größeren Änderungen, zum Beispiel als GEDCOM-Datei aus deinem
+							Famtrace ist eine Beta-Version, Fehler sind zu erwarten. Sichern Sie Ihre Daten vor
+							dem Import und vor größeren Änderungen, zum Beispiel als GEDCOM-Datei aus Ihrem
 							bisherigen Programm.
 						</p>
 					</div>
@@ -374,8 +374,8 @@ const programs = [
 						<h3>Hinweis zu SmartScreen</h3>
 						<p>
 							Windows kann beim ersten Start melden „Der Computer wurde durch Windows geschützt“,
-							weil der Installer noch nicht code-signiert ist. Wähle dann „Weitere Informationen“
-							und „Trotzdem ausführen“.
+							weil der Installer noch nicht code-signiert ist. Wählen Sie dann „Weitere
+							Informationen“ und „Trotzdem ausführen“.
 						</p>
 					</div>
 				</div>

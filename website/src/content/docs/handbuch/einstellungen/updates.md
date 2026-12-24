@@ -1,11 +1,11 @@
 ---
 title: Updates
-description: So sucht und installiert Famtrace neue Versionen und das passiert dabei mit deinen Projekten.
+description: So sucht und installiert Famtrace neue Versionen und das passiert dabei mit Ihren Projekten.
 sidebar:
   order: 5
 ---
 
-Ein Update ist eine neue Version von Famtrace. Installiert wird nie ohne deine Bestätigung.
+Ein Update ist eine neue Version von Famtrace. Installiert wird nie ohne Ihre Bestätigung.
 
 ## Automatisch nach Updates suchen
 
@@ -15,39 +15,39 @@ Ohne Internet bleibt die Suche beim Start still.
 
 Abschalten oder einschalten:
 
-1. Öffne **Einstellungen**, dann **Updates**.
-2. Schalte **Beim Start nach Updates suchen** um.
+1. Öffnen Sie **Einstellungen**, dann **Updates**.
+2. Schalten Sie **Beim Start nach Updates suchen** um.
 
 ## Selbst nach Updates suchen
 
-1. Öffne **Einstellungen**, dann **Updates**. Dort steht auch die **Installierte Version**.
-2. Klicke auf **Nach Updates suchen**.
-3. Ist eine neue Version da, siehst du sie unter **Neues Release**. Ein Release ist eine veröffentlichte Version.
-4. Mit **Änderungen anzeigen** liest du vorher, was sich ändert.
+1. Öffnen Sie **Einstellungen**, dann **Updates**. Dort steht auch die **Installierte Version**.
+2. Klicken Sie auf **Nach Updates suchen**.
+3. Ist eine neue Version da, sehen Sie diese unter **Neues Release**. Ein Release ist eine veröffentlichte Version.
+4. Mit **Änderungen anzeigen** lesen Sie vorher, was sich ändert.
 
 ## Update installieren
 
-1. Beende, was du gerade eingibst.
-2. Klicke auf **Installieren und neu starten**. Im Startdialog kannst du stattdessen **Später** wählen.
+1. Beenden Sie, was Sie gerade eingeben.
+2. Klicken Sie auf **Installieren und neu starten**. Im Startdialog können Sie stattdessen **Später** wählen.
 3. Famtrace lädt das Update herunter, wird geschlossen und startet neu.
 
-Deine Daten bleiben erhalten.
+Ihre Daten bleiben erhalten.
 
 ## Warnung: Lizenzverlängerung nötig
 
-Ist das Update nach dem Datum **Updates bis** deiner Lizenz erschienen, warnt Famtrace. Der Knopf heißt dann **Trotzdem installieren**.
+Ist das Update nach dem Datum **Updates bis** Ihrer Lizenz erschienen, warnt Famtrace. Der Knopf heißt dann **Trotzdem installieren**.
 
 :::caution[Vor dem Trotzdem installieren]
-Ohne Verlängerung läuft die neue Version als freie Version. Projekte mit mehr als 250 Personen sind dann schreibgeschützt. Deine bisherige Version bleibt voll nutzbar. Siehe [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
+Ohne Verlängerung läuft die neue Version als freie Version. Projekte mit mehr als 250 Personen sind dann schreibgeschützt. Ihre bisherige Version bleibt voll nutzbar. Siehe [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
 :::
 
 ## Projekt nach einem Update öffnen
 
-Nach manchen Updates muss Famtrace ein Projekt beim ersten Öffnen umstellen. Das kann etwas dauern. Du siehst dann **Migration** mit einem Fortschritt. Migration bedeutet, dass die Projektdatei an die neue Version angepasst wird.
+Nach manchen Updates muss Famtrace ein Projekt beim ersten Öffnen umstellen. Das kann etwas dauern. Sie sehen dann **Migration** mit einem Fortschritt. Migration bedeutet, dass die Projektdatei an die neue Version angepasst wird.
 
-Vorher legt Famtrace selbst eine Sicherungskopie im Projektordner an. Wie du selbst sicherst, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/). Ein umgestelltes Projekt lässt sich mit einer älteren Version nicht mehr öffnen.
+Vorher legt Famtrace selbst eine Sicherungskopie im Projektordner an. Wie Sie selbst sichern, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/). Ein umgestelltes Projekt lässt sich mit einer älteren Version nicht mehr öffnen.
 
 ## Update funktioniert nicht
 
-- **Die Suche nach Updates ist fehlgeschlagen:** Prüfe die Internetverbindung und versuche es später erneut.
-- **Das Update konnte nicht installiert werden:** Versuche es später erneut. Du kannst Famtrace auch wie unter [Installation](/famtrace/handbuch/erste-schritte/installation/) herunterladen und installieren.
+- **Die Suche nach Updates ist fehlgeschlagen:** Prüfen Sie die Internetverbindung und versuchen Sie es später erneut.
+- **Das Update konnte nicht installiert werden:** Versuchen Sie es später erneut. Sie können Famtrace auch wie unter [Installation](/famtrace/handbuch/erste-schritte/installation/) herunterladen und installieren.

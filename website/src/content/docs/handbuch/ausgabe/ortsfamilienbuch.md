@@ -1,17 +1,17 @@
 ---
 title: Ortsfamilienbuch
-description: So erzeugst du ein Buch über die Familien eines Ortes, einer Quelle oder deines ganzen Projekts.
+description: So erzeugen Sie ein Buch über die Familien eines Ortes, einer Quelle oder Ihres ganzen Projekts.
 sidebar:
   order: 4
 ---
 
-Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und Registern. In Famtrace heißt die Seite **Familienbuch**. Du öffnest sie in der Seitenleiste mit **Berichte**. Dort steht auch das [Melderegister](/famtrace/handbuch/ausgabe/melderegister/), zwischen beiden wechselst du oben auf der Seite.
+Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und Registern. In Famtrace heißt die Seite **Familienbuch**. Sie öffnen diese in der Seitenleiste mit **Berichte**. Dort steht auch das [Melderegister](/famtrace/handbuch/ausgabe/melderegister/), zwischen beiden wechseln Sie oben auf der Seite.
 
 ## Familienbuch erstellen
 
-1. Wähle aus, welche Familien ins Buch kommen.
-2. Stelle Aufbau und Datenschutz ein. Rechts siehst du die Vorschau der ersten Seiten.
-3. Klicke auf **PDF erzeugen** oder **Als Word-Datei (DOCX)** und wähle den Speicherort.
+1. Wählen Sie aus, welche Familien ins Buch kommen.
+2. Stellen Sie Aufbau und Datenschutz ein. Rechts sehen Sie die Vorschau der ersten Seiten.
+3. Klicken Sie auf **PDF erzeugen** oder **Als Word-Datei (DOCX)** und wählen Sie den Speicherort.
 
 Über der Vorschau stehen die Zahl der **Einträge**, der **Personen** und der **Personen gekürzt**. Famtrace merkt sich die Einstellungen für jedes Projekt.
 
@@ -19,20 +19,20 @@ Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und 
 
 ## Nach Orten, Quellen und Zeitraum auswählen
 
-Bei **Umfang** wählst du **Alle Daten** oder **Nach Orten, Quellen und Zeitraum**. **Alle Daten** enthält auch Personen ohne Familie.
+Bei **Umfang** wählen Sie **Alle Daten** oder **Nach Orten, Quellen und Zeitraum**. **Alle Daten** enthält auch Personen ohne Familie.
 
-Bei der Auswahl gehst du so vor:
+Bei der Auswahl gehen Sie so vor:
 
-1. Füge mit **+ Ort** oder **+ Quelle** die gewünschten Orte und Quellen hinzu.
-2. Hast du beides gewählt, bestimme bei **Orte und Quellen**, ob **Beides muss zutreffen** oder **Eines genügt**.
-3. Hake an, welche Ereignisse zählen: **Heirat**, **Geburt/Taufe eines Kindes**, **Tod/Begräbnis eines Partners** und **Wohnort**.
-4. Begrenze bei Bedarf mit **Von** und **Bis** die Jahre.
+1. Fügen Sie mit **+ Ort** oder **+ Quelle** die gewünschten Orte und Quellen hinzu.
+2. Haben Sie beides gewählt, bestimmen Sie bei **Orte und Quellen**, ob **Beides muss zutreffen** oder **Eines genügt**.
+3. Haken Sie an, welche Ereignisse zählen: **Heirat**, **Geburt/Taufe eines Kindes**, **Tod/Begräbnis eines Partners** und **Wohnort**.
+4. Begrenzen Sie bei Bedarf mit **Von** und **Bis** die Jahre.
 
 Eine Familie kommt ins Buch, wenn eines dieser Ereignisse zur Auswahl passt. Eine Quelle an der Person oder Familie zählt auch.
 
 ## Aufbau, Schrift und Titel
 
-Unter **Aufbau** stellst du unter anderem ein:
+Unter **Aufbau** stellen Sie unter anderem ein:
 
 - **Satz** (ein- oder zweispaltig), **Schriftgröße** und **Zeilenabstand**
 - **Sortierung** nach Name oder Heiratsdatum
@@ -46,20 +46,20 @@ Unter **Aufbau** stellst du unter anderem ein:
 
 ## Register
 
-Du kannst Register für **Familiennamen**, **Orte**, **Berufe**, **Quellen** und **Alle Personen** drucken. Mit dem Schalter schaltest du ein Register ein oder aus. Zum Umsortieren ziehst du es an eine andere Stelle oder nutzt die Pfeiltasten.
+Sie können Register für **Familiennamen**, **Orte**, **Berufe**, **Quellen** und **Alle Personen** drucken. Mit dem Schalter schalten Sie ein Register ein oder aus. Zum Umsortieren ziehen Sie es an eine andere Stelle oder nutzen die Pfeiltasten.
 
 ## Datenschutz und Schutzfristen
 
-Für **Lebende Personen** und **Kürzlich Verstorbene** wählst du **Nicht erwähnen**, **Nur Name**, **Nur Jahre** oder **Alles zeigen**. Vorgewählt ist jeweils **Nur Jahre**.
+Für **Lebende Personen** und **Kürzlich Verstorbene** wählen Sie **Nicht erwähnen**, **Nur Name**, **Nur Jahre** oder **Alles zeigen**. Vorgewählt ist jeweils **Nur Jahre**.
 
-Bei **Voreinstellung** wählst du die Fristen:
+Bei **Voreinstellung** wählen Sie die Fristen:
 
 | Voreinstellung | Geburt | Heirat | Tod |
 | --- | --- | --- | --- |
 | Deutschland (PStG) | 110 Jahre | 80 Jahre | 30 Jahre |
 | Frankreich | 75 Jahre | 75 Jahre | keine |
 
-Du kannst die Zahlen auch selbst ändern.
+Sie können die Zahlen auch selbst ändern.
 
 So entscheidet Famtrace:
 
@@ -73,5 +73,5 @@ So entscheidet Famtrace:
 **Todesursache, Notizen, Adoption und Vaterschaft bei geschützten Personen weglassen** ist angehakt.
 
 :::caution[Buch vor der Veröffentlichung prüfen]
-Fehlen bei einer Person und ihren Angehörigen alle Daten, kann Famtrace nicht erkennen, dass sie lebt. Sie erscheint dann vollständig. Prüfe das Buch, bevor du es weitergibst. Ob die Fristen für deinen Zweck ausreichen, musst du selbst klären.
+Fehlen bei einer Person und ihren Angehörigen alle Daten, kann Famtrace nicht erkennen, dass sie lebt. Sie erscheint dann vollständig. Prüfen Sie das Buch, bevor Sie es weitergeben. Ob die Fristen für Ihren Zweck ausreichen, müssen Sie selbst klären.
 :::

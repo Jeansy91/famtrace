@@ -30,5 +30,5 @@ Mit **Altersangaben** zeigt Famtrace ein erfasstes [Alter](/famtrace/handbuch/sc
 Gedruckt wird nur das Blatt. Es ist immer hell, auch wenn Famtrace dunkel dargestellt wird.
 
 :::caution[Vor dem Weitergeben prüfen]
-Das Familienblatt hat keine Schutzfristen für lebende Personen. Nur Ereignisse mit dem Sperrvermerk **vertraulich** oder **privat** fehlen. Prüfe das Blatt, bevor du es weitergibst.
+Das Familienblatt hat keine Schutzfristen für lebende Personen. Auch Ereignisse mit dem Sperrvermerk **vertraulich** oder **privat** werden gedruckt. Prüfe das Blatt, bevor du es weitergibst.
 :::

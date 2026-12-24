@@ -95,9 +95,10 @@ Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten Star
 | Projekte bis 250 Personen | ✔ voll nutzbar | ✔ |
 | Größere Projekte importieren, ansehen, durchsuchen, Berichte, Export | ✔ | ✔ |
 | Größere Projekte bearbeiten | – (schreibgeschützt) | ✔ |
-| Updates | ✔ | 1 Jahr ab Kauf, die Version bleibt dauerhaft nutzbar |
+| Updates | ✔ | ✔ |
+| Laufzeit | unbegrenzt | 1 Jahr ab Kauf, danach wie die freie Version |
 
-- Einmalkauf, kein Abo, keine Online-Aktivierung.
+- Einmalige Zahlung, keine automatische Verlängerung, keine Online-Aktivierung.
 - Eine Lizenz gilt für 1, 3 oder 5 Rechner. Die Geräte-ID jedes Rechners steht in Famtrace unter Einstellungen › Lizenz.
 - Ihre Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen immer, auch ohne Lizenz.
 - Der Schlüssel (`FT2-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
@@ -152,8 +153,9 @@ under *System Settings → Privacy & Security → Open Anyway*.
 
 **License:** free for projects up to 250 people. Larger projects can be
 imported, viewed, searched, reported on and exported for free; editing them
-needs a license. A license is a one-time purchase with one year of updates,
-covers 1, 3 or 5 computers, works offline, and never locks your data.
+needs a license. A license is valid for one year, does not renew itself, covers
+1, 3 or 5 computers and works offline. After that year Famtrace continues as the
+free version, and your data is never locked.
 
 ---
 

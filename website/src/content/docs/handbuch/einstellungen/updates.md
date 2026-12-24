@@ -2,7 +2,7 @@
 title: Updates
 description: So sucht und installiert Famtrace neue Versionen und das passiert dabei mit deinen Projekten.
 sidebar:
-  order: 4
+  order: 5
 ---
 
 Ein Update ist eine neue Version von Famtrace. Installiert wird nie ohne deine Bestätigung.
@@ -45,7 +45,7 @@ Ohne Verlängerung läuft die neue Version als freie Version. Projekte mit mehr 
 
 Nach manchen Updates muss Famtrace ein Projekt beim ersten Öffnen umstellen. Das kann etwas dauern. Du siehst dann **Migration** mit einem Fortschritt. Migration bedeutet, dass die Projektdatei an die neue Version angepasst wird.
 
-Vorher legt Famtrace selbst eine Sicherungskopie an. Ein umgestelltes Projekt lässt sich mit einer älteren Version nicht mehr öffnen.
+Vorher legt Famtrace selbst eine Sicherungskopie im Projektordner an. Wie du selbst sicherst, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/). Ein umgestelltes Projekt lässt sich mit einer älteren Version nicht mehr öffnen.
 
 ## Update funktioniert nicht
 

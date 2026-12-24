@@ -11,7 +11,7 @@ GEDCOM ist das übliche Austauschformat für Stammbaumdaten. GEDCOM-Dateien ende
 
 ## Vorher sichern
 
-Famtrace ist eine Beta-Version. Bewahre deine GEDCOM-Datei und die Daten deines bisherigen Programms auf. Deine `.ged`-Datei wird durch Korrekturen beim Import nicht verändert.
+Famtrace ist eine Beta-Version. Bewahre deine GEDCOM-Datei und die Daten deines bisherigen Programms auf. Deine `.ged`-Datei wird durch Korrekturen beim Import nicht verändert. Hat dein Projekt schon Daten, [sichere es](/famtrace/handbuch/einstellungen/sicherung/) vor dem Import.
 
 ## Import starten
 
@@ -25,7 +25,7 @@ Es gibt zwei Wege.
 
 **In ein geöffnetes Projekt:**
 
-1. Klicke in der Seitenleiste auf **GEDCOM-Import**.
+1. Klicke oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
 2. Klicke auf **GEDCOM-Datei auswählen**.
 
 Der Import führt dich durch höchstens fünf Schritte: **Datei**, **Prüfen**, **Zuordnen**, **Abgleichen** und **Übernehmen**.
@@ -95,10 +95,10 @@ Jetzt werden die Daten in das Projekt geschrieben. Du siehst den Fortschritt. Mi
 
 - Die Ergebnisseite zählt, was übernommen wurde.
 - Mit **Protokoll anzeigen** liest du Einzelheiten und Warnungen nach.
-- Famtrace prüft die Daten automatisch. Die Befunde findest du in der Seitenleiste unter **Prüfungen**.
+- Famtrace prüft die Daten automatisch. Die Hinweise findest du in der Seitenleiste unter **Prüfungen**.
 - Mit **Zu den Personen** siehst du deine Daten an.
 
-War der Import ein Fehler, öffne **GEDCOM-Import**. Unter **Letzter Import** kannst du ihn mit **Zurücknehmen** rückgängig machen. In einem schreibgeschützten Projekt fehlt dieser Knopf.
+War der Import ein Fehler, öffne über den Projektnamen wieder **GEDCOM-Import**. Unter **Letzter Import** kannst du ihn mit **Zurücknehmen** rückgängig machen. In einem schreibgeschützten Projekt fehlt dieser Knopf.
 
 :::caution[Zurücknehmen]
 Dabei gehen auch alle Änderungen verloren, die du seit dem Import gemacht hast.

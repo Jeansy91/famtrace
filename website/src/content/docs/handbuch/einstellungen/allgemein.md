@@ -1,6 +1,6 @@
 ---
 title: Einstellungen
-description: Alle Bereiche der Einstellungen von Sprache und Datumsformat bis zur Dublettensuche.
+description: Alle Bereiche der Einstellungen von Sprache und Schriftgröße bis zur Dublettensuche.
 sidebar:
   order: 1
 ---
@@ -19,7 +19,11 @@ Auf dem Startbildschirm siehst du nur **Allgemein**, **Aussehen**, **Updates** u
 - **Schreibweise für das Alter**: ausgeschrieben oder als GEDCOM-Kürzel, siehe [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
 - **Genealogische Zeichen**: **Nach Sprache** oder **Immer ∗ † ⚭**, siehe [Genealogische Zeichen](/famtrace/handbuch/schreibweisen/zeichen/).
 
-## Dunkles Design und Farben (Aussehen)
+## Schrift größer, dunkles Design und Farben (Aussehen)
+
+Unter **Größe der Oberfläche** wählst du einen Wert von 80 % bis 150 %. Schrift, Symbole und Abstände werden im ganzen Programm größer oder kleiner. Deine Wahl bleibt nach einem Neustart erhalten.
+
+Das geht auch mit der Tastatur: Strg und + vergrößert, Strg und − verkleinert, Strg und 0 stellt 100 % wieder her.
 
 Unter **Farbschema** wählst du **Wie im System**, **Hell** oder **Dunkel**. Als **Akzentfarbe** gibt es **Grün**, **Terrakotta** und **Indigo**.
 

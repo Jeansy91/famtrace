@@ -18,7 +18,7 @@ Famtrace legt dabei auch die nötigen Einträge für Geburt und Tod an. Beim Tod
 
 Das Datum trägst du in der Zeile **Totgeburt** in der Übersicht des Kindes ein. So heißt die Geburtszeile dann.
 
-Du kannst **Totgeburt** auch direkt im Geburtsereignis des Kindes wählen. Öffne es mit dem Stift, wähle **Totgeburt** und klicke auf **Änderungen speichern**.
+Du kannst **Totgeburt** auch direkt im Geburtsereignis des Kindes wählen. Öffne es mit dem Stift, wähle **Totgeburt** und klicke auf **Speichern**.
 
 ## Wie erkenne ich eine Totgeburt?
 

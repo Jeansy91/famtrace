@@ -2,7 +2,7 @@
 title: Tastenkürzel
 description: Alle festen Tastenkürzel von Famtrace und wie du eigene für Ereignisarten festlegst.
 sidebar:
-  order: 2
+  order: 3
 ---
 
 ## Überall im Projekt
@@ -13,6 +13,11 @@ sidebar:
 | Alt + Pfeil links | Zurück |
 | Alt + Pfeil rechts | Vorwärts |
 | Menütaste oder Umschalt+F10 | Menü zur ausgewählten Zeile öffnen |
+| Strg und + | Oberfläche vergrößern |
+| Strg und − | Oberfläche verkleinern |
+| Strg und 0 | Oberfläche wieder auf 100 % stellen |
+
+Die [Größe der Oberfläche](/famtrace/handbuch/einstellungen/allgemein/) änderst du auch auf dem Startbildschirm und in Dialogen mit diesen Tasten.
 
 Die Seitentasten der Maus gehen ebenfalls zurück und vorwärts. Solange ein Dialog offen ist, wirken Zurück, Vorwärts und das Öffnen der Schnellwahl nicht.
 
@@ -75,7 +80,7 @@ Dabei gilt:
 - Erlaubt sind Buchstaben und Ziffern zusammen mit Strg, Alt oder der Windows-Taste. Umschalt allein reicht nicht.
 - Die Funktionstasten F1 bis F4 und F6 bis F10 gehen auch allein.
 - Strg und Alt zusammen sind nicht möglich.
-- Übliche Kürzel wie Strg+C, Strg+V oder Strg+Z sind belegt.
+- Übliche Kürzel wie Strg+C, Strg+V oder Strg+Z sind belegt, ebenso Strg+0.
 - Verwende Strg+K nicht, damit öffnest du die Schnellwahl.
 - War die Kombination schon vergeben, wandert sie zur neuen Ereignisart.
 - Esc bricht ab. Die Rücktaste oder **Tastenkürzel entfernen** löscht das Kürzel.

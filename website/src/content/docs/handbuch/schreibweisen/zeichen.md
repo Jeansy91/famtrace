@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-Genealogische Zeichen sind kurze Symbole für wichtige Ereignisse. Du findest sie zum Beispiel in Listen, auf dem Familienblatt und in Büchern. Du musst sie nicht selbst eintippen, Famtrace setzt sie ein.
+Genealogische Zeichen sind kurze Symbole für wichtige Ereignisse. Du findest sie zum Beispiel in Listen, auf dem Familiengruppenblatt und in Büchern. Du musst sie nicht selbst eintippen, Famtrace setzt sie ein.
 
 ## Was bedeuten ∗, †, ⚭ und die anderen Zeichen?
 

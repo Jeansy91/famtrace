@@ -19,7 +19,7 @@ Was dabei auf der Festplatte entsteht, steht unter [Installation](/famtrace/hand
 
 ## Erste Person anlegen
 
-1. Klicke auf der Seite **Übersicht** auf **+ Person**. Famtrace öffnet eine leere Personenseite.
+1. Klicke auf der Seite **Übersicht** auf **+ Neue Person**. Famtrace öffnet eine leere Personenseite.
 2. Gib bei **Vorname(n)** `Anna` und bei **Nachname** `Weber` ein.
 3. Wähle bei **Geschlecht** **w** für weiblich.
 4. Trage in der Zeile **Geburt** bei **Datum** `14.03.1895` ein und bei **Ort** `Musterdorf`.

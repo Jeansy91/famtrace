@@ -2,7 +2,7 @@
 title: Hilfe bei Problemen
 description: Lösungen nach Fehlerbild, vom Projekt, das sich nicht öffnet, bis zu falschen Umlauten.
 sidebar:
-  order: 5
+  order: 6
 ---
 
 ## Projekt lässt sich nicht öffnen
@@ -12,7 +12,11 @@ Erscheint **Projekt konnte nicht geöffnet werden**, lies die Meldung.
 - Die Meldung nennt eine **Sicherungskopie**: Vor dem Umstellen auf eine neue Version ließ sich keine Kopie anlegen. Prüfe, ob auf dem Laufwerk genug Platz ist und ob du in den Projektordner schreiben darfst.
 - Die Meldung nennt einen unerwarteten Fehler: Klappe **Technische Details** auf und klicke auf **Details kopieren**. Bewahre den Text zusammen mit dem Protokoll auf.
 
-Erscheint nach dem Öffnen **Datenbankprüfung fehlgeschlagen**, ändere nichts. Schließe Famtrace und kopiere zuerst den ganzen Projektordner an einen sicheren Ort.
+Erscheint nach dem Öffnen **Datenbankprüfung fehlgeschlagen**, ändere nichts. Schließe Famtrace und kopiere zuerst den ganzen Projektordner an einen sicheren Ort. Hast du eine [Sicherung](/famtrace/handbuch/einstellungen/sicherung/), stelle sie auf dem Startbildschirm als neues Projekt wieder her.
+
+## Daten aus Versehen geändert oder gelöscht
+
+Manche Schritte haben einen eigenen Weg zurück, etwa der [Import](#import-zurücknehmen) oder [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/). Sonst [stelle eine Sicherung wieder her](/famtrace/handbuch/einstellungen/sicherung/). Meldet Famtrace, dass die automatische Sicherung fehlgeschlagen ist, hilft dieselbe Seite.
 
 ## Projekt fehlt unter „Zuletzt geöffnet“
 
@@ -61,7 +65,7 @@ Bei „Der Computer wurde durch Windows geschützt“ lies den Abschnitt zum Ins
 
 Famtrace kann den letzten Import rückgängig machen.
 
-1. Klicke in der Seitenleiste auf **GEDCOM-Import**.
+1. Klicke oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
 2. Klicke unter **Letzter Import** auf **Zurücknehmen** und bestätige.
 
 :::caution[Spätere Änderungen gehen verloren]

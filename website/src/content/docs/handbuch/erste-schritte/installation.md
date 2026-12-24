@@ -32,11 +32,12 @@ Famtrace ist noch in der Entwicklung, und Fehler sind zu erwarten. Sichere deine
 
 ## Der erste Start: Wie lege ich ein Projekt an?
 
-Ein Projekt ist deine Sammlung von Personen, Familien, Ereignissen und Quellen. Auf dem Startbildschirm hast du drei Möglichkeiten:
+Ein Projekt ist deine Sammlung von Personen, Familien, Ereignissen und Quellen. Auf dem Startbildschirm hast du vier Möglichkeiten:
 
 - **Neues Projekt**: Du beginnst mit einem leeren Projekt.
 - **Projekt öffnen…**: Du öffnest ein vorhandenes Projekt. Projektdateien enden auf `.famtrace`.
 - **GEDCOM-Datei importieren…**: Du legst ein neues Projekt an und übernimmst Daten aus einer GEDCOM-Datei. Die Schritte stehen unter [GEDCOM-Datei importieren](/famtrace/handbuch/gedcom/import/).
+- **Sicherung wiederherstellen…**: Du legst aus einer [Sicherung](/famtrace/handbuch/einstellungen/sicherung/) ein neues Projekt an.
 
 Für ein neues Projekt gehst du so vor:
 
@@ -53,15 +54,16 @@ Famtrace legt für jedes neue Projekt einen eigenen Ordner an. Wählst du zum Be
 - Ordner `Familie Weber`
   - Datei `Familie Weber.famtrace`: dein Projekt
   - Ordner `imports`: aufbewahrte GEDCOM-Dateien aus Importen
-  - Ordner `backups`: Sicherungskopien, die Famtrace selbst anlegt
+  - Ordner `backups`: Kopien, die Famtrace vor dem Umstellen auf eine neue Version anlegt
+  - Ordner `media`: Bilder und Dokumente aus einer wiederhergestellten Sicherung, falls welche nötig waren
 
 Gibt es schon einen Ordner mit diesem Namen, in dem etwas liegt, wähle einen anderen Namen.
 
 :::tip[Projekt sichern]
-Schließe Famtrace und kopiere den ganzen Projektordner, zum Beispiel auf einen USB-Stick. Bilder und Dokumente aus einem GEDCOM-Import liegen nicht in diesem Ordner. Sichere sie zusätzlich.
+Famtrace sichert dein Projekt anfangs täglich selbst, aber ohne Bilder und Dokumente und in deine Dokumente auf demselben Computer. Wähle am besten einen Ordner auf einem anderen Laufwerk und sichere ab und zu mit Medien. Wie das geht, steht unter [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
 :::
 
-Auf dem Startbildschirm gibt es bei jedem Projekt zwei Befehle. **Nur aus Famtrace entfernen** nimmt das Projekt nur aus der Liste. **Von Festplatte löschen** löscht deine Projektdaten endgültig.
+Auf dem Startbildschirm gibt es bei jedem Projekt zwei Befehle. **Nur aus Famtrace entfernen** nimmt das Projekt nur aus der Liste. **Von Festplatte löschen** löscht deine Projektdaten endgültig. Deine [Sicherungen](/famtrace/handbuch/einstellungen/sicherung/) bleiben erhalten.
 
 ## Wie bekomme ich Updates?
 

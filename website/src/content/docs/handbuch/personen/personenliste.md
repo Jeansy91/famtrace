@@ -7,7 +7,7 @@ sidebar:
 
 Die Personenliste zeigt alle Personen deines Projekts. Du öffnest sie in der Seitenleiste mit **Personen**. Oben steht, wie viele Personen es sind und wie viele zu deiner Suche passen.
 
-Mit **+ Person** legst du eine neue Person an. Wie es dann weitergeht, steht unter [Person bearbeiten](/famtrace/handbuch/personen/person-bearbeiten/).
+Mit **+ Neue Person** legst du eine neue Person an. Wie es dann weitergeht, steht unter [Person bearbeiten](/famtrace/handbuch/personen/person-bearbeiten/).
 
 ## Ansicht wechseln: Tabelle, Karten, Liste + Person
 
@@ -59,6 +59,16 @@ Ein Hinweis ist eine Auffälligkeit, die Famtrace bei der Prüfung deiner Daten 
 Solange der Filter aktiv ist, ist das Suchfeld gesperrt. Mehr dazu steht unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/).
 
 In der Spalte **Hinweise** siehst du den wichtigsten Hinweis einer Person. Ein `+2` bedeutet, dass es noch zwei weitere Arten gibt. Zeige mit der Maus darauf, um den Text zu lesen.
+
+## Zwei Personen zusammenführen
+
+Steht eine Person doppelt in der Liste, führst du die beiden Einträge direkt von hier zusammen.
+
+1. Kreuze in der Ansicht **Tabelle** oder **Karten** genau zwei Personen an.
+2. Klicke oben auf **Zusammenführen**.
+3. Vergleiche die beiden und wähle, was übernommen wird.
+
+Mit **Später prüfen** kehrst du ohne Änderung zur Personenliste zurück. Wie die Vergleichsseite funktioniert, steht unter [Dubletten zusammenführen](/famtrace/handbuch/datenqualitaet/dubletten/).
 
 ## Spalten der Tabelle auswählen
 

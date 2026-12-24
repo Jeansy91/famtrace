@@ -21,7 +21,7 @@ In Listen steht der erste Teil groß und der Rest darunter. Groß- und Kleinschr
 
 1. Tippe im Ortsfeld des Ereignisses den Anfang des Namens.
 2. Klicke auf den passenden Vorschlag.
-3. Fehlt der Ort, klicke auf **＋ „…“ als neuen Ort anlegen**, ergänze die Angaben und klicke auf **Ort anlegen**.
+3. Fehlt der Ort, klicke auf **＋ „…“ als neuen Ort anlegen**, ergänze die Angaben und klicke auf **Speichern**.
 
 :::note[Vorschlag auswählen]
 Tippst du nur Text ein und wählst nichts aus, steht er beim Ereignis, ist aber nicht mit einem Eintrag in der Ortsliste verknüpft.
@@ -29,10 +29,10 @@ Tippst du nur Text ein und wählst nichts aus, steht er beim Ereignis, ist aber 
 
 ## Einen Ort in der Ortsliste anlegen
 
-1. Klicke in der Seitenleiste auf **Orte** und dann auf **+ Ort hinzufügen**.
+1. Klicke in der Seitenleiste auf **Orte** und dann auf **+ Neuer Ort**.
 2. Gib den Namen ein.
 3. Ergänze nach Bedarf **Sprache**, Namensvarianten, Koordinaten, **Notizen**, Quellen und Medien.
-4. Klicke auf **Ort anlegen**.
+4. Klicke auf **Speichern**.
 
 Bei **Sprache** steht ein kurzer genormter Code, zum Beispiel `de` für Deutsch.
 
@@ -79,7 +79,7 @@ Für die GOV-Suche und für die Karten brauchst du eine Internetverbindung. Name
 
 ## Alle Ereignisse an einem Ort anzeigen
 
-Doppelklicke in der Liste **Orte** auf einen Ort. Ein einfacher Klick öffnet ihn zum Bearbeiten. Mit **Orte durchsuchen…** findest du Orte über den Anfang ihres Namens.
+Klicke in der Liste **Orte** in der Spalte **Verknüpfungen** auf die Zahl. Oder doppelklicke auf den Ort. Ein einfacher Klick auf die Zeile öffnet ihn zum Bearbeiten. Mit **Orte durchsuchen…** findest du Orte über den Anfang ihres Namens.
 
 ## Doppelte Orte zusammenführen
 

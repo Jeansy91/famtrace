@@ -12,7 +12,7 @@ Medien sind Fotos, gescannte Dokumente und Weblinks. Du kannst sie an Personen, 
 Nein. Famtrace merkt sich nur, wo eine Datei liegt. Die Datei selbst bleibt an ihrem Platz.
 
 :::caution[Medien mit sichern]
-Deine Bilder und Dokumente stecken nicht in der Projektdatei. Sichere sie zusätzlich und verschiebe sie möglichst nicht. Am einfachsten sammelst du sie in einem festen Ordner.
+Deine Bilder und Dokumente stecken nicht in der Projektdatei. Automatische Sicherungen enthalten sie nicht. Schalte beim [Sichern von Hand](/famtrace/handbuch/einstellungen/sicherung/) **Verknüpfte Mediendateien mitsichern** ein. Verschiebe die Dateien möglichst nicht und sammle sie am besten in einem festen Ordner.
 :::
 
 ## Ein Foto oder Dokument hinzufügen
@@ -58,9 +58,9 @@ Das Medium steht danach beim Ereignis. Das Porträt lässt sich nicht zuordnen.
 
 **Verknüpfung aufheben** löst das Medium nur von diesem Eintrag. Es bleibt in der Medienliste.
 
-Alle Medien findest du in der Seitenleiste unter **Medien**. Dort kannst du suchen, bearbeiten und löschen. Löschst du ein Medium dort, entfernt Famtrace den Eintrag und alle seine Verknüpfungen. Die Datei auf deiner Festplatte bleibt erhalten.
+Alle Medien findest du in der Seitenleiste unter **Medien**. Dort kannst du suchen, bearbeiten und löschen. Neue Medien fügst du nicht dort hinzu, sondern beim jeweiligen Eintrag. Löschst du ein Medium dort, entfernt Famtrace den Eintrag und alle seine Verknüpfungen. Die Datei auf deiner Festplatte bleibt erhalten.
 
-Ein Doppelklick auf ein Medium zeigt, womit es verknüpft ist.
+Ein Klick auf die Zahl der Verknüpfungen oder ein Doppelklick auf ein Medium zeigt, womit es verknüpft ist.
 
 ## Datei nicht gefunden: Was tun?
 

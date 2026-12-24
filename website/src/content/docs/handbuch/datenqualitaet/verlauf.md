@@ -7,7 +7,7 @@ sidebar:
 
 ## Zuletzt bearbeitete Personen finden
 
-Klicke in der Seitenleiste auf **Verlauf**. Du siehst die Personen, die du bearbeitet hast, die neueste zuerst und nach Tagen geordnet. Ein Klick öffnet die Person.
+Klicke oben links auf den Projektnamen und dann auf **Verlauf**. Du siehst die Personen, die du bearbeitet hast, die neueste zuerst und nach Tagen geordnet. Ein Klick öffnet die Person.
 
 Mit **Verlauf durchsuchen…** findest du eine Person über ihren Namen. Mit den Pfeiltasten wählst du einen Treffer, mit der Eingabetaste öffnest du ihn.
 

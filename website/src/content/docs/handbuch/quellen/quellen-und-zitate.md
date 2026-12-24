@@ -17,7 +17,7 @@ Ein **Zitat** ist der Verweis von einer Angabe auf eine Quelle. Dazu gehört die
 2. Klicke auf **+ Neue Quelle**.
 3. Gib bei **Titel** einen Namen ein, zum Beispiel `Kirchenbuch Taufen 1850–1900`. Der Titel muss ausgefüllt sein.
 4. Ergänze, was du weißt: **Autor**, **Repository / Archiv** (wo die Quelle liegt), **Veröffentlichungsangaben** und **Notizen**.
-5. Klicke auf **Quelle speichern**.
+5. Klicke auf **Speichern**.
 
 Öffnest du die Quelle danach wieder, kannst du ihr auch [Medien](/famtrace/handbuch/quellen/medien/) anhängen, etwa einen Scan.
 
@@ -42,7 +42,7 @@ Der Bereich **QUELLEN** auf der Personenseite fasst alle Zitate der Person nach 
 
 ## Alles zu einer Quelle anzeigen
 
-Doppelklicke in der Liste **Quellen** auf eine Quelle. Du siehst jedes Zitat mit den Spalten **Zugeordnet**, **Zitiert bei**, **Datum** und **Fundstelle**. Oben sortierst du nach **Person**, **Datum** oder **Fundstelle**. Ein Klick auf eine Zeile öffnet den zugehörigen Eintrag.
+Klicke in der Liste **Quellen** in der Spalte **Zitate** auf die Zahl. Oder doppelklicke auf die Quelle. Du siehst jedes Zitat mit den Spalten **Zugeordnet**, **Zitiert bei**, **Datum** und **Fundstelle**. Oben sortierst du nach **Person**, **Datum** oder **Fundstelle**. Ein Klick auf eine Zeile öffnet den zugehörigen Eintrag.
 
 Eine Quelle suchst du in der Liste mit **Quelle suchen…**. Gib dafür den Anfang des Titels ein.
 

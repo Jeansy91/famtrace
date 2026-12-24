@@ -1,38 +1,63 @@
 ---
 title: Oberfläche und Schnellwahl
-description: So findest du dich mit Seitenleiste, Übersicht, Zurück und Vorwärts, Schnellwahl und Rechtsklick-Menüs zurecht.
+description: So findest du dich mit Seitenleiste, Projektmenü, Übersicht, Zurück und Vorwärts, Schnellwahl und Rechtsklick-Menüs zurecht.
 sidebar:
   order: 3
 ---
 
 ## Seitenleiste: Wo finde ich was?
 
-Links steht die Seitenleiste. Oben zeigt sie den Namen des geöffneten Projekts.
+Links steht die Seitenleiste.
+
+### Projektmenü: Projektname oben links
+
+Unter **Famtrace** steht der Name des geöffneten Projekts. Ein Klick darauf öffnet ein Menü:
+
+- **GEDCOM-Import** und **GEDCOM-Export** tauschen Daten mit anderen Programmen aus.
+- **Sicherung** öffnet die Seite, auf der du dein Projekt in einer Datei sicherst, siehe [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
+- **Verlauf** zeigt zuletzt bearbeitete Personen.
+- **Projekt wechseln** führt zurück zum Startbildschirm.
+
+Ist eine Seite aus diesem Menü geöffnet, ist der Projektname hervorgehoben.
+
+### Seiten in der Leiste
 
 - **Suchen** öffnet die Schnellwahl.
-- **Dashboard** führt zur Übersicht.
-- **Personen**, **Familien**, **Quellen**, **Medien** und **Orte** öffnen die jeweilige Liste.
+- **Übersicht** fasst dein Projekt zusammen.
+
+Unter **Daten**:
+
+- **Personen**, **Familien**, **Orte**, **Quellen** und **Medien** öffnen die jeweilige Liste.
 - **Register** sammelt Begriffe wie Berufe und Konfessionen.
-- **Verlauf** zeigt zuletzt bearbeitete Personen.
+
+Unter **Werkzeuge**:
+
 - **Prüfungen** zeigt Auffälligkeiten und mögliche Dubletten, also doppelt erfasste Einträge.
 - **Bereinigen** korrigiert viele Angaben auf einmal.
+- **Berichte** erstellt das Familienbuch und das Melderegister.
 
-Unten findest du **GEDCOM-Import**, **GEDCOM-Export**, **Familienbuch**, **Einstellungen**, **Lizenz**, **Projekt wechseln** und die Versionsnummer.
+### Unten in der Leiste
 
-## Übersicht (Dashboard)
+- **Einstellungen** öffnet die Einstellungen.
+- Das Fragezeichen daneben öffnet dieses Handbuch in deinem Browser. Das Handbuch erreichst du auch vom Startbildschirm.
+- Darunter stehen die Versionsnummer und dein Lizenzstand, etwa **Freie Version**. Ein Klick auf den Lizenzstand öffnet die Einstellungen zur [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
+
+Ist dir die Schrift zu klein, ändere die [Größe der Oberfläche](/famtrace/handbuch/einstellungen/allgemein/).
+
+## Übersicht
 
 Die Seite **Übersicht** zeigt, was in deinem Projekt steckt. Oben stehen Karten mit der Zahl der **Personen**, **Familien**, **Quellen** und **Medien**. Ein Klick auf eine Karte öffnet die Liste.
 
 Darunter findest du:
 
 - **ZULETZT BEARBEITET**
-- **ZEITSPANNE** mit den Geburten je Jahrzehnt
+- **ZEITSPANNE** mit den Geburten je Jahrzehnt. Unwahrscheinlich frühe Jahre und Jahre in der Zukunft sind ausgeblendet, die Karte nennt ihre Anzahl
 - **HÄUFIGSTE NACHNAMEN** und **HÄUFIGSTE ORTE**
 - **OFFENE HINWEISE** aus den Prüfungen
 - **JAHRESTAGE DIESE WOCHE**
 - **VOLLSTÄNDIGKEIT**, also wie oft Geburtsdatum, Geburtsort, Eltern und Quellen erfasst sind
 
-Oben rechts suchst du nach einem Nachnamen oder legst mit **+ Person** eine neue Person an.
+Oben rechts legst du mit **+ Neue Person** eine neue Person an. Zum Suchen nutzt du **Suchen** in der Seitenleiste.
 
 ## Zurück und Vorwärts
 
@@ -71,6 +96,6 @@ Mit der Tastatur öffnest du das Menü über die Menütaste oder Umschalt+F10. I
 
 ## Projekt wechseln oder schließen
 
-1. Klicke unten in der Seitenleiste auf **Projekt wechseln**.
+1. Klicke oben links auf den Projektnamen und dann auf **Projekt wechseln**.
 2. Famtrace schließt das Projekt und zeigt den Startbildschirm.
 3. Öffne ein anderes Projekt unter **Zuletzt geöffnet** oder über **Projekt öffnen…**.

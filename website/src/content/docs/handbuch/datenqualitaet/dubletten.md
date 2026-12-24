@@ -13,9 +13,15 @@ Eine Dublette ist eine Person, die zweimal in deinem Projekt steht. Famtrace sch
 2. Wähle links **Mögliche Dublette**.
 3. Klicke auf **Dubletten durchgehen**.
 
-Du siehst ein Paar nach dem anderen, das ähnlichste zuerst. Die Prozentzahl sagt, wie sehr sich die beiden ähneln. Willst du nur ein Paar ansehen, klicke beim Befund auf **Vergleichen**.
+Du siehst ein Paar nach dem anderen, das ähnlichste zuerst. Die Prozentzahl sagt, wie sehr sich die beiden ähneln. Willst du nur ein Paar ansehen, klicke beim Hinweis auf **Vergleichen**.
 
 ![Zwei ähnliche Personen im Vergleich mit der Wahl Links, Rechts oder Beide je Zeile](../../../../assets/handbook/dubletten.png)
+
+## Zwei selbst gewählte Personen vergleichen
+
+Du musst nicht auf einen Vorschlag warten. Kreuze in der [Personenliste](/famtrace/handbuch/personen/personenliste/) genau zwei Personen an und klicke auf **Zusammenführen**. Du siehst dann nur dieses Paar. Nach dem Abschluss führt dich **Zur Personenliste** zurück.
+
+**Keine Dublette** erscheint hier nur, wenn Famtrace das Paar auch selbst vorschlägt.
 
 ## Wer bleibt erhalten?
 

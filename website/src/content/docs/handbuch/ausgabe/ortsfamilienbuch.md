@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und Registern. In Famtrace heißt die Seite **Familienbuch**. Du öffnest sie über die Seitenleiste.
+Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und Registern. In Famtrace heißt die Seite **Familienbuch**. Du öffnest sie in der Seitenleiste mit **Berichte**. Dort steht auch das [Melderegister](/famtrace/handbuch/ausgabe/melderegister/), zwischen beiden wechselst du oben auf der Seite.
 
 ## Familienbuch erstellen
 
@@ -37,6 +37,7 @@ Unter **Aufbau** stellst du unter anderem ein:
 - **Satz** (ein- oder zweispaltig), **Schriftgröße** und **Zeilenabstand**
 - **Sortierung** nach Name oder Heiratsdatum
 - **Quellen** als Nummer am Datum und **Paten und Zeugen**
+- **Adressen**: Straße hinter dem Ort und alle Wohnorte mit Adresse
 - **Kinder**: nach allen Ehen oder bei der jeweiligen Ehe
 - **Kinder mit eigenem Eintrag**: nur Geburt und Verweis oder alle Daten
 - **Titel** und **Untertitel**

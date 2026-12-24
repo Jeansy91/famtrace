@@ -77,9 +77,10 @@ export const chapters: Chapter[] = [
 		dir: 'ausgabe',
 		topics: [
 			{ title: 'Stammbaum und Fächer', slug: 'stammbaum' },
-			{ title: 'Familienblatt', slug: 'familienblatt' },
+			{ title: 'Familiengruppenblatt', slug: 'familienblatt' },
 			{ title: 'Vorfahren- und Nachfahrenbuch', slug: 'vorfahren-und-nachfahrenbuch' },
 			{ title: 'Ortsfamilienbuch', slug: 'ortsfamilienbuch' },
+			{ title: 'Melderegister', slug: 'melderegister' },
 		],
 	},
 	{
@@ -87,6 +88,7 @@ export const chapters: Chapter[] = [
 		dir: 'einstellungen',
 		topics: [
 			{ title: 'Einstellungen', slug: 'allgemein' },
+			{ title: 'Sicherung', slug: 'sicherung' },
 			{ title: 'Tastenkürzel', slug: 'tastenkuerzel' },
 			{ title: 'Lizenz', slug: 'lizenz' },
 			{ title: 'Updates', slug: 'updates' },

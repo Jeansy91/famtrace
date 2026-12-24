@@ -13,7 +13,7 @@ Eine **Familie** verbindet in Famtrace ein Paar oder einen Elternteil mit den Ki
 
 Alle Knöpfe zum Verknüpfen öffnen dasselbe Fenster.
 
-- **Die Person gibt es schon**: Suche sie mit `Nachname, Vorname`, klicke sie an und prüfe rechts die Angaben. Bestätige mit **Verknüpfen**, auf der Familienseite mit **Hinzufügen**.
+- **Die Person gibt es schon**: Suche sie mit `Nachname, Vorname`, klicke sie an und prüfe rechts die Angaben. Bestätige mit **Verknüpfen**.
 - **Die Person gibt es noch nicht**: Klicke unten auf **Neue Person anlegen**. Famtrace verknüpft sie und öffnet ihre Seite, damit du den Namen eintragen kannst.
 
 Suche immer zuerst. So vermeidest du doppelte Personen.
@@ -42,14 +42,25 @@ Famtrace lehnt unmögliche Verbindungen ab. Niemand kann mit sich selbst verheir
 
 Klicke bei Eltern oder Partner auf den kleinen Pfeil **Familie ansehen**. Die Familienseite zeigt das Paar, die **CHRONIK** mit den Ereignissen der Familie, die Kinder, Notizen, Quellen und Medien.
 
-Eine Familie kannst du auch unter **Familien** mit **+ Neue Familie** anlegen.
+Eine Familie kannst du auch unter **Familien** mit **+ Neue Familie** anlegen. Es öffnet sich ein Fenster. Nach dem **Speichern** siehst du die neue Familienseite.
+
+### Zu einer anderen Ehe oder Partnerschaft wechseln
+
+Hat ein Partner weitere Familien, stehen unter seinem Namen kleine Knöpfe hinter dem Zeichen ⚭. Jeder trägt die Nummer und den Nachnamen des anderen Partners, ohne Nachnamen den Vornamen. Ist der Partner nicht bekannt, steht dort **unbekannt**.
+
+- Ein Klick öffnet die andere Familie.
+- Zeigst du mit der Maus auf den Knopf, siehst du den ganzen Namen, die Lebensdaten und die Heirat, soweit erfasst.
+
+Neben den Ringen zwischen den Partnern steht, die wievielte Ehe oder Partnerschaft diese Familie ist, links für den linken und rechts für den rechten Partner. Die Nummer erscheint nur bei einem Partner mit mehreren Familien.
+
+![Familienseite eines Mannes in erster Ehe mit einem Knopf zu seiner zweiten Ehe](../../../../assets/handbook/weitere-partner.png)
 
 ## Heirat eintragen: standesamtlich und kirchlich
 
 1. Öffne die Familienseite.
 2. Klicke zwischen den Partnern auf **+ Heirat**.
 3. Wähle bei **Art der Heirat** **standesamtlich** oder **kirchlich**.
-4. Trage Datum und Ort ein und klicke auf **Ereignis speichern**.
+4. Trage Datum und Ort ein und klicke auf **Speichern**.
 
 Für die zweite Trauung desselben Paares klickst du bei **CHRONIK** auf **+ Eintrag hinzufügen** und wählst als **Typ** **Eheschließung**. Lege dafür keine zweite Familie an.
 

@@ -7,7 +7,7 @@ sidebar:
 
 ## Neue Person anlegen
 
-1. Öffne **Personen** und klicke auf **+ Person**.
+1. Öffne **Personen** und klicke auf **+ Neue Person**.
 2. Famtrace legt sofort eine leere Person an und öffnet ihre Seite.
 3. Gib **Vorname(n)** und **Nachname** ein.
 4. Wähle das **Geschlecht**.
@@ -93,6 +93,39 @@ Findet Famtrace etwas Auffälliges, steht es oben auf der Seite. Ein Beispiel is
 - **Vergleichen** und **Zusammenführen** erscheinen bei passenden Hinweisen, etwa bei möglichen [Dubletten](/famtrace/handbuch/datenqualitaet/dubletten/). Dubletten sind doppelt erfasste Personen.
 
 Die Knöpfe siehst du, wenn du mit der Maus auf den Hinweis zeigst. Mehr steht unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/).
+
+## Person online suchen (GEDBAS, FamilySearch, Ancestry)
+
+Mit **Online suchen** suchst du die Person in Stammbaum-Portalen im Internet.
+
+1. Öffne die Person und klicke oben auf **Online suchen**.
+2. Wähle bei **Portal** eines aus: **Ancestry**, **FamilySearch**, **Find a Grave**, **GEDBAS (CompGen)**, **Geneanet**, **MyHeritage** oder **WikiTree**. Famtrace merkt sich deine Wahl.
+3. Prüfe die Felder für Name, Geburt und Tod und ändere sie bei Bedarf. Deine Änderungen gelten nur für diese Suche und werden nicht bei der Person gespeichert.
+4. Klicke auf **Suchen**. Das Portal öffnet sich in deinem Browser.
+
+Die Felder sind aus den Angaben zur Person vorausgefüllt. Fehlt das Jahr der Geburt oder des Todes, nimmt Famtrace das der Taufe oder des Begräbnisses, soweit erfasst. Jahre aus Angaben wie „vor“, „nach“ oder „zwischen“ bleiben leer. Ohne Namen ist **Suchen** gesperrt.
+
+![Fenster Online suchen mit Portal, Name, Geburt und Tod der Person](../../../../assets/handbook/online-suchen.png)
+
+### Was wird an das Portal gesendet?
+
+Unter der Auswahl steht, wonach das Portal sucht.
+
+| Portal | Gesendet werden | Gut zu wissen |
+| --- | --- | --- |
+| **Ancestry** | Name, Jahre und Orte | |
+| **FamilySearch** | Name, Jahre und Orte | Anmeldung nötig (kostenloses Konto) |
+| **Find a Grave** | Name und Jahre | |
+| **GEDBAS (CompGen)** | Name | |
+| **Geneanet** | Name und Jahre | |
+| **MyHeritage** | Name, Jahre und Orte | |
+| **WikiTree** | Name | dort noch auf „Search“ klicken |
+
+Findest du nichts und hat die Person mehrere Vornamen, lass versuchsweise nur einen stehen.
+
+:::caution[Lebende und vertrauliche Personen]
+Deine Angaben gehen an das gewählte Portal im Internet. Famtrace warnt dich, wenn die Person möglicherweise noch lebt oder als vertraulich oder privat gekennzeichnet ist. Die Suche bleibt trotzdem möglich. Entscheide selbst, ob du die Daten senden möchtest.
+:::
 
 ## Person löschen
 

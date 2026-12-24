@@ -19,9 +19,9 @@ Was schon als Zeile in der **ÜBERSICHT** steht, wiederholt Famtrace im Lebensla
 ## Ereignis hinzufügen
 
 1. Klicke unter **LEBENSLAUF** auf **+ Eintrag hinzufügen**.
-2. Wähle bei **Typ** die Art. Du kannst im Feld tippen, um zu suchen.
+2. Wähle bei **Typ** die Art. Klicke ins Feld und tippe, um zu suchen.
 3. Fülle aus, was du weißt. Kein Feld außer dem **Typ** ist Pflicht.
-4. Klicke auf **Ereignis speichern**.
+4. Klicke auf **Speichern**. Mit **Abbrechen** verwirfst du den neuen Eintrag.
 
 Heirat und Scheidung gehören zu einem Paar. Du erfasst sie auf der Familienseite, siehe [Partner und Kinder](/famtrace/handbuch/personen/partner-und-kinder/).
 
@@ -33,7 +33,7 @@ Heirat und Scheidung gehören zu einem Paar. Du erfasst sie auf der Familienseit
 | **Ort** | wo es war, siehe [Orte und Karten](/famtrace/handbuch/quellen/orte-und-karten/) |
 | **Beschreibung** | freier Text. Bei Beruf und Konfession steht hier stattdessen ein Feld mit Vorschlägen aus dem [Register](/famtrace/handbuch/quellen/register/) |
 | **Notizen** | längere Anmerkungen |
-| **Adresse** | Straße, Ort, Telefon und so weiter |
+| **Adresse** | Straße, Ort, Telefon und so weiter. Die Felder öffnest du mit **+ Adresse hinzufügen**. Beim Wohnort und bei einer schon erfassten Adresse sind sie gleich offen |
 
 Hinter **Weitere Felder anzeigen** findest du zusätzliche Angaben wie **Zusatzbezeichnung**, **Konfession**, **Ursache**, **Alter** und **Sperrvermerk**. Manche davon sind je nach Ereignisart sofort sichtbar, zum Beispiel **Todesursache** beim Tod. Wie du das Alter schreibst, steht unter [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).
 
@@ -43,7 +43,7 @@ Weiter unten hängst du [Quellen](/famtrace/handbuch/quellen/quellen-und-zitate/
 
 1. Zeige mit der Maus auf den Eintrag und klicke auf den Stift. Ein Rechtsklick und **Bearbeiten** geht auch.
 2. Ändere die Angaben.
-3. Klicke auf **Änderungen speichern**.
+3. Klicke auf **Speichern**.
 
 :::note[Manches wird sofort gespeichert]
 Bei einem vorhandenen Ereignis speichert Famtrace Quellen, Medien und verknüpfte Personen sofort. **Abbrechen** nimmt sie nicht zurück.

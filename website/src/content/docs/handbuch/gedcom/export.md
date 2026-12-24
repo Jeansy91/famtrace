@@ -13,7 +13,7 @@ Beim Export gibt es keinen Datenschutzfilter. Die Datei enthält auch die Daten 
 
 ## GEDCOM-Datei speichern
 
-1. Klicke in der Seitenleiste auf **GEDCOM-Export**.
+1. Klicke oben links auf den Projektnamen und dann auf **GEDCOM-Export**.
 2. Wähle das **Zielprogramm**.
 3. Wähle die **GEDCOM-Version**.
 4. Klicke auf **Exportieren…**.
@@ -36,5 +36,5 @@ GEDCOM 5.5.1 ist die ältere Fassung, 7.0 die neuere. Vorgewählt ist 5.5.1. Nim
 - Meldet Famtrace ausgelassene Verweise, zeigten sie auf Einträge der ursprünglichen Datei, die es im Export nicht gibt.
 
 :::tip[Keine Sicherung]
-Der Export ist zum Weitergeben gedacht. Zum Sichern kopierst du den Projektordner, siehe [Installation](/famtrace/handbuch/erste-schritte/installation/).
+Der Export ist zum Weitergeben gedacht. Zum Sichern nimmst du die [Sicherung](/famtrace/handbuch/einstellungen/sicherung/).
 :::

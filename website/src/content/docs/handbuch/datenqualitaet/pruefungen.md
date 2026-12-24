@@ -5,25 +5,25 @@ sidebar:
   order: 1
 ---
 
-Famtrace prüft deine Daten auf Widersprüche und mögliche Dubletten. Eine Dublette ist ein Eintrag, der doppelt erfasst wurde. Jede Auffälligkeit heißt **Befund**. Ein Befund ändert nichts an deinen Daten.
+Famtrace prüft deine Daten auf Widersprüche und mögliche Dubletten. Eine Dublette ist ein Eintrag, der doppelt erfasst wurde. Jede Auffälligkeit heißt **Hinweis**. Ein Hinweis ändert nichts an deinen Daten.
 
 ## Wann wird geprüft?
 
 Die Prüfung läuft von selbst nach einem Import und nach deinen Änderungen. Die Dublettensuche startet erst, wenn du kurz nicht mehr bearbeitest. Mit **Alles neu prüfen** startest du einen vollständigen Durchlauf.
 
-Du findest die Befunde in der Seitenleiste unter **Prüfungen**. Befunde zu einer Person oder Familie stehen auch auf deren Seite unter **Hinweise**.
+Du findest die Hinweise in der Seitenleiste unter **Prüfungen**. Gehören sie zu einer Person oder Familie, stehen sie auch auf deren Seite.
 
-![Seite Prüfungen: links die Arten von Befunden, rechts die einzelnen Befunde](../../../../assets/handbook/pruefungen.png)
+![Seite Prüfungen: links die Arten von Hinweisen, rechts die einzelnen Hinweise](../../../../assets/handbook/pruefungen.png)
 
-## Fehler, Warnungen und Hinweise
+## Fehler, Warnungen und Infos
 
-Die Befunde sind links nach Art gruppiert. **Fehler** sind eindeutige Widersprüche. **Warnungen** sind sehr unwahrscheinliche Angaben. **Hinweise** solltest du dir ansehen, sie können aber richtig sein.
+Die Hinweise sind links nach Art gruppiert. **Fehler** sind eindeutige Widersprüche. **Warnungen** sind sehr unwahrscheinliche Angaben. **Infos** solltest du dir ansehen, sie können aber richtig sein.
 
 Bei ungenauen Daten wie `um 1850` meldet Famtrace nur dann etwas, wenn der Widerspruch auch bei günstigster Auslegung bleibt. Freitext-Daten werden nicht geprüft.
 
-## Befunde zu Geburt, Tod und Ereignissen
+## Hinweise zu Geburt, Tod und Ereignissen
 
-| Befund | Bedeutung |
+| Hinweis | Bedeutung |
 | --- | --- |
 | Geburt nach Tod | Das Geburtsdatum liegt nach dem Sterbedatum. |
 | Ereignis vor Geburt | Ein Ereignis liegt vor der Geburt. |
@@ -33,11 +33,11 @@ Bei ungenauen Daten wie `um 1850` meldet Famtrace nur dann etwas, wenn der Wider
 | Datum weit vor allen anderen | Ein Datum liegt mehr als 150 Jahre vor dem Hauptteil deiner Daten, oft ein Tippfehler. |
 | Lebensspanne zu lang | Zwischen Geburt und Tod liegen mehr als 120 Jahre. |
 
-## Befunde zu Eltern, Kindern und Ehen
+## Hinweise zu Eltern, Kindern und Ehen
 
 Als Mutter gilt die Ehefrau der Familie, als Vater der Ehemann. Die Alters- und Geburtsprüfungen betrachten nur leibliche Kinder.
 
-| Befund | Wird gemeldet, wenn |
+| Hinweis | Wird gemeldet, wenn |
 | --- | --- |
 | Mutter zu jung | die Mutter bei der Geburt unter 12 Jahre alt war |
 | Mutter zu alt | die Mutter bei der Geburt über 60 Jahre alt war |
@@ -52,16 +52,16 @@ Als Mutter gilt die Ehefrau der Familie, als Vater der Ehemann. Die Alters- und 
 
 Zwillinge und andere Mehrlinge meldet Famtrace beim Geschwisterabstand nicht, wenn sie höchstens zwei Tage auseinander liegen oder als Mehrlinge verknüpft sind.
 
-## Befunde zu Verknüpfungen
+## Hinweise zu Verknüpfungen
 
-| Befund | Bedeutung |
+| Hinweis | Bedeutung |
 | --- | --- |
 | Zirkel in der Abstammung | Eine Person ist ihr eigener Vorfahr. |
 | Elternteil und Kind zugleich | Eine Person ist in derselben Familie Partner und Kind. |
 | Mit sich selbst verheiratet | Beide Partner sind dieselbe Person. |
 | Mehrere leibliche Elternpaare | Ein Kind ist in mehreren Familien als leiblich eingetragen. |
 
-## Befunde zu doppelten Einträgen
+## Hinweise zu doppelten Einträgen
 
 - **Mögliche Dublette**: zwei Personen sehen nach derselben Person aus. Siehe [Dubletten zusammenführen](/famtrace/handbuch/datenqualitaet/dubletten/).
 - **Ort möglicherweise doppelt**: Orte mit gleicher Schreibweise, zum Beispiel „München“ und „Muenchen“. Liegen ihre Koordinaten mehr als 5 km auseinander, wird nichts gemeldet.
@@ -70,21 +70,21 @@ Zwillinge und andere Mehrlinge meldet Famtrace beim Geschwisterabstand nicht, we
 - **Registerbegriff möglicherweise doppelt**: gleicher Name im selben Register.
 - **Paar hat mehrere Familien**: Bei einer erneuten Heirat ist das richtig.
 
-## Befunde bearbeiten
+## Hinweise bearbeiten
 
 Klicke auf den Namen, um die Person oder Familie zu öffnen und die Angabe zu korrigieren. Bei Dubletten gibt es **Vergleichen** oder **Zusammenführen**. Doppelte Orte, Quellen, Register und Familien kannst du mit **Alle durchgehen** nacheinander ansehen. Direkt nach dem Zusammenführen bietet Famtrace **Rückgängig** an.
 
-## Befund ignorieren und wiederherstellen
+## Hinweis ignorieren und wiederherstellen
 
 Ist eine Angabe richtig, obwohl sie ungewöhnlich ist, klicke auf **Ignorieren**.
 
-So holst du einen Befund zurück:
+So holst du einen Hinweis zurück:
 
 1. Klicke links ganz unten auf **Ignoriert**.
-2. Klicke beim Befund auf **Wiederherstellen**.
+2. Klicke beim Hinweis auf **Wiederherstellen**.
 
-## Befunde filtern und sortieren
+## Hinweise filtern und sortieren
 
-- Über den Listen wählst du **Alle**, **Personen**, **Familien**, **Orte**, **Quellen** oder **Register**. Die Auswahl erscheint, wenn es Befunde zu mehreren Arten gibt.
+- Über den Listen wählst du **Alle**, **Personen**, **Familien**, **Orte**, **Quellen** oder **Register**. Die Auswahl erscheint, wenn es Hinweise zu mehreren Arten gibt.
 - Mit **Namen filtern…** suchst du innerhalb einer Gruppe nach einem Namen.
 - Bei **Sortieren:** wählst du **Name**, **Abstand** oder **Datum**. Der Abstand sagt, wie weit die Angabe daneben liegt. Ein zweiter Klick dreht die Reihenfolge um. **Abstand** und **Datum** gibt es nur, wo solche Werte vorhanden sind.

@@ -9,7 +9,7 @@ Du pflegst deinen Stammbaum noch in einem anderen Programm oder hast eine neuere
 
 ## Wie erkennt Famtrace die Datei wieder?
 
-1. Öffne dein Projekt und klicke in der Seitenleiste auf **GEDCOM-Import**.
+1. Öffne dein Projekt, klicke oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
 2. Klicke auf **GEDCOM-Datei auswählen** und wähle die neue `.ged`-Datei.
 3. Warte, bis **Prüfe frühere Importe…** verschwunden ist.
 
@@ -78,7 +78,7 @@ Nicht gefundene Dateien suchst du später in der Medienliste über **Medienordne
 
 Zurücknehmen kannst du den letzten Import. Das ist ein neuer Import, ein Abgleich oder das Entfernen eines früheren Imports.
 
-1. Öffne **GEDCOM-Import**.
+1. Klicke oben links auf den Projektnamen und dann auf **GEDCOM-Import**.
 2. Klicke unter **Letzter Import** auf **Zurücknehmen**.
 3. Bestätige mit **Zurücknehmen**.
 

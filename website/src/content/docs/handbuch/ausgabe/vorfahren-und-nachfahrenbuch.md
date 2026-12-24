@@ -32,6 +32,7 @@ Im Nachfahrenbuch wählst du bei **Einträge für**, wer einen eigenen Eintrag b
 - Bei **Text** wählst du **Ganze Sätze** oder die knappe **Kurzform**.
 - Die Ahnentafel zeigt wahlweise 4 oder 5 Generationen je Seite. Die Nachfahrentafel gibt es als **Liste (d’Aboville)** oder als **Kästen**.
 - **Quellen** erscheinen als Fußnoten oder gar nicht.
+- **Adressen** zeigt die Straße hinter dem Ort und alle Wohnorte mit Adresse.
 - Unter **Register** wählst du Verzeichnisse für Familiennamen, Orte, Berufe und Quellen.
 
 ## Nummerierung verstehen
@@ -50,4 +51,4 @@ Im Nachfahrenbuch sind die Einträge fortlaufend nummeriert. Die Liste nach d’
 
 Unter **Datenschutz** legst du fest, was bei **Lebende Personen** und **Kürzlich Verstorbene** erscheint: **Nicht erwähnen**, **Nur Name**, **Nur Jahre** oder **Alles zeigen**. Vorgewählt ist bei Lebenden **Nur Name** und bei kürzlich Verstorbenen **Nur Jahre**.
 
-Die Schutzfristen in Jahren stellst du auf der Seite [Familienbuch](/famtrace/handbuch/ausgabe/ortsfamilienbuch/) ein. Dort ist auch erklärt, wen Famtrace als lebend behandelt. Datensätze mit Sperrvermerk **vertraulich** oder **privat** bleiben immer draußen.
+Die Schutzfristen in Jahren stellst du unter **Berichte** auf der Seite [Familienbuch](/famtrace/handbuch/ausgabe/ortsfamilienbuch/) ein. Dort ist auch erklärt, wen Famtrace als lebend behandelt. Datensätze mit Sperrvermerk **vertraulich** oder **privat** bleiben immer draußen.

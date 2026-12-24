@@ -19,11 +19,11 @@ Du findest sie in der Seitenleiste unter **Register**. Jedes hat einen eigenen R
 
 Die meisten Einträge entstehen beim Erfassen. Tippst du bei einem Beruf, einer Konfession oder einer Rolle etwas Neues ein, klicke auf **＋ „…“ neu anlegen**. Auch ein GEDCOM-Import füllt die Register.
 
-Du kannst auch im Register selbst auf **+ Eintrag hinzufügen** klicken, die **Bezeichnung** eingeben und speichern.
+Du kannst auch im Register selbst auf **+ Neuer Eintrag** klicken, die **Bezeichnung** eingeben und speichern.
 
 ## Wer hatte diesen Beruf?
 
-Doppelklicke auf einen Eintrag. Famtrace zeigt alles, was mit ihm verknüpft ist. Die Spalte **Verknüpfungen** in der Liste nennt die Anzahl. Mit **Register durchsuchen…** findest du Einträge über den Anfang ihres Namens.
+Die Spalte **Verknüpfungen** in der Liste nennt die Anzahl. Klicke auf die Zahl oder doppelklicke auf den Eintrag. Famtrace zeigt alles, was mit ihm verknüpft ist. Mit **Register durchsuchen…** findest du Einträge über den Anfang ihres Namens.
 
 ## Automatisches Aufräumen
 
@@ -45,6 +45,17 @@ Soll ein Eintrag auch ohne Verknüpfung bleiben, schreibe etwas in seine **Notiz
 3. Klicke auf **Speichern**.
 
 Die neue Bezeichnung gilt überall, wo der Eintrag verknüpft ist. Gibt es den Namen in diesem Register schon, meldet Famtrace das. Führe die beiden Einträge dann zusammen.
+
+## Mehrere Werte in einem Eintrag: Einträge aufteilen
+
+Manchmal stehen mehrere Werte mit Kommas in einem Eintrag, etwa „Ackerer, Adjunkt, Bürgermeister“. Beim Aufteilen wird aus jedem Teil ein eigenes Ereignis mit demselben Datum, Ort, derselben Adresse und denselben Quellen. Notizen und Medien des Ereignisses bleiben beim ersten. Das geht bei **Konfession** und **Beruf**, nicht bei **Rollen**.
+
+1. Öffne den Reiter des Registers und klicke auf **Einträge aufteilen**.
+2. Prüfe die Liste. Jeder Eintrag zeigt die Teile und die Zahl der Ereignisse.
+3. Setze oder entferne die Haken. Unter **Bitte prüfen** gehört das Komma vielleicht zum Wert, etwa bei einer Bemerkung oder einem Ortsnamen. Diese Einträge sind nicht angehakt.
+4. Klicke auf **… Einträge aufteilen**.
+
+Kommas in Klammern oder Anführungszeichen trennen nicht. Der alte Eintrag wird entfernt, außer er hat Notizen. Direkt danach erscheint **Zurücknehmen**. Später geht das unter [Bereinigen](/famtrace/handbuch/datenqualitaet/bereinigen/) bei **Frühere Läufe**. In einem schreibgeschützten Projekt fehlt der Knopf.
 
 ## Doppelte Einträge zusammenführen
 

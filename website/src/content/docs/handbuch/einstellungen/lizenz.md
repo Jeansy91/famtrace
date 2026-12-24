@@ -2,7 +2,7 @@
 title: Lizenz
 description: Was die freie Version kann, wann ein Projekt schreibgeschützt ist und wie du einen Lizenzschlüssel verwaltest.
 sidebar:
-  order: 3
+  order: 4
 ---
 
 ## Freie Version: Was geht ohne Lizenz?
@@ -16,13 +16,14 @@ Hat ein Projekt mehr als 250 Personen, zum Beispiel nach einem [GEDCOM-Import](/
 Oben erscheint ein Hinweis, der mit **Schreibgeschützt** beginnt. Daneben führt der Knopf **Lizenz** direkt zu den Einstellungen.
 
 - Du kannst weiterhin lesen, suchen, den Stammbaum ansehen, Berichte nutzen und als GEDCOM exportieren.
+- Du kannst das Projekt [sichern und eine Sicherung wiederherstellen](/famtrace/handbuch/einstellungen/sicherung/).
 - Du kannst nichts ändern. Knöpfe zum Anlegen, Ändern und Löschen sind ausgeblendet.
 
 Deine Daten bleiben erhalten. Mit einem gültigen Schlüssel kannst du das Projekt wieder bearbeiten.
 
 ## Lizenzschlüssel eintragen
 
-1. Öffne **Einstellungen**, dann **Lizenz**. Du kannst auch in der Seitenleiste auf **Lizenz** klicken.
+1. Öffne **Einstellungen**, dann **Lizenz**. Du kannst auch unten in der Seitenleiste auf den Lizenzstand klicken, etwa **Freie Version**.
 2. Füge den vollständigen Schlüssel in das Feld **Lizenzschlüssel** ein. Er beginnt mit `FT1-`.
 3. Famtrace prüft ihn schon beim Eingeben und zeigt **Inhaber**, **E-Mail** und **Updates bis**.
 4. Klicke auf **Aktivieren**.

@@ -7,7 +7,7 @@ sidebar:
 
 Eine **Familie** verbindet in Famtrace ein Paar oder einen Elternteil mit den Kindern. Auf der Personenseite siehst du unter **FAMILIE** die Eltern, die Partner und die Kinder.
 
-![Personenseite mit dem Bereich Familie: Eltern, zwei Ehen mit I. und II. und die Kinder jeder Ehe](../../../../assets/shots/partner-und-kinder.png)
+![Personenseite mit dem Bereich Familie: Eltern, zwei Ehen mit I. und II. und die Kinder jeder Ehe](../../../../assets/handbook/partner-und-kinder.png)
 
 ## Vorhandene Person verknüpfen oder neue anlegen?
 

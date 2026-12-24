@@ -44,7 +44,7 @@ Siehst du in der Vorschau seltsame Zeichen statt ä, ö, ü oder ß, ändere den
 
 Famtrace liest die Datei und zeigt Auffälligkeiten einzeln an. Das sind zum Beispiel nicht lesbare Daten, falsch kodierte Zeichen oder Verweise ins Leere.
 
-![Schritt Prüfen: eine Auffälligkeit der Datei mit den Möglichkeiten, sie zu behandeln](../../../../assets/shots/import-pruefen.png)
+![Schritt Prüfen: eine Auffälligkeit der Datei mit den Möglichkeiten, sie zu behandeln](../../../../assets/handbook/import-pruefen.png)
 
 1. Lies den Ausschnitt aus der Datei.
 2. Wähle, was geschehen soll, zum Beispiel **Korrigieren** oder **Als Freitext übernehmen**.
@@ -83,7 +83,7 @@ Wähle bei jeder aufgeführten Person oder Quelle den passenden Eintrag aus dein
 
 Nach dem Import kann ein **Feldvergleich** folgen. Er zeigt, wo sich Datei und Projekt widersprechen. Du wählst **Aktuell** (dein Wert), **Neu** (Wert aus der Datei) oder, wo angeboten, **Beide**. Dann klickst du auf **Abgleich anwenden**. Mit **Später prüfen** verschiebst du das.
 
-![Schritt Abgleichen: Feldvergleich mit dem aktuellen Wert, dem Wert aus der Datei und der Wahl Aktuell, Neu oder Beide](../../../../assets/shots/import-abgleich.png)
+![Schritt Abgleichen: Feldvergleich mit dem aktuellen Wert, dem Wert aus der Datei und der Wahl Aktuell, Neu oder Beide](../../../../assets/handbook/import-abgleich.png)
 
 Erkennt Famtrace die Datei als neuere Fassung eines früheren Imports, steht das schon im Schritt **Datei**. Dann übernimmt Famtrace Änderungen aus der Datei selbst, wenn du die Angabe seit dem letzten Import nicht bearbeitet hast. Gibt es nichts zu entscheiden, geschieht das sofort. Sonst zeigt der Vergleich die Fälle, die du klären musst. Mehr dazu unter [Datei erneut importieren](/famtrace/handbuch/gedcom/erneut-importieren/).
 

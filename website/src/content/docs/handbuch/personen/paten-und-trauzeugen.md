@@ -22,7 +22,7 @@ Wiederhole das für jeden Paten.
 Legst du die Person aus dem Ereignis heraus neu an, ist sie zunächst leer. Öffne sie danach in der [Personenliste](/famtrace/handbuch/personen/personenliste/) und trage den Namen ein. Sie steht dort als „(ohne Namen)“.
 :::
 
-![Bereich Assoziationen im Taufereignis mit einem Paten und einer Patin](../../../../assets/shots/paten.png)
+![Bereich Assoziationen im Taufereignis mit einem Paten und einer Patin](../../../../assets/handbook/paten.png)
 
 ## Trauzeugen zur Heirat eintragen
 

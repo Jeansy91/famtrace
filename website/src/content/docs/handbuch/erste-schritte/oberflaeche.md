@@ -55,7 +55,7 @@ Ein Jahr grenzt die Treffer ein. `hartm ant 18` findet passende Personen, die zw
 
 Gefunden werden auch Familien über den Namen eines Partners. Ist das Suchfeld leer, stehen dort unter **Zuletzt geöffnet** Personen, die du zuletzt geöffnet oder bearbeitet hast.
 
-![Schnellwahl mit der Eingabe „hartm an 18“ und passenden Personen und Familien](../../../../assets/shots/schnellwahl.png)
+![Schnellwahl mit der Eingabe „hartm an 18“ und passenden Personen und Familien](../../../../assets/handbook/schnellwahl.png)
 
 ## Rechtsklick-Menüs
 

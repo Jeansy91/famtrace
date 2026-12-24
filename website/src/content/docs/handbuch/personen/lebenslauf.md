@@ -14,7 +14,7 @@ Beides steht auf der Personenseite unter **LEBENSLAUF**. Merkmale ohne Datum ste
 
 Was schon als Zeile in der **ÜBERSICHT** steht, wiederholt Famtrace im Lebenslauf nicht. Das sind normalerweise **Geburt** und **Tod**.
 
-![Personenseite mit dem Lebenslauf: Taufe mit Paten und Quelle, Konfirmation, Berufe und Eheschließung nach Jahrzehnten](../../../../assets/shots/lebenslauf.png)
+![Personenseite mit dem Lebenslauf: Taufe mit Paten und Quelle, Konfirmation, Berufe und Eheschließung nach Jahrzehnten](../../../../assets/handbook/lebenslauf.png)
 
 ## Ereignis hinzufügen
 

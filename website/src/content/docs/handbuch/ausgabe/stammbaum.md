@@ -20,7 +20,7 @@ sidebar:
 
 Bei den ersten drei Ansichten wählst du zwischen **Hochformat** und **Querformat**. Famtrace merkt sich deine Wahl.
 
-![Stammbaum einer Person mit Vorfahren und Nachkommen](../../../../assets/shots/stammbaum.png)
+![Stammbaum einer Person mit Vorfahren und Nachkommen](../../../../assets/handbook/stammbaum.png)
 
 ## Fächer: Fest oder Kompakt
 
@@ -29,7 +29,7 @@ Bei den ersten drei Ansichten wählst du zwischen **Hochformat** und **Querforma
 
 Mit **Partner & Kinder** blendest du Partner und Kinder der Person in der Mitte ein oder aus.
 
-![Fächer mit den Vorfahren einer Person als Halbrund](../../../../assets/shots/faecher.png)
+![Fächer mit den Vorfahren einer Person als Halbrund](../../../../assets/handbook/faecher.png)
 
 ## Im Stammbaum bewegen
 

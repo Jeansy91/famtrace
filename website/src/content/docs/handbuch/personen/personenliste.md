@@ -19,7 +19,7 @@ Oben wählst du zwischen drei Ansichten.
 
 Ein Rechtsklick auf eine Zeile oder Karte bietet unter anderem **Person öffnen** und **Im Stammbaum öffnen**.
 
-![Ansicht Liste + Person: links die Namensliste, rechts die gewählte Person mit ihren Registern](../../../../assets/shots/liste-und-person.png)
+![Ansicht Liste + Person: links die Namensliste, rechts die gewählte Person mit ihren Registern](../../../../assets/handbook/liste-und-person.png)
 
 ## Person suchen
 

@@ -13,7 +13,7 @@ Die Prüfung läuft von selbst nach einem Import und nach deinen Änderungen. Di
 
 Du findest die Befunde in der Seitenleiste unter **Prüfungen**. Befunde zu einer Person oder Familie stehen auch auf deren Seite unter **Hinweise**.
 
-![Seite Prüfungen: links die Arten von Befunden, rechts die einzelnen Befunde](../../../../assets/shots/pruefungen.png)
+![Seite Prüfungen: links die Arten von Befunden, rechts die einzelnen Befunde](../../../../assets/handbook/pruefungen.png)
 
 ## Fehler, Warnungen und Hinweise
 

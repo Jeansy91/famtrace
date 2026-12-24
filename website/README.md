@@ -19,39 +19,24 @@ npm run preview    # gebaute Seite ansehen
 Die Volltextsuche funktioniert nur in der gebauten Seite (`build` und
 `preview`), nicht mit `npm run dev`.
 
-## Neue Handbuchseite
+## Handbuch: Quelle ist das App-Repo
 
-1. In [`src/data/handbook.ts`](src/data/handbook.ts) nachsehen, welches
-   Verzeichnis und welcher Slug für das Thema vorgesehen sind. Neue Themen dort
-   eintragen.
-2. Datei `src/content/docs/handbuch/<verzeichnis>/<slug>.md` anlegen:
+Die Handbuchseiten (`src/content/docs/handbuch/`), ihre Bilder
+(`src/assets/handbook/`), die Gliederung (`src/data/handbook.ts`) und
+`src/data/release.json` kommen bei jedem Release aus dem App-Repo und werden
+überschrieben. Änderungen gehören deshalb dorthin. Eine eilige Korrektur hier
+muss auch dort nachgezogen werden, sonst geht sie beim nächsten Release
+verloren.
 
-   ```markdown
-   ---
-   title: Alter eingeben
-   description: Ein Satz zum Inhalt.
-   sidebar:
-     order: 2
-   ---
-
-   Text der Seite.
-   ```
-
-3. Fertig. Übersicht und Sidebar erkennen die Datei selbst. Ohne `sidebar.order`
-   wird alphabetisch nach Dateiname sortiert.
-
-Interne Links enthalten den Basispfad, zum Beispiel
-`/famtrace/handbuch/gedcom/import/`.
+Neue Handbuchseiten werden ebenfalls im App-Repo angelegt. Interne Links
+enthalten den Basispfad, zum Beispiel `/famtrace/handbuch/gedcom/import/`.
 
 ## Bilder
 
-Bildschirmfotos liegen in `src/assets/shots/`. Ein Bild wird ersetzt, indem die
-neue Datei denselben Namen bekommt (Seitenverhältnis etwa 16:10). In
-Handbuchseiten werden sie relativ eingebunden:
-
-```markdown
-![Personenansicht](../../../../assets/shots/person.png)
-```
+Die Bildschirmfotos der Produktseite liegen in `src/assets/shots/`, die des
+Handbuchs in `src/assets/handbook/` (aus dem App-Repo, siehe oben). Ein Bild
+wird ersetzt, indem die neue Datei denselben Namen bekommt (Seitenverhältnis
+etwa 16:10).
 
 Nur Aufnahmen mit erfundenen Beispieldaten verwenden, das Repository ist
 öffentlich.

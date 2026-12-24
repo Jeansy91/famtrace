@@ -9,7 +9,7 @@ Du öffnest die **Einstellungen** unten in der Seitenleiste oder auf dem Startbi
 
 Auf dem Startbildschirm siehst du nur **Allgemein**, **Aussehen**, **Updates** und **Lizenz**. Die übrigen Bereiche erscheinen, sobald ein Projekt geöffnet ist.
 
-![Fenster Einstellungen mit den Bereichen links und dem Bereich Allgemein rechts](../../../../assets/shots/einstellungen.png)
+![Fenster Einstellungen mit den Bereichen links und dem Bereich Allgemein rechts](../../../../assets/handbook/einstellungen.png)
 
 ## Sprache, Datumsformat und Zeichen ändern (Allgemein)
 

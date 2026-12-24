@@ -1,23 +1,23 @@
 ---
 title: Prüfungen
-description: So findest du widersprüchliche Angaben und mögliche Dubletten in deinem Projekt.
+description: So finden Sie widersprüchliche Angaben und mögliche Dubletten in Ihrem Projekt.
 sidebar:
   order: 1
 ---
 
-Famtrace prüft deine Daten auf Widersprüche und mögliche Dubletten. Eine Dublette ist ein Eintrag, der doppelt erfasst wurde. Jede Auffälligkeit heißt **Hinweis**. Ein Hinweis ändert nichts an deinen Daten.
+Famtrace prüft Ihre Daten auf Widersprüche und mögliche Dubletten. Eine Dublette ist ein Eintrag, der doppelt erfasst wurde. Jede Auffälligkeit heißt **Hinweis**. Ein Hinweis ändert nichts an Ihren Daten.
 
 ## Wann wird geprüft?
 
-Die Prüfung läuft von selbst nach einem Import und nach deinen Änderungen. Die Dublettensuche startet erst, wenn du kurz nicht mehr bearbeitest. Mit **Alles neu prüfen** startest du einen vollständigen Durchlauf.
+Die Prüfung läuft von selbst nach einem Import und nach Ihren Änderungen. Die Dublettensuche startet erst, wenn Sie kurz nicht mehr bearbeiten. Mit **Alles neu prüfen** starten Sie einen vollständigen Durchlauf.
 
-Du findest die Hinweise in der Seitenleiste unter **Prüfungen**. Gehören sie zu einer Person oder Familie, stehen sie auch auf deren Seite.
+Sie finden die Hinweise in der Seitenleiste unter **Prüfungen**. Gehören sie zu einer Person oder Familie, stehen sie auch auf deren Seite.
 
 ![Seite Prüfungen: links die Arten von Hinweisen, rechts die einzelnen Hinweise](../../../../assets/handbook/pruefungen.png)
 
 ## Fehler, Warnungen und Infos
 
-Die Hinweise sind links nach Art gruppiert. **Fehler** sind eindeutige Widersprüche. **Warnungen** sind sehr unwahrscheinliche Angaben. **Infos** solltest du dir ansehen, sie können aber richtig sein.
+Die Hinweise sind links nach Art gruppiert. **Fehler** sind eindeutige Widersprüche. **Warnungen** sind sehr unwahrscheinliche Angaben. **Infos** sollten Sie sich ansehen, sie können aber richtig sein.
 
 Bei ungenauen Daten wie `um 1850` meldet Famtrace nur dann etwas, wenn der Widerspruch auch bei günstigster Auslegung bleibt. Freitext-Daten werden nicht geprüft.
 
@@ -30,7 +30,7 @@ Bei ungenauen Daten wie `um 1850` meldet Famtrace nur dann etwas, wenn der Wider
 | Ereignis nach Tod | Ein Ereignis, das zu Lebzeiten geschieht, liegt nach dem Tod. |
 | Bestattung o. Ä. vor Tod | Ein Ereignis nach dem Tod, etwa die Bestattung, liegt vor dem Sterbedatum. |
 | Datum in Zukunft | Ein Datum liegt nach dem heutigen Tag. |
-| Datum weit vor allen anderen | Ein Datum liegt mehr als 150 Jahre vor dem Hauptteil deiner Daten, oft ein Tippfehler. |
+| Datum weit vor allen anderen | Ein Datum liegt mehr als 150 Jahre vor dem Hauptteil Ihrer Daten, oft ein Tippfehler. |
 | Lebensspanne zu lang | Zwischen Geburt und Tod liegen mehr als 120 Jahre. |
 
 ## Hinweise zu Eltern, Kindern und Ehen
@@ -72,19 +72,19 @@ Zwillinge und andere Mehrlinge meldet Famtrace beim Geschwisterabstand nicht, we
 
 ## Hinweise bearbeiten
 
-Klicke auf den Namen, um die Person oder Familie zu öffnen und die Angabe zu korrigieren. Bei Dubletten gibt es **Vergleichen** oder **Zusammenführen**. Doppelte Orte, Quellen, Register und Familien kannst du mit **Alle durchgehen** nacheinander ansehen. Direkt nach dem Zusammenführen bietet Famtrace **Rückgängig** an.
+Klicken Sie auf den Namen, um die Person oder Familie zu öffnen und die Angabe zu korrigieren. Bei Dubletten gibt es **Vergleichen** oder **Zusammenführen**. Doppelte Orte, Quellen, Register und Familien können Sie mit **Alle durchgehen** nacheinander ansehen. Direkt nach dem Zusammenführen bietet Famtrace **Rückgängig** an.
 
 ## Hinweis ignorieren und wiederherstellen
 
-Ist eine Angabe richtig, obwohl sie ungewöhnlich ist, klicke auf **Ignorieren**.
+Ist eine Angabe richtig, obwohl sie ungewöhnlich ist, klicken Sie auf **Ignorieren**.
 
-So holst du einen Hinweis zurück:
+So holen Sie einen Hinweis zurück:
 
-1. Klicke links ganz unten auf **Ignoriert**.
-2. Klicke beim Hinweis auf **Wiederherstellen**.
+1. Klicken Sie links ganz unten auf **Ignoriert**.
+2. Klicken Sie beim Hinweis auf **Wiederherstellen**.
 
 ## Hinweise filtern und sortieren
 
-- Über den Listen wählst du **Alle**, **Personen**, **Familien**, **Orte**, **Quellen** oder **Register**. Die Auswahl erscheint, wenn es Hinweise zu mehreren Arten gibt.
-- Mit **Namen filtern…** suchst du innerhalb einer Gruppe nach einem Namen.
-- Bei **Sortieren:** wählst du **Name**, **Abstand** oder **Datum**. Der Abstand sagt, wie weit die Angabe daneben liegt. Ein zweiter Klick dreht die Reihenfolge um. **Abstand** und **Datum** gibt es nur, wo solche Werte vorhanden sind.
+- Über den Listen wählen Sie **Alle**, **Personen**, **Familien**, **Orte**, **Quellen** oder **Register**. Die Auswahl erscheint, wenn es Hinweise zu mehreren Arten gibt.
+- Mit **Namen filtern…** suchen Sie innerhalb einer Gruppe nach einem Namen.
+- Bei **Sortieren:** wählen Sie **Name**, **Abstand** oder **Datum**. Der Abstand sagt, wie weit die Angabe daneben liegt. Ein zweiter Klick dreht die Reihenfolge um. **Abstand** und **Datum** gibt es nur, wo solche Werte vorhanden sind.

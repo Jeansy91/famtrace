@@ -5,7 +5,7 @@ sidebar:
   order: 1
 ---
 
-Du tippst ein Datum so ein, wie du es schreiben würdest. Neben Datumsfeldern findest du ein kleines „i“. Es zeigt dir eine kurze Liste der Schreibweisen.
+Sie tippen ein Datum so ein, wie Sie es schreiben würden. Neben Datumsfeldern finden Sie ein kleines „i“. Es zeigt Ihnen eine kurze Liste der Schreibweisen.
 
 ## Genaues Datum, nur Monat oder nur Jahr
 
@@ -18,7 +18,7 @@ Du tippst ein Datum so ein, wie du es schreiben würdest. Neben Datumsfeldern fi
 | `März 1850` | März 1850, Tag unbekannt |
 | `1850` | Jahr 1850, Tag und Monat unbekannt |
 
-Weißt du nicht alles, lass den unbekannten Teil einfach weg.
+Wissen Sie nicht alles, lassen Sie den unbekannten Teil einfach weg.
 
 ## Ungefähres Datum (um, etwa, geschätzt)
 
@@ -55,14 +55,14 @@ Diese beiden Angaben sehen ähnlich aus, bedeuten aber Verschiedenes.
 | `bis 1855` | Zeitraum mit Ende 1855, Beginn offen |
 
 :::caution[Kein Bindestrich]
-Eingaben wie `1850-1855` oder `1850 bis 1855` erkennt Famtrace nicht als Datum. Schreibe `von 1850 bis 1855` oder `zwischen 1850 und 1855`.
+Eingaben wie `1850-1855` oder `1850 bis 1855` erkennt Famtrace nicht als Datum. Schreiben Sie `von 1850 bis 1855` oder `zwischen 1850 und 1855`.
 :::
 
 ## Andere Kalender (julianisch, hebräisch, Revolutionskalender)
 
-Ohne Zusatz gilt der heutige, gregorianische Kalender. Rechts im Datumsfeld sitzt ein kleiner Kalenderschalter. Bei gregorianischen Daten siehst du ihn erst, wenn du in das Feld klickst oder mit der Maus darauf zeigst. Zur Wahl stehen **Gregorianisch**, **Julianisch**, **Hebräisch** und **Französisch (Revolution)**.
+Ohne Zusatz gilt der heutige, gregorianische Kalender. Rechts im Datumsfeld sitzt ein kleiner Kalenderschalter. Bei gregorianischen Daten sehen Sie ihn erst, wenn Sie in das Feld klicken oder mit der Maus darauf zeigen. Zur Wahl stehen **Gregorianisch**, **Julianisch**, **Hebräisch** und **Französisch (Revolution)**.
 
-Du kannst den Kalender auch hinter das Datum schreiben:
+Sie können den Kalender auch hinter das Datum schreiben:
 
 | Eingabe | Bedeutung |
 | --- | --- |
@@ -75,7 +75,7 @@ Du kannst den Kalender auch hinter das Datum schreiben:
 
 Bei einem julianischen Datum mit Tag zeigt Famtrace unter dem Feld, welchem gregorianischen Datum es entspricht.
 
-Hebräische Monate gibst du immer als Kürzel ein:
+Hebräische Monate geben Sie immer als Kürzel ein:
 
 | Eingabe | Bedeutung |
 | --- | --- |
@@ -98,25 +98,25 @@ Famtrace versteht auch Englisch, Französisch, Spanisch, Italienisch und Portugi
 | `between 1850 and 1855` | zwischen 1850 und 1855 |
 | `ABT 1850` | ungefähr 1850 (GEDCOM-Kürzel) |
 
-GEDCOM ist das übliche Austauschformat für Stammbaumdaten. Seine englischen Kürzel wie `ABT` (ungefähr), `BEF` (vor) und `AFT` (nach) kannst du ebenfalls eingeben.
+GEDCOM ist das übliche Austauschformat für Stammbaumdaten. Seine englischen Kürzel wie `ABT` (ungefähr), `BEF` (vor) und `AFT` (nach) können Sie ebenfalls eingeben.
 
 ## Was passiert mit Text, der kein Datum ist?
 
-Du kannst auch Text wie `kurz nach dem Krieg` eintragen. Er geht nicht verloren. Famtrace bewahrt ihn als Freitext-Datum auf und markiert ihn mit einem Warndreieck.
+Sie können auch Text wie `kurz nach dem Krieg` eintragen. Er geht nicht verloren. Famtrace bewahrt ihn als Freitext-Datum auf und markiert ihn mit einem Warndreieck.
 
 Ein Freitext-Datum wird aber nicht als Datum ausgewertet:
 
 - Famtrace kann nicht danach sortieren.
 - Die Prüfungen auf widersprüchliche Angaben berücksichtigen es nicht.
 
-Siehst du ein Warndreieck, obwohl du ein Datum gemeint hast, prüfe die Schreibweise. `1850?` oder `Anfang 1850` sind zum Beispiel Freitext. Schreibe stattdessen `um 1850`.
+Sehen Sie ein Warndreieck, obwohl Sie ein Datum gemeint haben, prüfen Sie die Schreibweise. `1850?` oder `Anfang 1850` sind zum Beispiel Freitext. Schreiben Sie stattdessen `um 1850`.
 
 Kirchliche Feiertage wie `Ostern 1756` sind im Datumsfeld ebenfalls Freitext. Nur beim [GEDCOM-Import](/famtrace/handbuch/gedcom/import/) kann Famtrace im Schritt **Prüfen** daraus ein Datum berechnen.
 
 ## Datumsformat in den Einstellungen ändern
 
-1. Öffne **Einstellungen**, dann **Allgemein**.
-2. Wähle bei **Datumsformat** eine Form: **31.01.1900**, **1900-01-31**, **01/31/1900** oder **31/01/1900**.
+1. Öffnen Sie **Einstellungen**, dann **Allgemein**.
+2. Wählen Sie bei **Datumsformat** eine Form: **31.01.1900**, **1900-01-31**, **01/31/1900** oder **31/01/1900**.
 
 Famtrace zeigt Daten dann in dieser Form an. Dort gibt es auch **GEDCOM-Kurzformen für unscharfe Daten**. Damit steht zum Beispiel „ABT 1900“ statt „etwa 1900“ da.
 

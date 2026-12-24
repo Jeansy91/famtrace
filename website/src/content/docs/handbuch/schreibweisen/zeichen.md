@@ -5,7 +5,7 @@ sidebar:
   order: 4
 ---
 
-Genealogische Zeichen sind kurze Symbole für wichtige Ereignisse. Du findest sie zum Beispiel in Listen, auf dem Familiengruppenblatt und in Büchern. Du musst sie nicht selbst eintippen, Famtrace setzt sie ein.
+Genealogische Zeichen sind kurze Symbole für wichtige Ereignisse. Sie finden die Zeichen zum Beispiel in Listen, auf dem Familiengruppenblatt und in Büchern. Sie müssen die Zeichen nicht selbst eintippen, Famtrace setzt sie ein.
 
 ## Was bedeuten ∗, †, ⚭ und die anderen Zeichen?
 
@@ -31,11 +31,11 @@ Ein Beispiel: „∗ 1820, † 1890“ heißt geboren 1820, gestorben 1890. Ein 
 | ♀ | weiblich, in der Personenliste |
 | ∞ | Partnerin oder Partner, zum Beispiel bei Familienereignissen unter den Quellen einer Person |
 
-Verwechsle `~` und `≈` nicht. `~` steht für die Taufe, `≈` für „ungefähr“. Mit den GEDCOM-Kurzformen aus den Einstellungen steht statt `≈` ein Kürzel wie „ABT“. Mehr dazu unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
+Verwechseln Sie `~` und `≈` nicht. `~` steht für die Taufe, `≈` für „ungefähr“. Mit den GEDCOM-Kurzformen aus den Einstellungen steht statt `≈` ein Kürzel wie „ABT“. Mehr dazu unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
 
 ## Zeichen auf Französisch
 
-Stellst du Famtrace auf Französisch, gelten teilweise andere Zeichen:
+Stellen Sie Famtrace auf Französisch, gelten teilweise andere Zeichen:
 
 | Ereignis | Deutsch | Französisch |
 | --- | --- | --- |
@@ -47,10 +47,10 @@ Die Zeichen für Tod, Taufe, Begräbnis und Partnerschaft bleiben gleich. Deutsc
 
 ## Einstellung Genealogische Zeichen
 
-Möchtest du auch mit französischer Oberfläche die gewohnten Zeichen sehen, gehe so vor:
+Möchten Sie auch mit französischer Oberfläche die gewohnten Zeichen sehen, gehen Sie so vor:
 
-1. Öffne **Einstellungen**, dann **Allgemein**.
-2. Wähle bei **Genealogische Zeichen** den Eintrag **Immer ∗ † ⚭**.
+1. Öffnen Sie **Einstellungen**, dann **Allgemein**.
+2. Wählen Sie bei **Genealogische Zeichen** den Eintrag **Immer ∗ † ⚭**.
 
 Mit **Nach Sprache** richten sich die Zeichen nach der Sprache der Oberfläche. So ist es voreingestellt.
 

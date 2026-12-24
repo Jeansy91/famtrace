@@ -85,9 +85,10 @@ Spätere Versionen bietet Famtrace selbst an (Einstellungen › Updates).
 | Größere Projekte bearbeiten | – (schreibgeschützt) | ✔ |
 | Updates | ✔ | 1 Jahr ab Kauf, die Version bleibt dauerhaft nutzbar |
 
-- Einmalkauf, kein Abo, keine Online-Aktivierung, keine Gerätegrenze für die eigenen Rechner.
+- Einmalkauf, kein Abo, keine Online-Aktivierung.
+- Eine Lizenz gilt für 1, 3 oder 5 Rechner. Die Geräte-ID jedes Rechners steht in Famtrace unter Einstellungen › Lizenz.
 - Deine Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen immer, auch ohne Lizenz.
-- Der Schlüssel (`FT1-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
+- Der Schlüssel (`FT2-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
 
 Lizenz erwerben: _folgt_
 
@@ -127,7 +128,7 @@ automatically if missing).
 **License:** free for projects up to 250 people. Larger projects can be
 imported, viewed, searched, reported on and exported for free; editing them
 needs a license. A license is a one-time purchase with one year of updates,
-works offline on all your own computers, and never locks your data.
+covers 1, 3 or 5 computers, works offline, and never locks your data.
 
 ---
 

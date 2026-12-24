@@ -90,7 +90,7 @@ Die gewählte Person erscheint rechts in fünf Registern. Register sind Reiter, 
 | **Belege** | Hinweise, Quellen und Medien |
 | **Notizen** | Notizen zur Person und zu ihren Ereignissen |
 
-Im Register **Lebenslauf** klappt ein Ereignis direkt in der Liste auf, wenn Sie darauf klicken. Klicken Sie auf eine verwandte Person, wechselt die Auswahl links zu ihr.
+Im Register **Lebenslauf** klappt ein Ereignis direkt in der Liste auf, wenn Sie darauf klicken. Klicken Sie auf eine verwandte Person, wechselt die Auswahl links zu ihr. Das offene Register bleibt dabei erhalten. Legen Sie beim Verknüpfen eine neue Person an, öffnet sich bei ihr das Register **Person**, damit Sie ihre Daten eintragen können.
 
 So bedienen Sie die Ansicht mit der Tastatur:
 
@@ -101,4 +101,4 @@ So bedienen Sie die Ansicht mit der Tastatur:
 | Esc | zurück zur Liste |
 | Pfeil links, Pfeil rechts | Register wechseln, wenn ein Reiter ausgewählt ist |
 
-Ein Doppelklick in der Liste oder **Ganze Seite** öffnet die volle Personenseite. Dort gibt es auch den Knopf **Löschen**.
+Ein Doppelklick in der Liste oder **Ganze Seite** öffnet die volle Personenseite. Zum Löschen klicken Sie daneben auf den Papierkorb. Nach der Bestätigung bleibt die Liste an ihrer Stelle und die nächste Person ist gewählt.

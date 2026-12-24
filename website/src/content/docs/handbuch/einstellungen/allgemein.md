@@ -37,7 +37,8 @@ Ist die Spalte **Ehen** eingeblendet, wählen Sie bis zu vier Ehespalten und ob 
 
 - **Optionale Felder anzeigen**: **Spitzname**, **Namenspräfix**, **Titelpräfix**, **Titelsuffix** und **Sperrvermerk**. Ein Präfix steht vor dem Namen, ein Suffix dahinter. Ein Sperrvermerk kennzeichnet Angaben zum Beispiel als vertraulich.
 - **Ereigniszeilen**: Welche Ereignisse in der Übersicht der Person stehen und in welcher Reihenfolge. Anfangs sind es Geburt und Tod. In der Ansicht **Liste + Person** kommen Taufe und Bestattung immer dazu.
-- **Familienereignisse im Lebenslauf**: zeigt Heirat, Scheidung und andere Ereignisse der eigenen Ehen im Lebenslauf.
+- **Familienereignisse im Lebenslauf**: zeigt Heirat, Scheidung und andere Ereignisse der eigenen Ehen im Lebenslauf, außerdem Partnerschaften ohne eingetragene Heirat.
+- **Assoziationen im Lebenslauf anzeigen**: zeigt im Lebenslauf auch, bei welchen Ereignissen anderer die Person beteiligt war, zum Beispiel als Pate oder Trauzeuge.
 
 ## Familienseite und Vorfahren (Familiendetails)
 

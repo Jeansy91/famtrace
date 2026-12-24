@@ -46,12 +46,12 @@ Eine Familie können Sie auch unter **Familien** mit **+ Neue Familie** anlegen.
 
 ### Zu einer anderen Ehe oder Partnerschaft wechseln
 
-Hat ein Partner weitere Familien, stehen unter seinem Namen kleine Knöpfe hinter dem Zeichen ⚭. Jeder trägt die Nummer und den Nachnamen des anderen Partners, ohne Nachnamen den Vornamen. Ist der Partner nicht bekannt, steht dort **unbekannt**.
+Hat ein Partner weitere Familien, stehen unter seinem Namen kleine Knöpfe. Davor steht ⚭, wenn für die Familie eine Heirat eingetragen ist, sonst ⚯. Ist diese Ehe geschieden, steht ⚮ davor. Haben mehrere Knöpfe nacheinander dasselbe Zeichen, sehen Sie es nur einmal. Jeder trägt den Nachnamen des anderen Partners, ohne Nachnamen den Vornamen, bei mehreren Ehen steht davor die Nummer der Ehe. Ist der Partner nicht bekannt, steht dort **unbekannt**.
 
 - Ein Klick öffnet die andere Familie.
 - Zeigen Sie mit der Maus auf den Knopf, sehen Sie den ganzen Namen, die Lebensdaten und die Heirat, soweit erfasst.
 
-Neben den Ringen zwischen den Partnern steht, die wievielte Ehe oder Partnerschaft diese Familie ist, links für den linken und rechts für den rechten Partner. Die Nummer erscheint nur bei einem Partner mit mehreren Familien.
+Zwischen den Partnern sehen Sie die Ringe ⚭ nur, wenn eine Heirat eingetragen ist. Sonst steht dort das Partnerschaftszeichen ⚯, auch wenn beide Partner bekannt sind. Ist bei einer Ehe eine Scheidung eingetragen, steht dort das Scheidungszeichen ⚮, und unter der Heirat folgen Datum und Ort der Scheidung. Ein Klick darauf öffnet sie. Neben dem Zeichen steht, die wievielte Ehe diese Familie ist, links für den linken und rechts für den rechten Partner. Die Nummer erscheint nur bei einem Partner mit mehreren Ehen. Gezählt werden nur Ehen. Eine Partnerschaft trägt ⚯ statt einer Nummer.
 
 ![Familienseite eines Mannes in erster Ehe mit einem Knopf zu seiner zweiten Ehe](../../../../assets/handbook/weitere-partner.png)
 
@@ -68,7 +68,7 @@ Zum Ändern klicken Sie auf die Heirat zwischen den Partnern. Die [Trauzeugen](/
 
 ## Mehrere Ehen und ihre Reihenfolge
 
-Fügen Sie jeden weiteren Partner mit **+ Partner verknüpfen** hinzu. Bei mehreren Partnerschaften nummeriert Famtrace sie mit I., II. und so weiter.
+Fügen Sie jeden weiteren Partner mit **+ Partner verknüpfen** hinzu. Bei mehreren Ehen nummeriert Famtrace sie mit I., II. und so weiter. Gezählt werden nur Ehen. Eine Partnerschaft trägt ⚯ statt einer Nummer.
 
 - Ehen mit Datum stehen nach der Zeit geordnet.
 - Ehen ohne Datum stehen am Ende. Sie können diese Ehen verschieben: Zeigen Sie auf die Partnerzeile und klicken Sie auf **Ehe nach oben** oder **Ehe nach unten**.

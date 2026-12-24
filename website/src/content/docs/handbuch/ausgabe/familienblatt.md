@@ -1,33 +1,34 @@
 ---
 title: Familiengruppenblatt
-description: So drucken Sie eine Familie mit Eltern, Ehe und Kindern auf einem Blatt.
+description: So drucken Sie eine Person mit allen Partnerschaften oder eine einzelne Familie als Familiengruppenblatt.
 sidebar:
   order: 2
 ---
 
-Das Familiengruppenblatt fasst eine Familie auf A4 zusammen: die Partner mit ihren Eltern und Lebensdaten, Heirat und Trauzeugen, die Kinder, Anmerkungen und Quellen. Früher hieß es Familienblatt.
+Das Familiengruppenblatt stellt auf A4 die Partner mit ihren Eltern und Lebensdaten, Heirat und Trauzeugen, die Kinder, Anmerkungen und Quellen zusammen. Früher hieß es Familienblatt.
 
 ## Familiengruppenblatt öffnen
 
-Sie haben zwei Wege:
+Sie haben zwei Wege, und sie liefern verschiedene Blätter:
 
-- Öffnen Sie eine Familie und klicken Sie auf **Familiengruppenblatt**.
-- Öffnen Sie eine Person, klicken Sie auf **Bericht erstellen** und wählen Sie **Familiengruppenblatt**. Das geht nur, wenn die Person eine eigene Familie hat.
+- Öffnen Sie eine Person, klicken Sie auf **Bericht erstellen** und wählen Sie **Familiengruppenblatt**. Sie erhalten die Person mit allen ihren Partnerschaften. Das geht nur, wenn die Person eine eigene Familie hat.
+- Öffnen Sie eine Familie und klicken Sie auf **Familiengruppenblatt**. Sie erhalten diese eine Familie.
 
-War die Person mehrfach verheiratet oder hat sie mehrere Familien, wählen Sie oben die gewünschte aus.
+![Familiengruppenblatt einer Familie mit Ehepaar, weiterer Ehe des Mannes, Heirat und Kindern auf einer Seite](../../../../assets/handbook/familienblatt.png)
 
-![Familiengruppenblatt mit Ehepaar, weiterer Ehe des Mannes, Heirat und Kindern auf einer Seite](../../../../assets/handbook/familienblatt.png)
+## Blatt einer Person
 
-## Weitere Ehepartner und Nummer der Ehe
+Die Person steht zuerst und nur einmal. Darunter folgen alle ihre Partnerschaften in der Reihenfolge der Ehen, auch solche mit unbekanntem Partner, ohne Heirat oder ohne Kinder. Zu jeder gehören die Zeile der Verbindung, der Partner und die Kinder. Bei mehreren Ehen stehen römische Zahlen davor. Gezählt werden nur Ehen. Eine Partnerschaft trägt ⚯ statt einer Nummer. Die Kinder sind je Partnerschaft neu gezählt. Fußnoten und Anmerkungen zählen über das ganze Blatt durch.
 
-War ein Partner mehrfach verheiratet oder hatte er weitere Partnerschaften, stehen diese unter seinen Lebensdaten bei **weitere Ehepartner**. Jede Zeile nennt Heiratsdatum und Ort, soweit erfasst, und den Partner mit seinen Lebensjahren.
+Ist kein Heiratsereignis erfasst, steht das Zeichen für eine [Partnerschaft](/famtrace/handbuch/schreibweisen/zeichen/) da. Ist die Familie als nicht verheiratet gekennzeichnet, steht das als Text da.
 
-Für wen das Blatt diese Zeilen zeigt, hängt davon ab, wie Sie es öffnen:
+Das Blatt kann mehrere Seiten lang sein.
 
-- Von einer Person aus: nur bei dieser Person.
-- Von der Familie aus: bei beiden Partnern.
+## Blatt einer Familie
 
-Werden weitere Ehepartner gezeigt, steht vor der Heirat dieser Familie auch ihre Nummer, zum Beispiel II. Bei II/I gilt die erste Zahl für den Mann und die zweite für die Frau.
+War ein Partner mehrfach verheiratet oder hatte er weitere Partnerschaften, stehen diese unter seinen Lebensdaten bei **weitere Ehepartner**, und zwar bei beiden Partnern. Jede Zeile nennt Heiratsdatum und Ort, soweit erfasst, und den Partner mit seinen Lebensjahren.
+
+War ein Partner mindestens zweimal verheiratet, steht vor der Heirat dieser Familie auch ihre Nummer, zum Beispiel II. Bei II/I gilt die erste Zahl für den Mann und die zweite für die Frau.
 
 ## Altersangaben und Adressen anzeigen
 

@@ -51,17 +51,14 @@ Mit **Eigene Ereignisart behalten** und **Behalten** schlägt Famtrace den Namen
 
 ### Selbst benannte Ereignisse als Assoziation übernehmen
 
-Steht zum Beispiel „Pate“ oder „Trauzeuge“ als eigenes Ereignis bei einer Person, können Sie daraus eine [Assoziation](/famtrace/handbuch/personen/paten-und-trauzeugen/) machen. Das geht nur bei Ereignissen von Personen, nicht bei Familienereignissen oder Statuswerten.
+Steht zum Beispiel „Pate“ oder „Trauzeuge“ als eigenes Ereignis bei einer Person, lässt sich daraus eine [Assoziation](/famtrace/handbuch/personen/paten-und-trauzeugen/) machen. Das geht nur bei Ereignissen von Personen, nicht bei Familienereignissen oder Statuswerten.
 
-1. Wählen Sie links den Namen.
-2. Wählen Sie **Als Assoziation (z. B. Pate, Patin, Trauzeuge)**.
-3. Kontrollieren Sie die **Rolle**. Vorgeschlagen wird der Name des Ereignisses.
-4. Wählen Sie beim gezeigten Eintrag die Person oder das Paar, bei dem die Verbindung besteht, und dann das passende Ereignis, etwa die Taufe. Wird niemand Passendes angeboten, suchen Sie im Feld **Andere Person suchen (Nachname, Vorname)**.
-5. Sie können stattdessen **Als Notiz bei … behalten** oder **Als Ereignis behalten** wählen.
-6. Klicken Sie auf **Eintrag übernehmen und weiter** und gehen Sie so die Einträge durch.
-7. Klicken Sie auf **… Ereignisse umstellen** und bestätigen Sie mit **Umstellen**.
+1. Links den Namen wählen.
+2. **Als Assoziation (z. B. Pate, Patin, Trauzeuge)** wählen.
+3. Die **Rolle** kontrollieren. Vorgeschlagen wird der Name des Ereignisses.
+4. Auf **Unter Prüfungen zuordnen** klicken.
 
-Geändert wird nur, was Sie übernommen haben. Alle übrigen bleiben Ereignisse. Manche Einträge enthalten mehr, etwa Notizen oder Medien, und bleiben deshalb Ereignisse.
+Dabei wird noch nichts umgewandelt. Die Maske [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen) öffnet sich mit den Einträgen dieses Namens. Dort wird jeder Eintrag der passenden Person oder dem Paar zugeordnet. Bis dahin bleibt er ein Ereignis.
 
 ## Ereignisse bearbeiten: viele Ereignisse auf einmal ändern
 
@@ -93,4 +90,4 @@ Direkt nach dem Ersetzen, Vereinheitlichen, Umstellen oder Ändern erscheint **Z
 1. Klicken Sie oben auf **Frühere Läufe**.
 2. Klicken Sie beim gewünschten Lauf auf **Zurücknehmen** und bestätigen Sie.
 
-Ein Lauf ist eine solche Änderung in einem Schritt. Was Sie seitdem erneut geändert haben, bleibt unangetastet. Famtrace sagt Ihnen, wie viele Werte zurückgesetzt und wie viele übersprungen wurden.
+Ein Lauf ist eine solche Änderung in einem Schritt. Unter **Frühere Läufe** stehen auch die Zuordnungen, die Sie unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) bei **Weitere Felder** vorgenommen haben. Was Sie seitdem erneut geändert haben, bleibt unangetastet. Famtrace sagt Ihnen, wie viele Werte zurückgesetzt und wie viele übersprungen wurden.

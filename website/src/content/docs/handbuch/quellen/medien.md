@@ -60,6 +60,8 @@ Das Medium steht danach beim Ereignis. Das Porträt lässt sich nicht zuordnen.
 
 Alle Medien finden Sie in der Seitenleiste unter **Medien**. Dort können Sie suchen, bearbeiten und löschen. Neue Medien fügen Sie nicht dort hinzu, sondern beim jeweiligen Eintrag. Löschen Sie ein Medium dort, entfernt Famtrace den Eintrag und alle seine Verknüpfungen. Die Datei auf Ihrer Festplatte bleibt erhalten.
 
+Medien, die mit keinem Eintrag verknüpft sind, finden Sie auch unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) als **Medium ohne Verknüpfung**.
+
 Ein Klick auf die Zahl der Verknüpfungen oder ein Doppelklick auf ein Medium zeigt, womit es verknüpft ist.
 
 ## Datei nicht gefunden: Was tun?
@@ -76,5 +78,7 @@ Fehlen viele Dateien, etwa nach einem Umzug auf einen neuen Computer:
 4. Wählen Sie den Ordner mit den Dateien. Stammen die fehlenden Medien aus verschiedenen Importen oder sind manche von Hand hinzugefügt, wählen Sie in einem Fenster je Gruppe mit **Ordner wählen…** und klicken dann auf **Dateien suchen**.
 
 Famtrace sucht nach Pfad und Dateiname, auch in Unterordnern, und zeigt, wie viele Dateien gefunden wurden. Gibt es mehrere Dateien mit gleichem Namen und lässt sich nicht entscheiden, welche gemeint ist, bleibt das Medium als nicht gefunden stehen.
+
+Dieselbe Suche starten Sie unter [Prüfungen](/famtrace/handbuch/datenqualitaet/pruefungen/) in der Gruppe **Fehlende Mediendateien**. Dort stehen alle Medien, deren Datei nicht gefunden wurde.
 
 Zu Medien aus anderen Programmen siehe [Datei importieren](/famtrace/handbuch/gedcom/import/).

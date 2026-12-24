@@ -41,12 +41,17 @@ Kennen Sie kein passendes Ereignis, verknüpfen Sie direkt.
 2. Klicken Sie unter **ASSOZIATIONEN** auf **+ Assoziation hinzufügen**.
 3. Geben Sie die **Rolle** ein, wählen Sie die andere Person und klicken Sie auf **Hinzufügen**.
 
+## Paten und Trauzeugen aus einem anderen Programm
+
+Stehen Paten oder Trauzeugen als eigene Ereignisse bei einer Person, etwa nach einem Import, lassen sie sich unter Prüfungen [als Assoziation zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen).
+
 ## Wo sehe ich Paten und Trauzeugen?
 
 - Im Lebenslauf steht unter dem Ereignis zum Beispiel „Pate:“ mit den Namen.
 - Auf der Seite des Kindes zeigt **ASSOZIATIONEN** die Paten mit Ereignis und Jahr.
 - Auf der Seite des Paten steht dort auch, bei wem er Pate war.
 - Trauzeugen erscheinen auch auf den Seiten der beiden Ehepartner.
+- Im [Lebenslauf](/famtrace/handbuch/personen/lebenslauf/) des Paten oder Trauzeugen steht beim Datum des Ereignisses eine eigene Zeile, zum Beispiel „Pate“ mit „bei Taufe von“ und dem Namen. Ein Klick auf den Namen öffnet die Person oder die Familie. Bearbeitet wird die Verbindung beim Ereignis selbst. Verbindungen ohne Ereignis stehen nicht im Lebenslauf. Abschalten lässt sich das in den Einstellungen mit **Assoziationen im Lebenslauf anzeigen**.
 
 ## Eine Person mit Quelle belegen
 

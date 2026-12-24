@@ -30,6 +30,7 @@ Im Nachfahrenbuch wählen Sie bei **Einträge für**, wer einen eigenen Eintrag 
 
 - **Text je Generation**, die Tafeln (Grafiken) und **Statistik je Generation** können Sie einzeln ein- und ausschalten.
 - Bei **Text** wählen Sie **Ganze Sätze** oder die knappe **Kurzform**.
+- Mit **Ganze Sätze** stehen lebende Personen in der Gegenwart, etwa „wohnt in“ oder „ist ein Sohn von“. Abgeschlossene Ereignisse wie Geburt, Taufe, Heirat oder Scheidung bleiben in der Vergangenheit. Ob jemand lebt, entscheidet dieselbe Regel wie beim [Datenschutz](#datenschutz). Wer vor langer Zeit geboren wurde und keinen Todeseintrag hat, gilt als verstorben. Ist jemand gestorben, tragen Sie ein Todesereignis ein, auch ohne Datum.
 - Die Ahnentafel zeigt wahlweise 4 oder 5 Generationen je Seite. Die Nachfahrentafel gibt es als **Liste (d’Aboville)** oder als **Kästen**.
 - **Quellen** erscheinen als Fußnoten oder gar nicht.
 - **Adressen** zeigt die Straße hinter dem Ort und alle Wohnorte mit Adresse.

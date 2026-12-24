@@ -16,8 +16,8 @@ Genealogische Zeichen sind kurze Symbole für wichtige Ereignisse. Sie finden di
 | † | Tod |
 | □ | Begräbnis |
 | ⚭ | Heirat |
-| ⚮ | Scheidung |
-| ⚯ | Partnerschaft ohne Heirat |
+| ⚮ | Scheidung, auch statt der Ringe bei einer geschiedenen Ehe |
+| ⚯ | Partnerschaft, keine Heirat eingetragen |
 | †∗ | Totgeburt |
 
 Ein Beispiel: „∗ 1820, † 1890“ heißt geboren 1820, gestorben 1890. Ein † ohne Jahr bedeutet, dass die Person gestorben ist, aber kein Datum erfasst wurde. Sind Geburtsjahr und Sterbejahr bekannt, steht in engen Ansichten manchmal nur „1820–1890“.

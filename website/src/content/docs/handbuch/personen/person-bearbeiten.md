@@ -129,9 +129,9 @@ Ihre Angaben gehen an das gewählte Portal im Internet. Famtrace warnt Sie, wenn
 
 ## Person löschen
 
-1. Öffnen Sie die Personenseite. In der Ansicht **Liste + Person** klicken Sie dazu auf **Ganze Seite**.
-2. Klicken Sie oben rechts auf **Löschen**.
-3. Bestätigen Sie die Frage **Person wirklich löschen?**.
+1. Öffnen Sie die Personenseite oder wählen Sie die Person in der Ansicht **Liste + Person**.
+2. Klicken Sie oben rechts auf **Löschen**, in der Ansicht **Liste + Person** auf den Papierkorb neben **Ganze Seite**.
+3. Bestätigen Sie die Rückfrage. Auf der Personenseite lautet sie **Person wirklich löschen?**, in der Ansicht **Liste + Person** nennt sie den Namen.
 
 In der Tabelle der Personenliste geht es auch mit dem Papierkorb am Ende der Zeile.
 

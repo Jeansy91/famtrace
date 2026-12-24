@@ -55,6 +55,12 @@ Wollen Sie nicht jede einzeln ansehen, klicken Sie auf **Rest wie vorgeschlagen*
 
 Hier kann Famtrace auch aus kirchlichen Feiertagen wie `Ostern 1756` ein Datum berechnen. Mehr zu Daten steht unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
 
+### Die Datei ist wahrscheinlich unvollständig
+
+Bricht ein Export ab, fehlt der Datei hinten ein Teil. Famtrace erkennt das daran, dass das Dateiende (`0 TRLR`) fehlt, oder daran, dass die Datei auf Familien oder Quellen verweist, aber keine einzige enthält. Dann steht oben im Schritt **Prüfen** der Hinweis **Die Datei ist wahrscheinlich unvollständig** mit den Gründen.
+
+Wiederholen Sie in diesem Fall den Export in Ihrem alten Programm und importieren Sie die neue Datei. Gehen Sie trotzdem weiter, fragt Famtrace erst nach. Die Frage nennt, was beim Import fehlen wird. Erst mit **Trotzdem importieren** geht es weiter.
+
 ### Bilder und Dokumente (Medien)
 
 Nennt die Datei Bilder oder Dokumente, gibt es im Schritt **Prüfen** zusätzlich die Kachel **Medien**. Klicken Sie darauf. Sie sehen, welche Dateien gefunden wurden und welche fehlen.
@@ -75,6 +81,8 @@ Dieser Schritt erscheint nur, wenn die Datei eigene Ereignisarten enthält. Das 
 
 Für jede entscheiden Sie, wie sie übernommen wird, zum Beispiel **Als Standard-Ereignis** oder **Eigene Ereignisart behalten**. Klicken Sie dann auf **Übernehmen und weiter**. Ihre Zuordnungen werden für das Projekt gespeichert und beim nächsten Import vorbelegt.
 
+Bei **Als Assoziation (z. B. Pate, Patin, Trauzeuge)** wird im Import noch keine Person zugeordnet. Die Einträge kommen als Ereignisse ins Projekt und stehen danach unter **Prüfungen**, siehe [Assoziationen zuordnen](/famtrace/handbuch/datenqualitaet/pruefungen/#assoziationen-zuordnen).
+
 ## Schritt 4: Abgleichen
 
 Beim Abgleichen verhindert Famtrace, dass Personen doppelt angelegt werden. In einem neuen, leeren Projekt entfällt der Schritt. Er entfällt auch, wenn es nichts zu entscheiden gibt.
@@ -94,7 +102,9 @@ Jetzt werden die Daten in das Projekt geschrieben. Sie sehen den Fortschritt. Mi
 ## Nach dem Import
 
 - Die Ergebnisseite zählt, was übernommen wurde.
-- Mit **Protokoll anzeigen** lesen Sie Einzelheiten und Warnungen nach.
+- Warten Ereignisse auf ihre Person, nennt die Ergebnisseite die Anzahl. **Assoziationen zuordnen** öffnet die Maske dafür.
+- Mit **Protokoll anzeigen** lesen Sie Einzelheiten nach. Warnungen stehen dort unter **Warnungen**, nach Art gruppiert und mit einem Hinweis, was Sie tun können. Bei fehlenden Mediendateien führt Sie **Unter „Prüfungen“ ansehen** zur Liste der betroffenen Medien.
+- Später öffnen Sie das Protokoll auf der Seite **GEDCOM-Import** unter **Frühere Importe** mit **Protokoll anzeigen**. Importe aus Versionen bis 0.12.0 haben dort kein Protokoll. Die Protokolle liegen auf diesem Rechner, nicht im Projekt.
 - Famtrace prüft die Daten automatisch. Die Hinweise finden Sie in der Seitenleiste unter **Prüfungen**.
 - Mit **Zu den Personen** sehen Sie Ihre Daten an.
 

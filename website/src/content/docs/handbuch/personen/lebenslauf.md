@@ -12,6 +12,8 @@ sidebar:
 
 Beides steht auf der Personenseite unter **LEBENSLAUF**. Merkmale ohne Datum stehen oben, bei Bedarf unter der Überschrift **Merkmale**. Darunter folgen die Ereignisse nach der Zeit.
 
+Eine Familie ohne eingetragene Heirat steht dort als **Partnerschaft** unter den Angaben ohne Datum. Das gilt, solange **Familienereignisse im Lebenslauf** in den Einstellungen eingeschaltet ist.
+
 Was schon als Zeile in der **ÜBERSICHT** steht, wiederholt Famtrace im Lebenslauf nicht. Das sind normalerweise **Geburt** und **Tod**.
 
 ![Personenseite mit dem Lebenslauf: Taufe mit Paten und Quelle, Konfirmation, Berufe und Eheschließung nach Jahrzehnten](../../../../assets/handbook/lebenslauf.png)

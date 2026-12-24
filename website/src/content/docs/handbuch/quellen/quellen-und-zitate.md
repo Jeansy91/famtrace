@@ -34,7 +34,7 @@ Zitieren kannst du bei Personen, weiteren Namen, Ereignissen, Familien, Assoziat
 
 Mit **Verknüpfung aufheben** entfernst du nur das Zitat. Die Quelle bleibt erhalten.
 
-![Fenster Quelle hinzufügen mit Quellentitel, Zitat-Detail und Qualität](../../../../assets/shots/quelle-hinzufuegen.png)
+![Fenster Quelle hinzufügen mit Quellentitel, Zitat-Detail und Qualität](../../../../assets/handbook/quelle-hinzufuegen.png)
 
 ## Alle Quellen einer Person ansehen
 

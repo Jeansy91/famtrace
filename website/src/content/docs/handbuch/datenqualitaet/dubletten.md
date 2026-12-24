@@ -15,7 +15,7 @@ Eine Dublette ist eine Person, die zweimal in deinem Projekt steht. Famtrace sch
 
 Du siehst ein Paar nach dem anderen, das ähnlichste zuerst. Die Prozentzahl sagt, wie sehr sich die beiden ähneln. Willst du nur ein Paar ansehen, klicke beim Befund auf **Vergleichen**.
 
-![Zwei ähnliche Personen im Vergleich mit der Wahl Links, Rechts oder Beide je Zeile](../../../../assets/shots/dubletten.png)
+![Zwei ähnliche Personen im Vergleich mit der Wahl Links, Rechts oder Beide je Zeile](../../../../assets/handbook/dubletten.png)
 
 ## Wer bleibt erhalten?
 

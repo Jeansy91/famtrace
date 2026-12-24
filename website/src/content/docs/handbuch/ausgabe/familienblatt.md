@@ -16,7 +16,7 @@ Du hast zwei Wege:
 
 War die Person mehrfach verheiratet oder hat sie mehrere Familien, wählst du oben die gewünschte aus.
 
-![Familienblatt mit Ehepaar, Heirat und Kindern auf einer Seite](../../../../assets/shots/familienblatt.png)
+![Familienblatt mit Ehepaar, Heirat und Kindern auf einer Seite](../../../../assets/handbook/familienblatt.png)
 
 ## Altersangaben anzeigen
 

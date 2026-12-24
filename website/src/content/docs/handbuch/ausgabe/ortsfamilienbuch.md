@@ -15,7 +15,7 @@ Ein Ortsfamilienbuch führt die Familien eines Ortes auf, mit Querverweisen und 
 
 Über der Vorschau stehen die Zahl der **Einträge**, der **Personen** und der **Personen gekürzt**. Famtrace merkt sich die Einstellungen für jedes Projekt.
 
-![Seite Familienbuch: links die Einstellungen, rechts die Vorschau der Buchseiten](../../../../assets/shots/familienbuch.png)
+![Seite Familienbuch: links die Einstellungen, rechts die Vorschau der Buchseiten](../../../../assets/handbook/familienbuch.png)
 
 ## Nach Orten, Quellen und Zeitraum auswählen
 

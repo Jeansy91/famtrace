@@ -16,7 +16,7 @@ Das Vorfahrenbuch beschreibt Eltern, Großeltern und weiter zurück. Das Nachfah
 
 Famtrace merkt sich die Einstellungen für jedes Projekt.
 
-![Vorschau eines Vorfahrenbuchs neben den Einstellungen](../../../../assets/shots/buch-vorschau.png)
+![Vorschau eines Vorfahrenbuchs neben den Einstellungen](../../../../assets/handbook/buch-vorschau.png)
 
 ## Umfang
 

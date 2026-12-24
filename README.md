@@ -99,7 +99,7 @@ Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten Star
 | Laufzeit | unbegrenzt | 1 Jahr ab Kauf, danach wie die freie Version |
 
 - Einmalige Zahlung, keine automatische Verlängerung, keine Online-Aktivierung.
-- Eine Lizenz gilt für 1, 3 oder 5 Rechner. Die Geräte-ID jedes Rechners steht in Famtrace unter Einstellungen › Lizenz.
+- Eine Lizenz gilt für 1, 3 oder 5 Rechner.
 - Ihre Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen immer, auch ohne Lizenz.
 - Der Schlüssel (`FT2-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
 

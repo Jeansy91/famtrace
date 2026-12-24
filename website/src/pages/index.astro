@@ -6,6 +6,7 @@ import '../styles/home.css';
 import { Image } from 'astro:assets';
 import AncestorFan from '../components/AncestorFan.astro';
 import logo from '../assets/logo.svg';
+import release from '../data/release.json';
 import book from '../assets/shots/buch-vorschau.png';
 import fan from '../assets/shots/faecher.png';
 import importCheck from '../assets/shots/import-pruefen.png';
@@ -20,9 +21,14 @@ const manual = `${base}handbuch/`;
 const download = 'https://github.com/famtrace/famtrace/releases/latest';
 const releases = 'https://github.com/famtrace/famtrace/releases';
 
+// Pakete für Mac und Linux gibt es erst ab dem Release nach 0.13.0.
+const { version } = release;
+const [major, minor, patch] = version.split('.').map(Number);
+const allPlatforms = major > 0 || minor > 13 || (minor === 13 && patch > 0);
+
 const title = 'Famtrace: Ahnenforschung auf dem eigenen Rechner';
-const description =
-	'Famtrace ist ein Ahnenforschungsprogramm für Windows. Personen, Familien, Quellen und Orte in einer Projektdatei auf Ihrem Rechner, ohne Konto und ohne Cloud.';
+const platforms = allPlatforms ? 'Windows, Mac und Linux' : 'Windows';
+const description = `Famtrace ist ein Ahnenforschungsprogramm für ${platforms}. Personen, Familien, Quellen und Orte in einer Projektdatei auf Ihrem Rechner, ohne Konto und ohne Cloud.`;
 
 const widths = [480, 800, 1200, 1440];
 const programs = [
@@ -91,10 +97,26 @@ const programs = [
 					und ohne Cloud. Mit Import und Export nach GEDCOM 5.5.1 und 7.0.
 				</p>
 				<div class="actions">
-					<a class="button primary" href={download}>Für Windows herunterladen</a>
+					{
+						allPlatforms ? (
+							<a class="button primary" href="#download">
+								Famtrace herunterladen
+							</a>
+						) : (
+							<a class="button primary" href={download}>
+								Für Windows herunterladen
+							</a>
+						)
+					}
 					<a class="button ghost" href={manual}>Handbuch lesen</a>
 				</div>
-				<p class="note">Beta-Version für Windows 10 und 11</p>
+				<p class="note">
+					{
+						allPlatforms
+							? 'Beta-Version für Windows, Mac und Linux'
+							: 'Beta-Version für Windows 10 und 11. Mac und Linux folgen mit der nächsten Version.'
+					}
+				</p>
 			</div>
 
 			<div class="hero-shot wrap">
@@ -351,33 +373,93 @@ const programs = [
 				<div class="wrap download-grid">
 					<div>
 						<h2>Famtrace herunterladen</h2>
-						<p>
-							Laden Sie unter Releases die Datei <code>Famtrace_&lt;Version&gt;_x64-setup.exe</code>
-							herunter und starten Sie diese. Die Installation braucht keine Administratorrechte.
-						</p>
-						<a class="button primary" href={download}>Für Windows herunterladen</a>
+						{
+							allPlatforms ? (
+								<Fragment>
+									<p>Laden Sie unter Releases die Datei für Ihr Betriebssystem herunter.</p>
+									<a class="button primary" href={download}>
+										Zu den Downloads
+									</a>
+								</Fragment>
+							) : (
+								<Fragment>
+									<p>
+										Laden Sie unter Releases die Datei{' '}<code>Famtrace_&lt;Version&gt;_x64-setup.exe</code>{' '}
+										herunter und starten Sie diese. Die Installation braucht keine Administratorrechte.
+									</p>
+									<a class="button primary" href={download}>Für Windows herunterladen</a>
+								</Fragment>
+							)
+						}
 						<p class="note">
 							Famtrace ist eine Beta-Version, Fehler sind zu erwarten. Sichern Sie Ihre Daten vor
 							dem Import und vor größeren Änderungen, zum Beispiel als GEDCOM-Datei aus Ihrem
 							bisherigen Programm.
 						</p>
 					</div>
-					<div>
-						<h3>Systemvoraussetzungen</h3>
-						<ul>
-							<li>Windows 10 oder 11, 64 Bit</li>
-							<li>
-								Microsoft Edge WebView2. Bei Windows 11 ist es vorinstalliert, sonst lädt der
-								Installer es nach.
-							</li>
-						</ul>
-						<h3>Hinweis zu SmartScreen</h3>
-						<p>
-							Windows kann beim ersten Start melden „Der Computer wurde durch Windows geschützt“,
-							weil der Installer noch nicht code-signiert ist. Wählen Sie dann „Weitere
-							Informationen“ und „Trotzdem ausführen“.
-						</p>
-					</div>
+					{
+						allPlatforms ? (
+							<div>
+								<h3>Windows</h3>
+								<p>
+									Windows 10 oder 11, 64 Bit. Starten Sie{' '}
+									<code>Famtrace_{version}_x64-setup.exe</code>. Die Installation braucht keine
+									Administratorrechte.
+								</p>
+								<p>
+									Microsoft Edge WebView2 ist bei Windows 11 vorinstalliert, sonst lädt der
+									Installer es nach.
+								</p>
+								<p>
+									Windows kann beim ersten Start melden „Der Computer wurde durch Windows
+									geschützt“, weil der Installer noch nicht code-signiert ist. Wählen Sie dann
+									„Weitere Informationen“ und „Trotzdem ausführen“.
+								</p>
+								<h3>Mac</h3>
+								<p>
+									Mac mit Apple-Chip oder Intel. Die Datei heißt{' '}
+									<code>Famtrace_{version}_universal.dmg</code>. Auf Intel-Macs ist Famtrace noch
+									nicht getestet.
+								</p>
+								<p>
+									Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten
+									Start. Sie erlauben ihn unter Systemeinstellungen, Datenschutz &amp; Sicherheit
+									mit „Dennoch öffnen“.
+								</p>
+								<h3>Linux</h3>
+								<p>64 Bit (x86), ab etwa Ubuntu 22.04 oder Debian 12.</p>
+								<ul>
+									<li>
+										Ubuntu und Debian: <code>Famtrace_{version}_amd64.deb</code>
+									</li>
+									<li>
+										Fedora und openSUSE: <code>Famtrace-{version}-1.x86_64.rpm</code>
+									</li>
+									<li>
+										Andere: <code>Famtrace_{version}_amd64.AppImage</code>
+									</li>
+								</ul>
+							</div>
+						) : (
+							<div>
+								<h3>Systemvoraussetzungen</h3>
+								<ul>
+									<li>Windows 10 oder 11, 64 Bit</li>
+									<li>
+										Microsoft Edge WebView2. Bei Windows 11 ist es vorinstalliert, sonst lädt der
+										Installer es nach.
+									</li>
+								</ul>
+								<p>Mac und Linux folgen mit der nächsten Version.</p>
+								<h3>Hinweis zu SmartScreen</h3>
+								<p>
+									Windows kann beim ersten Start melden „Der Computer wurde durch Windows geschützt“,
+									weil der Installer noch nicht code-signiert ist. Wählen Sie dann „Weitere
+									Informationen“ und „Trotzdem ausführen“.
+								</p>
+							</div>
+						)
+					}
 				</div>
 			</section>
 		</main>

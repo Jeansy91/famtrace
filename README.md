@@ -10,7 +10,7 @@
 </p>
 
 <p align="center">
-  <a href="https://github.com/Jeansy91/famtrace/releases/latest"><b>⬇ Download für Windows</b></a>
+  <a href="https://github.com/famtrace/famtrace/releases/latest"><b>⬇ Download für Windows</b></a>
   ·
   <a href="#english">English</a>
 </p>
@@ -62,7 +62,7 @@ Bestände ausgelegt und bleibt auch mit Hunderttausenden Personen flüssig.
 
 ## Download und Installation
 
-1. Unter [Releases](https://github.com/Jeansy91/famtrace/releases/latest) die Datei `Famtrace_<Version>_x64-setup.exe` herunterladen.
+1. Unter [Releases](https://github.com/famtrace/famtrace/releases/latest) die Datei `Famtrace_<Version>_x64-setup.exe` herunterladen.
 2. Ausführen. Die Installation braucht keine Administratorrechte.
 3. Windows SmartScreen kann beim ersten Start warnen („Der Computer wurde durch Windows geschützt“), weil der Installer noch nicht code-signiert ist: **Weitere Informationen → Trotzdem ausführen**.
 
@@ -118,7 +118,7 @@ with hundreds of thousands of people.
 - German and English UI, light and dark theme, in-app updates (checked at most once a day, installed only after you confirm)
 
 **Install:** download `Famtrace_<version>_x64-setup.exe` from
-[Releases](https://github.com/Jeansy91/famtrace/releases/latest) and
+[Releases](https://github.com/famtrace/famtrace/releases/latest) and
 run it (no admin rights needed). Windows SmartScreen may warn because the
 installer is not code-signed yet: *More info → Run anyway*.
 Requires Windows 10/11 (64-bit) and Microsoft Edge WebView2 (installed

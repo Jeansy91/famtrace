@@ -13,7 +13,7 @@ sidebar:
 
 ## Famtrace herunterladen
 
-1. Öffne im Internetbrowser die Seite [github.com/Jeansy91/famtrace/releases/latest](https://github.com/Jeansy91/famtrace/releases/latest).
+1. Öffne im Internetbrowser die Seite [github.com/famtrace/famtrace/releases/latest](https://github.com/famtrace/famtrace/releases/latest).
 2. Lade die Datei herunter, deren Name mit `Famtrace_` beginnt und auf `_x64-setup.exe` endet. Dazwischen steht die Versionsnummer.
 
 ## Famtrace installieren

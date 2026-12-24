@@ -2,7 +2,7 @@
 
 Produktseite und Benutzerhandbuch, gebaut mit [Astro](https://astro.build) und
 [Starlight](https://starlight.astro.build). Veröffentlicht unter
-<https://jeansy91.github.io/famtrace/>.
+<https://famtrace.github.io/famtrace/>.
 
 ## Lokal starten
 

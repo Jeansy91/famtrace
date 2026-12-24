@@ -11,7 +11,7 @@ function hasPages(dir) {
 }
 
 export default defineConfig({
-	site: 'https://jeansy91.github.io',
+	site: 'https://famtrace.github.io',
 	base: '/famtrace',
 	integrations: [
 		starlight({

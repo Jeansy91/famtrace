@@ -15,7 +15,7 @@ Oben wählen Sie zwischen drei Ansichten.
 
 - **Tabelle**: eine Zeile pro Person mit mehreren Spalten. Ein Klick auf die Zeile öffnet die Person.
 - **Karten**: eine Karte pro Person mit Name und Lebensdaten. Ein Klick öffnet die Person.
-- **Liste + Person**: links eine schmale Liste, rechts die gewählte Person.
+- **Liste + Person**: links eine schmale Liste mit Name und Lebensdaten, rechts die gewählte Person.
 
 Ein Rechtsklick auf eine Zeile oder Karte bietet unter anderem **Person öffnen** und **Im Stammbaum öffnen**.
 

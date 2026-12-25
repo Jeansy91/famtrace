@@ -32,6 +32,8 @@ War ein Partner mindestens zweimal verheiratet, steht vor der Heirat dieser Fami
 
 ## Altersangaben und Adressen anzeigen
 
+Beide Einstellungen stehen links neben dem Blatt.
+
 Mit **Altersangaben** zeigt Famtrace ein erfasstes [Alter](/famtrace/handbuch/schreibweisen/alter/) hinter dem Ort.
 
 Mit **Adressen** steht die Straße hinter dem Ort, und alle Wohnorte mit Adresse werden aufgeführt.

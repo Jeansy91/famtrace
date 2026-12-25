@@ -17,6 +17,8 @@ sidebar:
 | Strg und − | Oberfläche verkleinern |
 | Strg und 0 | Oberfläche wieder auf 100 % stellen |
 
+Auf dem Mac drücken Sie für die Schnellwahl und die Größe der Oberfläche ⌘ statt Strg.
+
 Die [Größe der Oberfläche](/famtrace/handbuch/einstellungen/allgemein/) ändern Sie auch auf dem Startbildschirm und in Dialogen mit diesen Tasten.
 
 Die Seitentasten der Maus gehen ebenfalls zurück und vorwärts. Solange ein Dialog offen ist, wirken Zurück, Vorwärts und das Öffnen der Schnellwahl nicht.

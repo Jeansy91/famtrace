@@ -35,7 +35,7 @@ Ihre Daten bleiben erhalten.
 
 ## Warnung: Lizenzverlängerung nötig
 
-Ist das Update nach dem Datum **Updates bis** Ihrer Lizenz erschienen, warnt Famtrace. Der Knopf heißt dann **Trotzdem installieren**.
+Diese Warnung gibt es nur mit einem älteren Schlüssel, der mit `FT1-` beginnt. Ist das Update nach dem Datum **Updates bis** Ihrer Lizenz erschienen, warnt Famtrace. Der Knopf heißt dann **Trotzdem installieren**.
 
 :::caution[Vor dem Trotzdem installieren]
 Ohne Verlängerung läuft die neue Version als freie Version. Projekte mit mehr als 250 Personen sind dann schreibgeschützt. Ihre bisherige Version bleibt voll nutzbar. Siehe [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).

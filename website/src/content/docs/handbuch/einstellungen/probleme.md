@@ -34,7 +34,7 @@ Das Projekt wurde mit einem neueren Famtrace bearbeitet. Die Datei wurde nicht v
 
 Oben steht ein Hinweis mit **Schreibgeschützt**. Das Projekt hat mehr als 250 Personen und Famtrace läuft ohne gültige Lizenz. Tragen Sie einen Schlüssel ein, siehe [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
 
-Hatten Sie schon eine Lizenz, sehen Sie unter **Einstellungen**, **Lizenz** nach. Vielleicht steht dort **Verlängerung nötig**.
+Hatten Sie schon eine Lizenz, sehen Sie unter **Einstellungen**, **Lizenz** nach. Vielleicht steht dort **Abgelaufen**, **Uhr prüfen** oder **Verlängerung nötig**, siehe [Lizenz](/famtrace/handbuch/einstellungen/lizenz/).
 
 ## Umlaute werden falsch angezeigt
 

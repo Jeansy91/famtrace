@@ -24,19 +24,35 @@ Ihre Daten bleiben erhalten. Mit einem gültigen Schlüssel können Sie das Proj
 ## Lizenzschlüssel eintragen
 
 1. Öffnen Sie **Einstellungen**, dann **Lizenz**. Sie können auch unten in der Seitenleiste auf den Lizenzstand klicken, etwa **Freie Version**.
-2. Fügen Sie den vollständigen Schlüssel in das Feld **Lizenzschlüssel** ein. Er beginnt mit `FT1-`.
-3. Famtrace prüft ihn schon beim Eingeben und zeigt **Inhaber**, **E-Mail** und **Updates bis**.
+2. Fügen Sie den vollständigen Schlüssel in das Feld **Lizenzschlüssel** ein. Er beginnt mit `FT2-`, ein älterer Schlüssel mit `FT1-`.
+3. Famtrace prüft ihn schon beim Eingeben und zeigt **Inhaber**, **E-Mail** und **Gültig bis**, bei einem älteren Schlüssel mit `FT1-` **Updates bis**.
 4. Klicken Sie auf **Aktivieren**.
 
 Die Lizenz wird auf Ihrem Computer gespeichert und gilt dort für alle Projekte.
 
-## Updates bis: Wie lange bekomme ich neue Versionen?
+## Umfang: Für wie viele Rechner gilt die Lizenz?
 
-Die Lizenz gilt dauerhaft und enthält ein Jahr Updates. Das Ende steht unter **Updates bis**.
+Es gibt Lizenzen für 1, 3 oder 5 Rechner. Bei einem Schlüssel mit `FT2-` steht unter **Umfang**, für wie viele Sie ihn erworben haben. Tragen Sie auf jedem dieser Rechner denselben Schlüssel ein, auch nach einem Wechsel des Computers. Famtrace prüft die Zahl nicht und überträgt nichts.
 
-Versionen, die bis zu diesem Tag erschienen sind, können Sie mit der Lizenz voll nutzen, auch danach. Eine spätere Version läuft als freie Version. In den Einstellungen steht dann **Verlängerung nötig**.
+## Gültig bis: Wie lange gilt die Lizenz?
 
-Vor dem Installieren eines solchen Updates warnt Sie Famtrace, siehe [Updates](/famtrace/handbuch/einstellungen/updates/).
+Eine Lizenz mit `FT2-` gilt bis zu dem Tag unter **Gültig bis**, dieser Tag zählt mit. Üblich ist ein Jahr. In den letzten 30 Tagen stehen die Resttage dahinter, in der Seitenleiste und auf dem Startbildschirm etwa **Lizenz, noch 12 Tage**. Am letzten Tag steht dort **endet heute**.
+
+## Was passiert nach dem Enddatum?
+
+Famtrace läuft als [freie Version](#freie-version-was-geht-ohne-lizenz). In den Einstellungen steht **Abgelaufen**. Ihre Projekte bleiben unverändert und lesbar, auch der GEDCOM-Export geht weiter. Für den vollen Umfang tragen Sie einen neuen Schlüssel ein.
+
+## Testlizenz
+
+Mit einer Testlizenz probieren Sie den vollen Umfang 14 Tage lang aus, gerechnet ab dem Tag der Ausstellung. Die Einstellungen zeigen **Testlizenz** und die Resttage, die Seitenleiste etwa **Testlizenz, noch 12 Tage**. Danach gilt dasselbe wie [nach dem Enddatum](#was-passiert-nach-dem-enddatum).
+
+## Uhr prüfen: Was bedeutet das?
+
+Famtrace vergleicht das Enddatum mit dem Datum Ihres Computers und merkt sich dafür auf dem Computer den letzten Tag, an dem es lief. Liegt das Datum mehr als einen Tag davor, steht in den Einstellungen **Uhr prüfen** und Famtrace läuft als freie Version. Stellen Sie Datum und Uhrzeit richtig. Die Lizenz gilt dann wieder, ohne neues Eintragen.
+
+## Ältere Schlüssel mit FT1
+
+Ein Schlüssel mit `FT1-` endet nicht. Unter **Updates bis** steht, bis wann neue Versionen dazugehören. Versionen, die bis zu diesem Tag erschienen sind, können Sie voll nutzen, auch danach. Eine spätere Version läuft als freie Version, in den Einstellungen steht dann **Verlängerung nötig**. Vor dem Installieren eines solchen Updates warnt Sie Famtrace, siehe [Updates](/famtrace/handbuch/einstellungen/updates/).
 
 ## Lizenz ersetzen, zum Beispiel nach einer Verlängerung
 
@@ -59,4 +75,7 @@ Danach läuft Famtrace als freie Version. Ihre Projekte werden nicht verändert.
 - **Schlüssel ungültig. Bitte vollständig einfügen.** Kopieren Sie den ganzen Schlüssel noch einmal.
 - **Updates enden vor dieser Version. Lizenz verlängern.** Der Schlüssel ist für diese Version zu alt.
 - **Lizenz gesperrt.** Diesen Schlüssel nimmt Famtrace nicht an.
+- **Dieser Schlüssel ist abgelaufen. Sie brauchen einen neuen Schlüssel.** Das Enddatum ist vorbei.
+- **Der Testzeitraum ist abgelaufen. Sie brauchen eine Lizenz.** Die Testlizenz ist vorbei.
+- **Das Datum Ihres Rechners liegt in der Vergangenheit.** Siehe [Uhr prüfen](#uhr-prüfen-was-bedeutet-das).
 - **Dieser Schlüssel ist bereits aktiv.** Sie müssen nichts tun.

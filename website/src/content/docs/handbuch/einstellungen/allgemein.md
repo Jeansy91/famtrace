@@ -13,7 +13,7 @@ Auf dem Startbildschirm sehen Sie nur **Allgemein**, **Aussehen**, **Updates** u
 
 ## Sprache, Datumsformat und Zeichen ändern (Allgemein)
 
-- **Sprache**: **Systemsprache** folgt Windows. Zur Wahl stehen Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch für Portugal und Brasilien. Die mit „Beta“ markierten Sprachen sind noch nicht endgültig geprüft.
+- **Sprache**: **Systemsprache** folgt der Sprache Ihres Betriebssystems. Zur Wahl stehen Deutsch, Englisch, Französisch, Spanisch, Italienisch und Portugiesisch für Portugal und Brasilien. Die mit „Beta“ markierten Sprachen sind noch nicht endgültig geprüft.
 - **Datumsformat**: Wie Daten angezeigt werden. Beachten Sie den Hinweis zu Schrägstrichen unter [Datum eingeben](/famtrace/handbuch/schreibweisen/datum/).
 - **GEDCOM-Kurzformen für unscharfe Daten**: zeigt zum Beispiel „ABT 1900“ statt „etwa 1900“. GEDCOM ist das Austauschformat für Stammbaumdaten.
 - **Schreibweise für das Alter**: ausgeschrieben oder als GEDCOM-Kürzel, siehe [Alter eingeben](/famtrace/handbuch/schreibweisen/alter/).

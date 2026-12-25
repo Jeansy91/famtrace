@@ -86,7 +86,7 @@ Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten Star
 
 - Windows 10 oder 11, 64 Bit
 - Microsoft Edge WebView2 (bei Windows 11 vorinstalliert; fehlt sie, lädt der Installer sie nach)
-- Für GOV-Ortssuche, Karten, Link-Vorschauen und Update-Prüfung: Internetverbindung. Alles andere läuft offline.
+- Für GOV-Ortssuche, Karten, Link-Vorschauen, die Personensuche in Online-Portalen und Update-Prüfung: Internetverbindung. Alles andere läuft offline.
 
 ## Lizenz
 

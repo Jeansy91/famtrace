@@ -86,7 +86,7 @@ Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten Star
 
 - Windows 10 oder 11, 64 Bit
 - Microsoft Edge WebView2 (bei Windows 11 vorinstalliert; fehlt sie, lädt der Installer sie nach)
-- Für GOV-Ortssuche, Karten, Link-Vorschauen und Update-Prüfung: Internetverbindung. Alles andere läuft offline.
+- Für GOV-Ortssuche, Karten, Link-Vorschauen, die Personensuche in Online-Portalen und Update-Prüfung: Internetverbindung. Alles andere läuft offline.
 
 ## Lizenz
 
@@ -95,11 +95,13 @@ Famtrace ist nicht bei Apple beglaubigt, deshalb blockiert macOS den ersten Star
 | Projekte bis 250 Personen | ✔ voll nutzbar | ✔ |
 | Größere Projekte importieren, ansehen, durchsuchen, Berichte, Export | ✔ | ✔ |
 | Größere Projekte bearbeiten | – (schreibgeschützt) | ✔ |
-| Updates | ✔ | 1 Jahr ab Kauf, die Version bleibt dauerhaft nutzbar |
+| Updates | ✔ | ✔ |
+| Laufzeit | unbegrenzt | 1 Jahr ab Kauf, danach wie die freie Version |
 
-- Einmalkauf, kein Abo, keine Online-Aktivierung, keine Gerätegrenze für die eigenen Rechner.
+- Einmalige Zahlung, keine automatische Verlängerung, keine Online-Aktivierung.
+- Eine Lizenz gilt für 1, 3 oder 5 Rechner.
 - Ihre Daten werden nie gesperrt: Lesen und GEDCOM-Export gehen immer, auch ohne Lizenz.
-- Der Schlüssel (`FT1-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
+- Der Schlüssel (`FT2-…`) wird unter Einstellungen › Lizenz eingetragen und wirkt sofort.
 
 Lizenz erwerben: _folgt_
 
@@ -151,8 +153,9 @@ under *System Settings → Privacy & Security → Open Anyway*.
 
 **License:** free for projects up to 250 people. Larger projects can be
 imported, viewed, searched, reported on and exported for free; editing them
-needs a license. A license is a one-time purchase with one year of updates,
-works offline on all your own computers, and never locks your data.
+needs a license. A license is valid for one year, does not renew itself, covers
+1, 3 or 5 computers and works offline. After that year Famtrace continues as the
+free version, and your data is never locked.
 
 ---
 

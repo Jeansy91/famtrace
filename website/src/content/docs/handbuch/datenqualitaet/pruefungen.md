@@ -89,7 +89,7 @@ Liegen die Dateien jetzt in einem anderen Ordner, etwa nach einem Umzug auf eine
 - **Ort mit weniger Ebenen doppelt**: etwa „Ingelheim“ und „Ingelheim, Rheinland-Pfalz“.
 - **Quelle möglicherweise doppelt**: gleicher Titel und passender Autor.
 - **Registerbegriff möglicherweise doppelt**: gleicher Name im selben Register.
-- **Paar hat mehrere Familien**: Bei einer erneuten Heirat ist das richtig.
+- **Paar hat mehrere Familien**: Zwei Familien desselben Paares gelten nicht als doppelt, wenn eine Scheidung oder Annullierung zwischen den Heiraten liegt. Fehlt die Scheidung oder sind keine Daten eingetragen, bleibt der Hinweis, und Sie können bei einer erneuten Heirat auf **Ignorieren** klicken.
 
 ## Assoziationen zuordnen
 
